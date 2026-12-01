@@ -1,0 +1,63 @@
+{
+  "schema": "KAIRON_R28_HERITAGE_MODULE_SCOPE_V1",
+  "system_id": "666TDI-001",
+  "source_commit": "37fe4751f97b0e5907213e87d2c06b6f927e4386",
+  "originals": [
+    {
+      "path": "source/engine/heritage.py",
+      "sha": "6409cd48d9a7934cf6cdf14729f32e551124431d"
+    },
+    {
+      "path": "source/engine/relational.py",
+      "sha": "7f925ae98b39144aace30baad8f450b3f634741e"
+    },
+    {
+      "path": "source/engine/pattern_relations.py",
+      "sha": "a3784ed2d865a37ce597d992c3e171b5e04a1a70"
+    },
+    {
+      "path": "source/engine/evolution.py",
+      "sha": "9af80f2baab903448b95a7c7e48e7484519742df"
+    },
+    {
+      "path": "source/engine/source_adapters.py",
+      "sha": "aa0e75d6ff83ec1bb5e0b86e7d976724027332c0"
+    }
+  ],
+  "status": "PRESERVED_SOURCE_EXECUTION_HOLD",
+  "dependencies": {
+    "heritage": [
+      "portable",
+      "evolution"
+    ],
+    "relational": [
+      "portable"
+    ],
+    "pattern_relations": [
+      "portable",
+      "relational",
+      "source_adapters"
+    ],
+    "evolution": [
+      "portable"
+    ],
+    "source_adapters": {
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "paths": [
+        "source/registry/r06_intake_inventory.json",
+        "source/registry/r06_music_candidates.json"
+      ],
+      "resolution": "NOT_YET_IMPLEMENTED_NO_PUBLIC_FALLBACK"
+    }
+  },
+  "open_gates": [
+    "bind private catalog explicitly; original source adapter expects local registry",
+    "guard all historical runtime IO before optional execution",
+    "verify historical event types against portable event registry",
+    "actual regression"
+  ],
+  "native_use": "semantic reference only; no automatic preset adoption",
+  "python_required": false,
+  "windows": "HOLD",
+  "production_promotion": false
+}

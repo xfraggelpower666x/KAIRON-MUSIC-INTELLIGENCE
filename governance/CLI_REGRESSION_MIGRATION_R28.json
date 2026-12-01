@@ -1,0 +1,68 @@
+{
+  "schema": "KAIRON_R28_CLI_REGRESSION_MIGRATION_V1",
+  "system_id": "666TDI-001",
+  "source_commit": "37fe4751f97b0e5907213e87d2c06b6f927e4386",
+  "status": "ORIGINAL_SOURCE_PRESERVED_EXECUTION_HOLD",
+  "classification": "PUBLIC_TECHNICAL_CODE_AND_TEST_FIXTURES",
+  "originals": [
+    {
+      "path": "source/engine/cli.py",
+      "sha": "b30ab81a6ac5f121d5081e7819a2c81122b3cbf9"
+    },
+    {
+      "path": "source/engine/evolution_cli.py",
+      "sha": "84457bc24727c3d45c8e923a8827baa8f656f7b3"
+    },
+    {
+      "path": "source/engine/heritage_cli.py",
+      "sha": "ce41c39b2547d7bb52c7b488a359749e83adf8fe"
+    },
+    {
+      "path": "source/engine/pattern_cli.py",
+      "sha": "b107ced6aad1662d41e72d449daa1a23c52be676"
+    },
+    {
+      "path": "source/engine/relational_cli.py",
+      "sha": "9ef64ca9cdb6867e02828b3d4b912332fc24ffda"
+    },
+    {
+      "path": "source/engine/semantic_cli.py",
+      "sha": "c8bd3eb537027cccf453073ab554e38673c14d0d"
+    },
+    {
+      "path": "source/engine/source_cli.py",
+      "sha": "c05864844614cb9f2edd20106895c46e859990b8"
+    },
+    {
+      "path": "source/tests/test_evolution.py",
+      "sha": "c5f8a535be1bdd850244e2d618a6e707c1626689"
+    },
+    {
+      "path": "source/tests/test_heritage.py",
+      "sha": "72faaeb3d53bb56cdc6be5d2bae1e61cc07a31a7"
+    },
+    {
+      "path": "source/tests/test_pattern_relations.py",
+      "sha": "7f289e3ef1febcdaacf1d2f12e9543fc739572a3"
+    },
+    {
+      "path": "source/tests/test_relational.py",
+      "sha": "22be73ad772f12074861238b94a798719364983c"
+    },
+    {
+      "path": "source/tests/test_source_adapters.py",
+      "sha": "c57286fac4eb21b4abca8d00c6febd3c4edb541f"
+    }
+  ],
+  "known_gaps": [
+    "CLI analyze/compile and semantic CLI dereference DATA before protected binding",
+    "historical tests directly patch DATA and do not satisfy current dual-path binding",
+    "source adapters still expect historical catalogs in public relative registry; private resolution required",
+    "examples/intent.json dependency unresolved"
+  ],
+  "test_execution": "NOT_EXECUTED",
+  "native_authority": "GPT_NATIVE_CHAT",
+  "python_required": false,
+  "windows": "HOLD",
+  "production_promotion": false
+}

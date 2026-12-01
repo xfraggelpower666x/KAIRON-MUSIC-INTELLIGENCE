@@ -1,0 +1,24 @@
+"""R27.15 optional local storage binding; no connector or native authority."""
+from pathlib import Path
+import os
+
+def resolve_private_root(public_root, configured=None):
+    """Require an explicit external private workspace, never public-tree fallback."""
+    value = configured if configured is not None else os.environ.get("KAIRON_PRIVATE_STORAGE_ROOT")
+    if not value:
+        raise ValueError("PRIVATE_STORAGE_NOT_CONFIGURED")
+    root = Path(value).expanduser().resolve()
+    public = Path(public_root).resolve()
+    if root == public or public in root.parents or root in public.parents:
+        raise ValueError("PRIVATE_STORAGE_OVERLAPS_PUBLIC")
+    if not root.is_dir():
+        raise ValueError("PRIVATE_STORAGE_NOT_AVAILABLE")
+    return root
+
+def storage_paths(public_root, configured=None):
+    root = resolve_private_root(public_root, configured)
+    runtime = (root / "source" / "runtime").resolve()
+    evidence = (root / "source" / "evidence").resolve()
+    if root not in runtime.parents or root not in evidence.parents:
+        raise ValueError("PRIVATE_STORAGE_PATH_ESCAPE")
+    return runtime, evidence

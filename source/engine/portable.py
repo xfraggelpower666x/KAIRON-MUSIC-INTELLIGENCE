@@ -7,7 +7,20 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / 'runtime'
+from .protected_storage import storage_paths
+
+# Explicit opt-in; importing the optional engine does not require private storage.
+DATA = None
+HISTORICAL = None
+
+def bind_private_storage(configured=None):
+    global DATA, HISTORICAL
+    DATA, HISTORICAL = storage_paths(ROOT.parent, configured)
+    return DATA, HISTORICAL
+
+def _require_storage():
+    if DATA is None or HISTORICAL is None:
+        bind_private_storage()
 SYSTEM = '666TDI-001'
 VERSION = '2.5.0'
 VALID_EVENTS = {'SESSION_STARTED','TRACK_CREATED','INTENT_ANALYZED','CARD_ACTIVATED','COMPILED','FEEDBACK_RECORDED','LEARNING_PROMOTED','HANDOFF_CREATED'}
@@ -36,11 +49,13 @@ def fresh():
       'foreign_repo_write_allowed':False,'created_utc':utc(),'updated_utc':utc()}
 
 def start():
+    _require_storage()
     p=DATA/'livecircle.json'
     if not p.exists(): atomic(p,fresh())
     return rehydrate()
 
 def event(kind, detail):
+    _require_storage()
     if kind not in VALID_EVENTS: raise ValueError('UNKNOWN_EVENT')
     state=load(DATA/'livecircle.json',fresh())
     prev=state['events'][-1]['hash'] if state['events'] else 'GENESIS'
@@ -53,6 +68,7 @@ def event(kind, detail):
     return obj
 
 def rehydrate():
+    _require_storage()
     state=load(DATA/'livecircle.json',fresh())
     problems=[]
     if state.get('system_id')!=SYSTEM:problems.append('SYSTEM_ID_MISMATCH')
@@ -108,6 +124,7 @@ CARDS=[
 ]
 
 def analyze(track):
+    _require_storage()
     out=copy.deepcopy(track)
     if out.get('mode')=='SOURCE' and not out.get('lyrics') and not out.get('story'):
         out['analysis']['warnings'].append('SOURCE_EMPTY_NO_INVENTION')
@@ -142,7 +159,7 @@ def analyze(track):
     if not isinstance(context, dict):
         raise ValueError('INVALID_MUSIC_CONTEXT')
     memory=creator_learning.music_memory_audit(DATA, context, out['track_id'],
-                                               historical_root=ROOT/'evidence')
+                                               historical_root=HISTORICAL)
     # Do not copy historical prompts or lyrics into the new track.
     analysis['music_memory']={'reference_count':memory['reference_count'],
         'relations':memory['relations'], 'audio_verified':False,
@@ -160,6 +177,7 @@ def analyze(track):
     return out
 
 def compiler(track, renderer):
+    _require_storage()
     import sys
     sys.path.insert(0,str(ROOT/'legacy_r01'/'src'))
     from music_arch import MusicalIntent,compile_intent
@@ -188,6 +206,7 @@ def compiler(track, renderer):
     return result
 
 def record_feedback(track_id,renderer,observation,evidence_type='USER_REPORTED',artifact=None):
+    _require_storage()
     if evidence_type not in {'USER_REPORTED','MEASURED_AUDIO','REPEATED_TEST','HYPOTHESIS'}:raise ValueError('UNKNOWN_EVIDENCE_TYPE')
     if not (DATA/'tracks'/f'{track_id}.json').exists():raise ValueError('UNKNOWN_TRACK')
     ledger=load(DATA/'learning.json',{'observations':[],'promoted':[]})
@@ -200,6 +219,7 @@ def record_feedback(track_id,renderer,observation,evidence_type='USER_REPORTED',
     return x
 
 def promotion_gate(observation_ids,reviewer=None):
+    _require_storage()
     ledger=load(DATA/'learning.json',{'observations':[],'promoted':[]})
     items=[x for x in ledger['observations'] if x['id'] in observation_ids]
     reasons=[]

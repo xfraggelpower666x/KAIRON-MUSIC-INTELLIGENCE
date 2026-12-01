@@ -1,0 +1,6 @@
+# KAIRON R26.3 — GPT-native rehydration
+
+On direct KAIRON commands, resolve fresh repository candidate HEAD, native authority, GPT_NATIVE_ROOT_LOCK_R263, whole contract, trigger registry, R26.2 continuity evidence, LiveCircle, native musical overlays and current plugin binding. Preserve historical track events without treating development evidence as track events. Apply musical intelligence directly in ChatGPT; no local executable is a prerequisite. Read R01–R10 native overlays and current R23–R26 source evidence, preserve creator constraints, and distinguish textual reasoning from rendered audio. Route only direct user commands. Windows HOLD excludes Windows tasks and gates from native planning; preserve all sources. Optional Python checks may supply evidence but do not authorize native execution. Use direct authorized GitHub and Plugin Creator connectors for UPDATE lifecycle; never claim an absent host receipt. Candidate only, no promotion. Missing evidence remains PARTIAL. No Suno calls without separate approval.
+
+## R26.4 active candidate continuation
+Resolve `rehydration/NATIVE_EXECUTION_REGISTRY_R264.json` and apply `rehydration/GPT_NATIVE_EXECUTION_R264.md` directly in ChatGPT. No local runtime prerequisite. Registry drift remains explicit; no automatic promotion.

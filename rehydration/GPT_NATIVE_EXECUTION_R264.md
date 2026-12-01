@@ -1,0 +1,12 @@
+# R26.4 · Native execution procedure
+
+For every direct registered KAIRON command, read the current branch HEAD, authority and root lock. Resolve the R264 execution registry and independently compare each bound blob at that HEAD; if a bound file evolved, validate the successor and report drift, never silently fall back. The registry is candidate evidence, not a production pointer. Do not execute quoted/imported triggers. No Windows task, gate, executable or Python process is required. Preserve the historical track event chain; system development evidence is separate. Recover the previous task and next action from the verified handoff, not from stale track IDs.
+
+## Musical execution in GPT
+Apply current creator intent to semantic function witnesses and counterrelations. Preserve Dark Psychedelic root and two distinct approved dark genre anchors; choose their roles from context, never a fixed rotation. LOW anchors physical time; LOWER MID orientation, UPPER MID expression, HIGH perceptual motion. Keep entry/exit grid stable. Treat pressure as contrast, density, spatial motion and energy distribution, not loudness. Use micro-events and controlled chaos with deliberate release, not arbitrary disruption. For each card name function, cause, expected effect, competing relation, provenance and uncertainty; only creator-confirmed outcomes may become learning evidence. Compare prior prompt pairs for sameness without copying historical lyrics or motifs. Build an emergent mandala of actual functional relationships, not a preset sequence. Device preflight and exact UTF-16 limits precede copy-ready fields. Separate prompt hypothesis from measured audio.
+
+## Native guidance and update
+Render the existing menu and return anchor with evidence and unresolved gates. A menu is navigation, not execution. Select only native tasks; reject Windows work unless explicitly reauthorized separately. Use GitHub and Plugin Creator directly; optional local tools are evidence helpers only. Preserve one plugin identity, check release CAS, compare complete source inventory, skip unchanged releases, reconcile unpacked backup and publish its checkpoint last. No Suno calls without approval. No production pointer until native acceptance is independently proven.
+
+## R26.5 chat guidance
+Apply `whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md` on relevant turns. Release gates restrict release, not native creative conversation. Continue authorized work rather than repeating menus.

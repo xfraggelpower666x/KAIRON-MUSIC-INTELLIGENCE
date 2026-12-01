@@ -1,0 +1,213 @@
+{
+  "system_id": "666TDI-001",
+  "active_name": "KAIRON",
+  "revision": "R13",
+  "role": "GUIDANCE_AND_CONTINUITY",
+  "authority": "CREATOR_AND_NATIVE_GOVERNANCE",
+  "no_independent_execution": true,
+  "scope": "WORKSPACE_AND_LINEAGE",
+  "existing_music_adapter": "facets/daemon/CONTRACT.json",
+  "adapters": {
+    "identity": {
+      "trigger": "KAIRON CHARAKTER",
+      "requires_current_evidence": true
+    },
+    "track": {
+      "trigger": "KAIRON TRACKDESIGN",
+      "requires_current_evidence": true
+    },
+    "analytics": {
+      "trigger": "KAIRON MUSIC ANALYTICS",
+      "requires_current_evidence": true
+    },
+    "memory": {
+      "trigger": "KAIRON MUSIC MEMORY",
+      "requires_current_evidence": true
+    },
+    "continuity": {
+      "trigger": "KAIRON LIVECIRCLE",
+      "requires_current_evidence": true
+    },
+    "codeforge": {
+      "trigger": "KAIRON CODEFORGE",
+      "requires_current_evidence": true
+    },
+    "supercodeforge": {
+      "trigger": "KAIRON SUPERCODEFORGE",
+      "requires_current_evidence": true
+    },
+    "audit": {
+      "trigger": "KAIRON AUDIT",
+      "requires_current_evidence": true
+    },
+    "development": {
+      "trigger": "KAIRON UPDATE",
+      "requires_current_evidence": true
+    }
+  },
+  "required_state": [
+    "workspace",
+    "lineage",
+    "facet",
+    "last_verified_step",
+    "open_gates",
+    "next_action"
+  ],
+  "no_global_active_state": true,
+  "missing_evidence": "PARTIAL",
+  "status": "CANDIDATE_SOURCE",
+  "parallel_deployment": {
+    "revision": "R16",
+    "implementation": "whole/daemon/parallel.py",
+    "tests": "whole/daemon/test_parallel.py",
+    "maximum_parallel_default": true,
+    "modes": [
+      "MAXIMUM_PARALLEL",
+      "DEEP_EVOLUTION",
+      "REPAIR_REGRESSION",
+      "CREATIVE_EXPLORATION",
+      "INTEGRATION_FREEZE"
+    ],
+    "exact_default_ready_limit": 16,
+    "larger_sets": "GREEDY_MAXIMAL_NOT_PROVEN_MAXIMUM",
+    "no_auto_dispatch": true,
+    "completed_ids_require_verified_evidence": true,
+    "host_acceptance": "OPEN",
+    "native_scope_excludes": [
+      "windows_studio/"
+    ]
+  },
+  "active_architecture_supervision": {
+    "revision": "R17",
+    "module": "whole/daemon/supervision.mjs",
+    "requires_actual_receipts": true,
+    "never_claim_release_from_receipts": true
+  },
+  "context_recovery": {
+    "revision": "R18",
+    "module": "whole/daemon/supervision.mjs",
+    "read_only": true,
+    "scope": "KAIRON_ONLY",
+    "source_reference": {
+      "repository": "xfraggelpower666x/LYVRA-Living-Yielding-Vibration-and-Resonance-Architecture",
+      "head": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
+      "blob": "514d37d46b8fd98acea49ffcdaf9e5636e8a7061"
+    },
+    "no_foreign_activation": true
+  },
+  "authorized_execution_runtime": {
+    "revision": "R19.6",
+    "module": "whole/daemon/connector_runtime.py",
+    "trust_gate": "whole/daemon/execution_trust.py",
+    "execution_authority": "whole/daemon/execution_bridge.py",
+    "receipt": "whole/migration/R19_6_RUNTIME_RECEIPT.json",
+    "scope": "ONLY_KAIRON_CANDIDATE",
+    "explicit_execution_required": true,
+    "independent_trusted_head_required": true,
+    "require_commit_tree_blob_membership": true,
+    "automatic_dispatch": false,
+    "supported_commit_format": "UNSIGNED_CANONICAL_RECONSTRUCTABLE_ONLY",
+    "direct_connector_transport": "AUTHORIZED_CALLER_CALLBACK_OR_SNAPSHOT",
+    "local_native_regression": "21_OF_21_PASS",
+    "host_acceptance": "OPEN",
+    "production_promotion": false
+  },
+  "adaptive_runtime_supervision": {
+    "revision": "R19.7",
+    "module": "whole/daemon/runtime_supervision.py",
+    "tests": "whole/daemon/test_runtime_supervision.py",
+    "receipt": "whole/migration/R19_7_SUPERVISION_RECEIPT.json",
+    "original_supervision": "whole/daemon/supervision.mjs",
+    "original_guidance": "whole/daemon/guidance.py",
+    "explicit_execution_required": true,
+    "external_receipts_accepted": false,
+    "production_promotion": false,
+    "host_acceptance": "OPEN",
+    "native_current": "WITHHELD"
+  },
+  "native_framework_priority": {
+    "revision": "R20.5",
+    "identity_authority": "KAIRON",
+    "system_id": "666TDI-001",
+    "framework": "NATIVE_CHATGPT_FRAMEWORK",
+    "repository_authority": "GITHUB_REPOSITORY",
+    "plugin_native_identity": "666TDI-001",
+    "native_plugin_count": 1,
+    "plugin_role": "NATIVE_FRAMEWORK_SURFACE",
+    "windows_role": "OPTIONAL_BONUS",
+    "windows_blocks_native_development": false,
+    "windows_blocks_native_release": false,
+    "windows_own_release_gates_preserved": true,
+    "developer_no_cross_system_merge": true,
+    "production_promotion": false
+  },
+  "optional_windows_gates": [
+    "WINDOWS_BUILD",
+    "WINDOWS_PARITY",
+    "WINDOWS_HOST_ACCEPTANCE",
+    "WINDOWS_REGRESSION",
+    "WINDOWS_PACKAGING",
+    "WINDOWS_EXE",
+    "WINDOWS_CONSUMER_INTEGRATION"
+  ],
+  "automatic_host_oversteer_watchdog": {
+    "revision": "R20.7",
+    "mode": "AUTO_FUCK_HORST",
+    "module": "whole/daemon/development_watchdog.py",
+    "guidance": "whole/daemon/guidance.py",
+    "tests": [
+      "whole/daemon/test_development_watchdog.py",
+      "whole/daemon/test_guidance_watchdog.py"
+    ],
+    "minimum_repeated_nonbuild_steps": 3,
+    "requires_trusted_receipts_for_build_claims": true,
+    "blocks_repeated_planning_without_source_evidence": "ADVISORY_ESCALATION",
+    "automatic_detection_on_guidance_call": true,
+    "automatic_host_interception": false,
+    "auto_dispatch": false,
+    "production_promotion": false,
+    "legacy_direct_fuck_horst_preserved": true,
+    "task_scoped_evidence_required": true,
+    "previous_source_write_does_not_suppress_new_loop": true,
+    "loop_reset_requires_matching_trusted_write_event": true,
+    "observability_limit": "GUIDANCE_INVOCATIONS_WITH_HISTORY_ONLY"
+  },
+  "post_update": {
+    "revision": "R22.2",
+    "module": "whole/daemon/update_coordinator.py",
+    "tests": "whole/daemon/test_update_coordinator.py",
+    "target": "live_plugin_backup/TARGET.json",
+    "trigger": "KAIRON UPDATE",
+    "execution": "AUTHORIZED_HOST_CALLBACK_REQUIRED",
+    "automatic_dispatch": false,
+    "native_pointer_mutation": false,
+    "release_cas": true,
+    "backup_cas": true,
+    "zero_additional_cost": true,
+    "host_adapter": "whole/daemon/post_update_host.py",
+    "host_entry": "run_post_update",
+    "host_tests": "whole/daemon/test_post_update_host.py",
+    "checkpoint_last": true,
+    "independent_source_readback": true,
+    "idempotent_reconciliation": true,
+    "host_acceptance": "OPEN",
+    "native_connector_execution": "DIRECT_CHAT_CONNECTORS_OR_OPTIONAL_ADAPTER"
+  },
+  "gpt_native_root_lock": {
+    "path": "governance/GPT_NATIVE_ROOT_LOCK_R263.json",
+    "revision": "R26.3",
+    "mandatory": true
+  },
+  "gpt_native_chat_guidance": {
+    "revision": "R26.5",
+    "protocol": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+    "runtime": "GPT_NATIVE_CHAT",
+    "apply": "EVERY_RELEVANT_TURN",
+    "python_required": false,
+    "windows": "HOLD",
+    "no_redundant_confirmation": true,
+    "release_gates_do_not_block_creative_chat": true,
+    "automatic_dispatch": false,
+    "host_acceptance": "OPEN"
+  }
+}

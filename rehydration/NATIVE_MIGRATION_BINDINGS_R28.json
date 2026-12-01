@@ -2,7 +2,7 @@
   "schema": "KAIRON_NATIVE_MIGRATION_BINDINGS_R28_V1",
   "system_id": "666TDI-001",
   "source_commit": "37fe4751f97b0e5907213e87d2c06b6f927e4386",
-  "base_commit": "3c2bf6e90c2000559283c67639e0e88f4e96111b",
+  "base_commit": "c3d8452198641948bf6a33e2b9882109c70f7f28",
   "repository": "xfraggelpower666x/KAIRON-MUSIC-INTELLIGENCE",
   "branch": "666SOUNDsDESIGn",
   "status": "STAGED_CANDIDATE",
@@ -214,84 +214,105 @@
     "governance/NATIVE_FRAMEWORK_LIFECYCLE.json": {
       "sha": "1281444a9cd25884a75ad3740dd87efb2bded1aa",
       "status": "HISTORICAL_ORIGINAL_NOT_CURRENT_AUTHORITY"
+    },
+    "whole/migration/R26_2_CURRENT_STATE.json": {
+      "sha": "fcda1f2d9bd8645b35e76eacb02b62be6bc6204b",
+      "original_sha": "fcda1f2d9bd8645b35e76eacb02b62be6bc6204b",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "EXACT_PRIVATE_HISTORICAL_ONLY"
+    },
+    "plugin/release-binding.json": {
+      "sha": "5b076b06295b5df9c9878aca899eaba0c3ee7cc6",
+      "original_sha": "5b076b06295b5df9c9878aca899eaba0c3ee7cc6",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "EXACT_PRIVATE_HISTORICAL_ONLY"
+    },
+    "transfer/SOURCE_MANIFEST.json": {
+      "sha": "23f4a29b25de0c19a35904ca8c77d352ecf6df24",
+      "original_sha": "23f4a29b25de0c19a35904ca8c77d352ecf6df24",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "EXACT_PRIVATE_HISTORICAL_ONLY"
+    },
+    "native/musical_intelligence/CHAT_CONTEXT_AUDIT_R02.json": {
+      "sha": "efe8185f3eba589746fd539cd3a46aa1632c136f",
+      "original_sha": "efe8185f3eba589746fd539cd3a46aa1632c136f",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "EXACT_PRIVATE"
+    },
+    "native/musical_intelligence/CONTEXT_ISOLATION_REGRESSION_R07.json": {
+      "sha": "d21f25946226964d89eaaf38f99584c4f4ecf1da",
+      "original_sha": "d21f25946226964d89eaaf38f99584c4f4ecf1da",
+      "status": "EXACT",
+      "storage": "PUBLIC_CORE"
+    },
+    "native/musical_intelligence/DARK_PSYCHEDELIC_PRODUCTION_GUARD_R05.json": {
+      "sha": "6a92e3718db86ab27b75a501d38b05d48a2af739",
+      "original_sha": "6a92e3718db86ab27b75a501d38b05d48a2af739",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "EXACT_PRIVATE"
+    },
+    "native/musical_intelligence/LYRICAL_INTELLIGENCE_R02.json": {
+      "sha": "49e78c31226bb50339d90e079ec77a6657401254",
+      "original_sha": "49e78c31226bb50339d90e079ec77a6657401254",
+      "status": "EXACT",
+      "storage": "PUBLIC_CORE"
+    },
+    "native/musical_intelligence/PRODUCTION_QUALITY_ANTI_SAMENESS_R06.json": {
+      "sha": "9a6170b412015191f7e58755f3e1a4e1ce81c4cb",
+      "original_sha": "9a6170b412015191f7e58755f3e1a4e1ce81c4cb",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "EXACT_PRIVATE"
+    },
+    "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json": {
+      "sha": "1a0e127ebfb72ca28d543bdb7c60c446487d75cb",
+      "original_sha": "1a0e127ebfb72ca28d543bdb7c60c446487d75cb",
+      "status": "EXACT",
+      "storage": "PUBLIC_CORE"
+    },
+    "native/musical_intelligence/RIDERS_AUDIO_EVIDENCE_R04.json": {
+      "sha": "180f268b71ed919439b94b119c1997641bc3a6ec",
+      "original_sha": "180f268b71ed919439b94b119c1997641bc3a6ec",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "EXACT_PRIVATE"
+    },
+    "native/musical_intelligence/RIDERS_CREATOR_FEEDBACK_R03.json": {
+      "sha": "b860f62d5182ded86aa448eca53ae079d5d156d2",
+      "original_sha": "b860f62d5182ded86aa448eca53ae079d5d156d2",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "EXACT_PRIVATE"
+    },
+    "native/musical_intelligence/SEMANTIC_CREATIVE_INDEPENDENCE_R07.json": {
+      "sha": "faf747ac5ec0f186965bdaf7627b540d545e70f1",
+      "original_sha": "faf747ac5ec0f186965bdaf7627b540d545e70f1",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "EXACT_PRIVATE"
+    },
+    "native/musical_intelligence/SEMANTIC_REINFORCEMENT_R03.json": {
+      "sha": "ebb5ec8b2baa484a1703f825f643cbb171a18cee",
+      "original_sha": "ebb5ec8b2baa484a1703f825f643cbb171a18cee",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "EXACT_PRIVATE"
+    },
+    "native/musical_intelligence/UNDERSTANDING_EVOLUTION_REGRESSION_R08.json": {
+      "sha": "b7ab4977f1b75ea111bd34ca5898ee524cf0ab86",
+      "original_sha": "b7ab4977f1b75ea111bd34ca5898ee524cf0ab86",
+      "status": "EXACT",
+      "storage": "PUBLIC_CORE"
     }
   },
-  "pending": [
-    {
-      "path": "whole/migration/R26_2_CURRENT_STATE.json",
-      "original_sha": "fcda1f2d9bd8645b35e76eacb02b62be6bc6204b",
-      "status": "UNRESOLVED"
-    },
-    {
-      "path": "plugin/release-binding.json",
-      "original_sha": "5b076b06295b5df9c9878aca899eaba0c3ee7cc6",
-      "status": "UNRESOLVED"
-    },
-    {
-      "path": "transfer/SOURCE_MANIFEST.json",
-      "original_sha": "23f4a29b25de0c19a35904ca8c77d352ecf6df24",
-      "status": "UNRESOLVED"
-    },
-    {
-      "path": "native/musical_intelligence/CHAT_CONTEXT_AUDIT_R02.json",
-      "original_sha": "efe8185f3eba589746fd539cd3a46aa1632c136f",
-      "status": "UNRESOLVED"
-    },
-    {
-      "path": "native/musical_intelligence/CONTEXT_ISOLATION_REGRESSION_R07.json",
-      "original_sha": "d21f25946226964d89eaaf38f99584c4f4ecf1da",
-      "status": "UNRESOLVED"
-    },
-    {
-      "path": "native/musical_intelligence/DARK_PSYCHEDELIC_PRODUCTION_GUARD_R05.json",
-      "original_sha": "6a92e3718db86ab27b75a501d38b05d48a2af739",
-      "status": "UNRESOLVED"
-    },
-    {
-      "path": "native/musical_intelligence/LYRICAL_INTELLIGENCE_R02.json",
-      "original_sha": "49e78c31226bb50339d90e079ec77a6657401254",
-      "status": "UNRESOLVED"
-    },
-    {
-      "path": "native/musical_intelligence/PRODUCTION_QUALITY_ANTI_SAMENESS_R06.json",
-      "original_sha": "9a6170b412015191f7e58755f3e1a4e1ce81c4cb",
-      "status": "UNRESOLVED"
-    },
-    {
-      "path": "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json",
-      "original_sha": "1a0e127ebfb72ca28d543bdb7c60c446487d75cb",
-      "status": "UNRESOLVED"
-    },
-    {
-      "path": "native/musical_intelligence/RIDERS_AUDIO_EVIDENCE_R04.json",
-      "original_sha": "180f268b71ed919439b94b119c1997641bc3a6ec",
-      "status": "UNRESOLVED"
-    },
-    {
-      "path": "native/musical_intelligence/RIDERS_CREATOR_FEEDBACK_R03.json",
-      "original_sha": "b860f62d5182ded86aa448eca53ae079d5d156d2",
-      "status": "UNRESOLVED"
-    },
-    {
-      "path": "native/musical_intelligence/SEMANTIC_CREATIVE_INDEPENDENCE_R07.json",
-      "original_sha": "faf747ac5ec0f186965bdaf7627b540d545e70f1",
-      "status": "UNRESOLVED"
-    },
-    {
-      "path": "native/musical_intelligence/SEMANTIC_REINFORCEMENT_R03.json",
-      "original_sha": "ebb5ec8b2baa484a1703f825f643cbb171a18cee",
-      "status": "UNRESOLVED"
-    },
-    {
-      "path": "native/musical_intelligence/UNDERSTANDING_EVOLUTION_REGRESSION_R08.json",
-      "original_sha": "b7ab4977f1b75ea111bd34ca5898ee524cf0ab86",
-      "status": "UNRESOLVED"
-    }
-  ],
+  "pending": [],
   "private_resolution": "AUTHORIZED_PRIVATE_STORAGE_ONLY",
   "legacy_lifecycle": "HISTORICAL_ORIGINAL_NOT_CURRENT_AUTHORITY",
   "python_required": false,
   "windows": "HOLD",
   "production_promotion": false,
-  "host_acceptance": "OPEN"
+  "host_acceptance": "OPEN",
+  "registry_closure": {
+    "original_bindings_resolved": 49,
+    "original_bindings_total": 49,
+    "private_resolution": "fresh authorized vault head and exact blob; no fallback to public source",
+    "historical_release_and_manifest": "REFERENCE_ONLY_NOT_CURRENT",
+    "runtime_acceptance": "OPEN",
+    "production_promotion": false
+  }
 }

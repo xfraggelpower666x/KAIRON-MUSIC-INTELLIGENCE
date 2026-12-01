@@ -1,0 +1,35 @@
+{
+  "revision": "R26.3",
+  "system_id": "666TDI-001",
+  "primary_runtime": "GPT_NATIVE_CHAT",
+  "plugin_role": "SAME_NATIVE_IDENTITY",
+  "repository_role": "PERSISTENT_NATIVE_SOURCE",
+  "python_runtime_required": false,
+  "windows_state": "HOLD",
+  "windows_autoactivation": false,
+  "windows_native_gate": false,
+  "windows_native_plan": false,
+  "windows_source_preservation": true,
+  "windows_reactivation": "EXPLICIT_CREATOR_AUTHORIZATION_ONLY",
+  "native_operations": [
+    "SYSTEMSTART",
+    "UPDATE",
+    "WEITER",
+    "NEW CHAT",
+    "NEXT CHAT",
+    "LIVECIRCLE",
+    "REHYDRATION",
+    "TRACKDESIGN",
+    "EVOLUTION",
+    "AUDIT"
+  ],
+  "native_execution": "DIRECT_AUTHORIZED_CHAT_AND_CONNECTORS",
+  "optional_tools": [
+    "PYTHON_TESTS",
+    "PYTHON_AUDIO_ANALYSIS",
+    "LOCAL_DAEMON",
+    "WINDOWS_STUDIO"
+  ],
+  "production_promotion": false,
+  "host_acceptance": "OPEN"
+}

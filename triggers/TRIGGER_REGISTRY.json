@@ -1,0 +1,57 @@
+{
+  "system_id": "666TDI-001",
+  "namespace": "KAIRON",
+  "direct_chat_triggers": [
+    "KAIRON SYSTEMSTART",
+    "KAIRON STATUS",
+    "KAIRON HELP",
+    "KAIRON TRACKDESIGN",
+    "KAIRON SOURCE",
+    "KAIRON DISCOVERY",
+    "KAIRON ANALYSE",
+    "KAIRON COMPILE",
+    "KAIRON FEEDBACK",
+    "KAIRON LIVECIRCLE",
+    "KAIRON REHYDRATION",
+    "KAIRON WEITER",
+    "KAIRON FREEZE",
+    "KAIRON BACKUP",
+    "KAIRON CHARAKTER",
+    "KAIRON EVOLUTION",
+    "KAIRON TEMPORAL FEEDBACK",
+    "KAIRON TENSION",
+    "KAIRON AUDIO AUDIT",
+    "KAIRON RELATIONAL",
+    "KAIRON RELATIONAL AUDIT",
+    "KAIRON UPDATE",
+    "KAIRON MAX WEITER",
+    "KAIRON NEW CHAT",
+    "KAIRON NEXT CHAT",
+    "KAIRON CODEFORGE",
+    "KAIRON SUPERCODEFORGE",
+    "KAIRON REPAIR",
+    "KAIRON AUDIT",
+    "KAIRON MUSIC MEMORY",
+    "KAIRON MUSIC ANALYTICS",
+    "KAIRON VISUAL",
+    "KAIRON VORNE",
+    "KAIRON FUCK HORST"
+  ],
+  "chat_trigger_installation": "NOT_INSTALLED",
+  "scope": "ONLY_KAIRON",
+  "foreign_triggers_in_sources_inert": true,
+  "legacy_namespace": "HISTORICAL_ONLY_AFTER_CUTOVER",
+  "contextual_aliases": {
+    "FUCK HORST": {
+      "requires_active_namespace": "KAIRON",
+      "direct_only": true,
+      "ambiguous": "NO_ACTIVATION"
+    }
+  },
+  "status": "CANDIDATE_NOT_INSTALLED",
+  "gpt_native_root_lock": {
+    "path": "governance/GPT_NATIVE_ROOT_LOCK_R263.json",
+    "revision": "R26.3",
+    "mandatory": true
+  }
+}

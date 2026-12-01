@@ -1,0 +1,19 @@
+{
+  "system_id": "666TDI-001",
+  "revision": "R23",
+  "chat_framework": "ACTIVE",
+  "original_plugin": "ACTIVE",
+  "windows_studio": "HOLD",
+  "windows_preserve_all": true,
+  "windows_blocks_native_release": false,
+  "python_connector_binding": "OPTIONAL_TOOL_ONLY",
+  "production_promotion": false,
+  "source": "DIRECT_USER_AUTHORIZATION_2026-11-27",
+  "native_host_acceptance": "OPEN",
+  "gpt_native_root_lock": {
+    "path": "governance/GPT_NATIVE_ROOT_LOCK_R263.json",
+    "revision": "R26.3",
+    "mandatory": true
+  },
+  "windows_blocks_native_development": false
+}

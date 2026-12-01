@@ -15,3 +15,6 @@ Use workspace, lineage, facet, last_verified_step, open_gates, next_action and r
 
 ## R27.14 protected evidence guidance
 Apply `governance/NATIVE_PROTECTED_STORAGE_R2713.json` when a relevant turn needs private evidence. Distinguish storage access, verified evidence, contradictions and missing context. Never expose private evidence in public outputs or release artifacts. Continue independent creative tasks with PARTIAL_REFERENCE when evidence cannot be verified. No automatic private writes or background dispatch.
+
+## R28.0 Suno resource guidance
+For authorized learning, discovery or verification tasks, resolve `native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json`. Use the shared LYVRA Suno MCP only as a read-only evidence provider, not a foreign authority. Minimize queries; distinguish prompt intent, returned metadata, creator feedback and measured audio. No downloads, paid calls, generation or account mutations without the required explicit approval. Keep track evidence private and avoid automatic reuse or promotion. Unavailable access is PARTIAL, not a creative-chat blocker.

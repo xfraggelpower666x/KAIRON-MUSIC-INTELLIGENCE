@@ -1,0 +1,90 @@
+{
+  "schema": "KAIRON_SUNO_RESOURCE_CONTRACT_V1",
+  "system_id": "666TDI-001",
+  "revision": "R28.0",
+  "status": "CANDIDATE_NATIVE_RESOURCE",
+  "provider": "L.Y.V.R.A. – SUNO – MCP",
+  "authority": "KAIRON_NATIVE",
+  "resource_authority": false,
+  "activation": "DIRECT_CREATOR_INTENT_OR_RELEVANT_AUTHORIZED_TASK",
+  "modes": {
+    "LEARNING": {
+      "purpose": "Contextual creator history, contrasting prompt pairs, renderer variation and anti-sameness",
+      "operations": [
+        "library_search",
+        "library_list"
+      ],
+      "promotion": "CREATOR_CONFIRMED_EVIDENCE_ONLY"
+    },
+    "DISCOVERY": {
+      "purpose": "Explore prior experiments, origin chronology, new relational possibilities",
+      "operations": [
+        "library_search",
+        "library_list",
+        "workspaces_list"
+      ],
+      "negative_results": "NOT_FOUND_IN_SEARCH_NOT_ABSENCE"
+    },
+    "VERIFICATION": {
+      "purpose": "Compare declared prompt intent with returned metadata, duration and model; preserve variants and contradictions",
+      "operations": [
+        "library_search",
+        "library_list",
+        "audio_retrieve"
+      ],
+      "audio_analysis": "SEPARATE_CREATOR_APPROVAL_BEFORE_USE"
+    }
+  },
+  "limits": {
+    "read_only": true,
+    "known_free_only": true,
+    "minimum_necessary_queries": true,
+    "avoid_duplicate_fetch": true,
+    "cache_private_only": true,
+    "unknown_cost": "ASK_BEFORE_CALL",
+    "downloads": "EXPLICIT_APPROVAL",
+    "credits_or_tokens_with_charge": "EXPLICIT_APPROVAL",
+    "generation": "EXPLICIT_APPROVAL",
+    "account_mutations": "NOT_AUTHORIZED",
+    "automatic_dispatch": false
+  },
+  "evidence": {
+    "levels": [
+      "SOURCE_METADATA",
+      "PROMPT_INTENT",
+      "DERIVED_RELATION",
+      "CREATOR_REPORTED_OUTCOME",
+      "MEASURED_AUDIO"
+    ],
+    "required": [
+      "provider",
+      "clip_id",
+      "retrieved_at",
+      "query_or_cursor",
+      "source_fields",
+      "evidence_level",
+      "limitations"
+    ],
+    "no_audio_claim_from_prompt": true,
+    "no_causal_proof_from_correlation": true,
+    "no_automatic_promotion": true,
+    "private_storage_contract": "governance/NATIVE_PROTECTED_STORAGE_R2713.json",
+    "public_records": "NO_PRIVATE_TRACK_CONTENT"
+  },
+  "integration": {
+    "consumers": [
+      "Music Memory",
+      "Creator Learning",
+      "Card Mycel",
+      "Mandala Intelligence",
+      "Renderer Intelligence",
+      "Anti-Sameness",
+      "Guidance Daemon"
+    ],
+    "python_required": false,
+    "windows": "HOLD",
+    "cross_system_merge": false,
+    "foreign_writes": false,
+    "production_promotion": false
+  }
+}

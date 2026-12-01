@@ -1,0 +1,42 @@
+{
+  "schema": "KAIRON_NATIVE_CORRESPONDENCE_V1",
+  "system_id": "666TDI-001",
+  "status": "CANDIDATE_NATIVE_BINDING",
+  "registry": {
+    "storage": "AUTHORIZED_PRIVATE_VAULT",
+    "path": "governance/PRIVATE_CORRESPONDENCE_REGISTRY.json"
+  },
+  "activation": {
+    "receive": "DIRECT_CREATOR_REQUEST_OR_EXPLICIT_MAIL_CHECK",
+    "send": "CREATOR_AUTHORIZED_CORRESPONDENCE",
+    "systemstart": "RESOLVE_REGISTRY_ONLY",
+    "update": "PRESERVE_AND_VALIDATE_REGISTRY",
+    "new_chat": "REHYDRATE_CHANNEL_AND_RECEIPTS",
+    "next_chat": "REHYDRATE_CHANNEL_AND_RECEIPTS",
+    "automatic_dispatch": false
+  },
+  "receive": [
+    "Read verified private registry",
+    "Verify sender repository visibility and fresh HEAD",
+    "Read index and message at same revision; verify tree membership, blob, sender, recipient and message ID",
+    "Compare receipt history; changed blob for same ID is CONFLICT_QUARANTINE",
+    "Report actual receipt; persist only within authorized own vault"
+  ],
+  "send": [
+    "Verify own private target, authorization and current index",
+    "Check duplicate ID and reply lineage",
+    "Preserve existing messages and index entries",
+    "Backup and guarded commit message and index",
+    "Read back branch, index and message",
+    "Report AVAILABLE_FOR_AUTHORIZED_PULL; never claim received before acknowledgement"
+  ],
+  "limits": {
+    "foreign_writes": false,
+    "public_payload": false,
+    "authority_transfer": false,
+    "cross_system_merge": false,
+    "background_dispatch": false,
+    "python_required": false,
+    "windows": "HOLD"
+  }
+}

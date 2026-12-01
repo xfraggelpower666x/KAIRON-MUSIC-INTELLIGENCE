@@ -2,7 +2,7 @@
   "schema": "KAIRON_NATIVE_MIGRATION_BINDINGS_R28_V1",
   "system_id": "666TDI-001",
   "source_commit": "37fe4751f97b0e5907213e87d2c06b6f927e4386",
-  "base_commit": "c3d8452198641948bf6a33e2b9882109c70f7f28",
+  "base_commit": "549e9ff490bfefee9f8da65560401617716d9060",
   "repository": "xfraggelpower666x/KAIRON-MUSIC-INTELLIGENCE",
   "branch": "666SOUNDsDESIGn",
   "status": "STAGED_CANDIDATE",
@@ -179,9 +179,10 @@
       "status": "EXACT"
     },
     "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md": {
-      "sha": "4027e25369841494398370171522d4786a43a6d2",
+      "sha": "6c350c578f0f6c70cafc42087f65bbd93d966895",
       "original_sha": "4f29758806dbde5b381eb09d9eaeb80df475591a",
-      "status": "EVOLVED_SOURCE_REVIEW_REQUIRED"
+      "status": "CANDIDATE_BOUND",
+      "change": "CREATOR_AUTHORIZED_MANDATORY_CLICK_CONTINUATION"
     },
     "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json": {
       "sha": "3fb75b4fde8f7192d7655a69f9aa74922ebc51b0",
@@ -196,8 +197,9 @@
       "status": "CANDIDATE_BOUND"
     },
     "rehydration/GPT_NATIVE_EXECUTION_R264.md": {
-      "sha": "8a95511451d0a03fca4587406998a0ea33c2775d",
-      "status": "CANDIDATE_BOUND"
+      "sha": "6b37f922873fd8669e116664bf68f2f8e706bea1",
+      "status": "CANDIDATE_BOUND",
+      "change": "CREATOR_AUTHORIZED_MANDATORY_CLICK_CONTINUATION"
     },
     "source/engine/protected_storage.py": {
       "sha": "25da837621d12932e8ecc98ca059e0216d998664",

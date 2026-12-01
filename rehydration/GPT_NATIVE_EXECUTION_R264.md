@@ -19,3 +19,6 @@ Resolve `native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json` on relevan
 
 ## Native correspondence rehydration
 Resolve `native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json` and the private registry during native systemstart and continuity when authorized. Preserve receipt history on UPDATE. Execute mail retrieval only on direct user request; send only creator-authorized correspondence. Never disclose private message content in public artifacts or automatically activate another system.
+
+## R28 persistent visual continuation
+On every KAIRON response apply the mandatory clickable continuation policy in `whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md`, including failed or partial work and continuity. Resolve the verified successor binding in `rehydration/NATIVE_MIGRATION_BINDINGS_R28.json`. Use context-specific next action controls, not automatic dispatch; if controls are unavailable give the exact command. No unrelated activation or unverified execution claims.

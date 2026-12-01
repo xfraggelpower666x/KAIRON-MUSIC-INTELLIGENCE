@@ -12,6 +12,7 @@ def main():
     c=s.add_parser('compile');c.add_argument('track_id');c.add_argument('renderer')
     c=s.add_parser('feedback');c.add_argument('track_id');c.add_argument('renderer');c.add_argument('observation');c.add_argument('--evidence',default='USER_REPORTED');c.add_argument('--artifact')
     args=a.parse_args();command=args.command
+    if command != 'help': p._require_storage()
     if command=='help':out=p.load(p.ROOT/'registry'/'triggers.json')
     elif command=='systemstart':out=p.start()
     elif command in ('status','rehydrate'):out=p.rehydrate()

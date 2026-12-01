@@ -10,6 +10,7 @@ RELATIONS={'CAUSES','CONSTRAINS','SUPPORTS','CONFLICTS','TRANSFORMS','RETURNS_WI
 class GraphError(ValueError):pass
 
 def paths(track_id):
+    p._require_storage()
     if not isinstance(track_id,str) or not track_id or '/' in track_id or '\\' in track_id or '..' in track_id:
         raise GraphError('INVALID_TRACK_ID')
     return p.DATA/'tracks'/f'{track_id}.json',p.DATA/'relations'/f'{track_id}.json'

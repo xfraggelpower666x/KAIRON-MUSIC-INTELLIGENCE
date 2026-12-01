@@ -10,6 +10,7 @@ def main():
     assess = sub.add_parser("assess")
     assess.add_argument("track_id")
     args = parser.parse_args()
+    p._require_storage()
     track = p.load(p.DATA / "tracks" / f"{args.track_id}.json")
     result = semantic.assess(track)
     print(json.dumps(result, ensure_ascii=False, indent=2))

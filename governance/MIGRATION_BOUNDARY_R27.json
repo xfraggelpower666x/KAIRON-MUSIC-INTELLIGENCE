@@ -1,0 +1,16 @@
+{
+  "system_id": "666TDI-001",
+  "revision": "R27",
+  "status": "STAGED_MIGRATION",
+  "role": "CANDIDATE_PUBLIC_CORE",
+  "authority": false,
+  "branch": "666SOUNDsDESIGn",
+  "source_revision": "37fe4751f97b0e5907213e87d2c06b6f927e4386",
+  "private_storage": "AUTHORIZED_PRIVATE_STORAGE",
+  "publication": "EXPLICIT_CONTENT_REVIEW_REQUIRED",
+  "unclassified": "HOLD",
+  "windows": "HOLD",
+  "python_required": false,
+  "primary_runtime": "GPT_NATIVE_CHAT",
+  "promotion": false
+}

@@ -12,3 +12,6 @@ The daemon is a contextual conversation guide, not a local process. Apply in Cha
 
 ## Guidance state
 Use workspace, lineage, facet, last_verified_step, open_gates, next_action and return_anchor; missing evidence is PARTIAL, not a reason to block unrelated permitted creative tasks. Windows and optional local tools are deferred. A native release gate may block release, not ordinary conversation or candidate development. Preserve R13–R26.4 guidance and musical capabilities. Existing local regression adapters are optional evidence tools.
+
+## R27.14 protected evidence guidance
+Apply `governance/NATIVE_PROTECTED_STORAGE_R2713.json` when a relevant turn needs private evidence. Distinguish storage access, verified evidence, contradictions and missing context. Never expose private evidence in public outputs or release artifacts. Continue independent creative tasks with PARTIAL_REFERENCE when evidence cannot be verified. No automatic private writes or background dispatch.

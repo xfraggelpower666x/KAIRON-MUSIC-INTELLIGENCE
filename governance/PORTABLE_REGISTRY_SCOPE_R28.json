@@ -1,0 +1,34 @@
+{
+  "schema": "KAIRON_R28_PORTABLE_REGISTRY_SCOPE_V1",
+  "system_id": "666TDI-001",
+  "source_commit": "37fe4751f97b0e5907213e87d2c06b6f927e4386",
+  "classification": "PUBLIC_TECHNICAL_REFERENCE_NO_TRACK_PAYLOAD",
+  "originals": [
+    {
+      "path": "source/registry/triggers.json",
+      "sha": "498f452996a9ffac59bb683cbfc718e685ea4d6e"
+    },
+    {
+      "path": "source/registry/identity_current.json",
+      "sha": "4e95f66309ff20034004a2ddca77177bc1c5a2ac"
+    },
+    {
+      "path": "source/registry/additive_modules.json",
+      "sha": "13ead0deb4ed39242ff4bf827c7fae01522a8a21"
+    },
+    {
+      "path": "source/registry/source_registry.json",
+      "sha": "15a8eb5ede6077e001e9b394a1de4c37cbecaa56"
+    }
+  ],
+  "scope": "OPTIONAL_PORTABLE_ENGINE_HISTORICAL_ONLY",
+  "native_trigger_authority": "triggers/TRIGGER_REGISTRY.json",
+  "native_identity": "whole/KAIRON_CONTRACT.json",
+  "native_registry": "rehydration/NATIVE_MIGRATION_BINDINGS_R28.json",
+  "historical_trigger_installation": false,
+  "zip_backup_policy": "HISTORICAL_NOT_ACTIVE",
+  "foreign_reference_activation": false,
+  "production_promotion": false,
+  "python_required": false,
+  "windows": "HOLD"
+}

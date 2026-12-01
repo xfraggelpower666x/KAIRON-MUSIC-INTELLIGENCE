@@ -1,0 +1,307 @@
+{
+  "schema": "666TDI_ADDITIVE_MODULE_REGISTRY_V1",
+  "system_id": "666TDI-001",
+  "current_base": "EXISTING_V2.5_CURRENT_UNCHANGED",
+  "default_policy": "CANDIDATE_ADDITIVE_NOT_AUTOPROMOTED",
+  "modules": {
+    "character_continuity": {
+      "description": "666TDI character, masculine, experience-based growth; no LYVRA self-import",
+      "source": "LYVRA_CHARACTER_INTELLIGENCE_FOUNDATION_v1_0_0.md",
+      "status": "IMPLEMENTED_PARTIAL",
+      "not_audio_verified": true
+    },
+    "temporal_feedback": {
+      "description": "Layered immediate, later, technical feedback; no silent supersession",
+      "source": "LYVRA_CUMULATIVE_ADAPTIVE_TEMPORAL_FEEDBACK_PROTOCOL_v1_0_0.md",
+      "status": "IMPLEMENTED_PARTIAL",
+      "not_audio_verified": true
+    },
+    "controlled_aperture": {
+      "description": "Geometry of pressure projection with stable core",
+      "source": "LYVRA_CONTROLLED_OUTPUT_APERTURE_MODULATION_COAM_v1_0_0.md",
+      "status": "IMPLEMENTED_PARTIAL",
+      "not_audio_verified": true
+    },
+    "predictive_tension": {
+      "description": "Expected anchor and structured eventual resolution",
+      "source": "Eingefügter Text(1).txt",
+      "status": "IMPLEMENTED_PARTIAL",
+      "not_audio_verified": true
+    },
+    "embodied_pressure": {
+      "description": "Load, decompression, impact return, afterpressure",
+      "source": "Eingefügter Text(1).txt",
+      "status": "IMPLEMENTED_PARTIAL",
+      "not_audio_verified": true
+    },
+    "sound_object_lifecycle": {
+      "description": "Emergence-motion-transformation-termination, no fixed re-use",
+      "source": "Eingefügter Text(1).txt",
+      "status": "IMPLEMENTED_PARTIAL",
+      "not_audio_verified": true
+    },
+    "psychoacoustic_conflict": {
+      "description": "Priority-based candidate repair, stem evidence required",
+      "source": "Eingefügter Text(1).txt",
+      "status": "IMPLEMENTED_PARTIAL",
+      "not_audio_verified": true
+    },
+    "protected_autonomy": {
+      "description": "Task fidelity separate from quality, candidate creative mutation",
+      "source": "LYVRA_CREATIVE_AUTONOMY_META_LEARNING_AND_VISUAL_TRUTH_ARCHITECTURE_FULL_FIDELITY_v1_1_0.md",
+      "status": "CONCEPT_REGISTERED",
+      "not_audio_verified": true
+    },
+    "album_role": {
+      "description": "Role classification as non-binding musical interpretation",
+      "source": "LYVRA_ALBUM_DYNAMIC_ROLE_CLASSIFIER_LADRC_v1_0_0.md",
+      "status": "CONCEPT_REGISTERED",
+      "not_audio_verified": true
+    },
+    "renderer_laboratory": {
+      "description": "Renderer-specific semantics, controlled tests, no authority override",
+      "source": "ChatGPT_AI-Song-Generator-Analyse_20261121-0700(1).pdf",
+      "status": "CONCEPT_REGISTERED",
+      "not_audio_verified": true
+    },
+    "source_fidelity": {
+      "description": "Preserve source meaning and current track context",
+      "source": "LYVRA native readback 2026-11-21",
+      "status": "CONCEPT_REGISTERED",
+      "not_audio_verified": true
+    },
+    "legacy_guards_reference": {
+      "description": "Earlier 1.9/1.12 cost and runtime gates for review, no autopromotion",
+      "source": "historical LYVRA archives",
+      "status": "CONCEPT_REGISTERED",
+      "not_audio_verified": true
+    },
+    "style_lineage_context": {
+      "status": "ADDITIVE_LOCAL",
+      "purpose": "Historical genre families as optional evidence, never unconditional defaults"
+    },
+    "one_week_reflection": {
+      "status": "ADDITIVE_LOCAL",
+      "purpose": "Provisional seven-day observations with no scheduled deletion or promotion"
+    },
+    "role_surface_separation": {
+      "status": "ADDITIVE_LOCAL",
+      "purpose": "Music authoring distinct from HTML code and autonomous deployment"
+    },
+    "source_traceability": {
+      "status": "ADDITIVE_LOCAL",
+      "purpose": "Historical excerpts remain non-authoritative, source-specific and conflict aware"
+    },
+    "legacy_field_contract_guard": {
+      "status": "ADDITIVE_LOCAL",
+      "purpose": "Conflicting older output orders never overwrite current target renderer contract"
+    },
+    "character_masculine_guard": {
+      "status": "ADDITIVE_LOCAL",
+      "purpose": "666TDI male pronouns only in new character runtime; imported LYVRA text inert"
+    },
+    "relational_music_pattern_bridge": {
+      "status": "ADDITIVE_LOCAL_R07",
+      "scope": "TRACK_LOCAL_READONLY_EVALUATION",
+      "purpose": "Connect historical music pattern candidates with 666TDI track causal graph using function witnesses, counterrelations, provenance and explicit reviewed association",
+      "no_auto_promotion": true,
+      "no_audio_claim": true,
+      "source": "registry/r06_music_candidates.json"
+    },
+    "causal_audio_feedback_engine": {
+      "status": "ADDITIVE_LOCAL_R08",
+      "scope": "LOCAL_MEASUREMENT_AND_SCOPED_FEEDBACK",
+      "purpose": "Measure actual PCM audio and stem signals; compare quantitative targets; preserve hashes, uncertainty and reviewed hypotheses",
+      "no_automatic_global_learning": true,
+      "no_foreign_repository_writes": true
+    },
+    "semantic_music_intelligence": {
+      "status": "ADDITIVE_LOCAL_R09",
+      "scope": "TRACK_LOCAL_READ_ONLY_FUNCTION_INTERPRETATION",
+      "purpose": "Interpret creator language as musical jobs, distinguish support from negated/avoided constraints, expose potential function collisions and explain design rationale",
+      "no_audio_claim": true,
+      "no_renderer_override": true,
+      "no_global_learning": true,
+      "source": "engine/semantic_intelligence.py"
+    },
+    "creative_causal_emergence": {
+      "status": "ADDITIVE_LOCAL_R10",
+      "scope": "TRACK_LOCAL_READ_ONLY_FUNCTION_RELATIONSHIPS",
+      "purpose": "Derive evidence-bound musical relations and candidate emergent effects from R0.9 semantic functions; preserve productive tension and expose counterfactuals.",
+      "source": "engine/creative_causal.py",
+      "no_audio_claim": true,
+      "no_renderer_override": true,
+      "no_global_learning": true,
+      "no_automatic_repair": true
+    },
+    "visual_daemon_r11": {
+      "status": "LOCAL_IMPLEMENTATION_HOST_ACCEPTANCE_OPEN",
+      "purpose": "Neon-Cyber guided visual preanalysis over existing R0.9/R1.0 intelligence",
+      "module": "engine/daemon_cli.py",
+      "ui": "engine/daemon_static/index.html",
+      "scope": "LOCALHOST_READ_ONLY_PREANALYSIS",
+      "required_device_preflight": true,
+      "no_suno_api_calls": true,
+      "no_automatic_audio": true,
+      "no_global_learning": true,
+      "no_foreign_authority": true
+    },
+    "track_preanalysis_r12": {
+      "status": "ADDITIVE_LOCAL_SOURCE_R12_HOST_ACCEPTANCE_OPEN",
+      "source": "engine/track_preanalysis.py",
+      "consumes": [
+        "R09_SEMANTIC_FUNCTIONS",
+        "R10_CREATIVE_CAUSAL"
+      ],
+      "provides": [
+        "CHAPTER_PLAN",
+        "LAYER_MATRIX",
+        "EVIDENCE_BOUNDED_ALTERNATIVES",
+        "OPTIONAL_BAR_ALLOCATION"
+      ],
+      "no_autonomous_composer": true,
+      "no_rendered_timeline_claim": true,
+      "no_audio_measurement": true,
+      "no_suno_execution": true,
+      "no_global_learning": true,
+      "no_foreign_authority": true
+    },
+    "device_output_r13": {
+      "status": "ADDITIVE_SOURCE_IMPLEMENTED_HOST_ACCEPTANCE_OPEN",
+      "module": "engine/device_output.py",
+      "purpose": "Three creator-evidence-scoped output translations for iPhone Suno Custom with/without optional Main and PC Browser",
+      "outputs": [
+        "TITLE",
+        "EXTENDED",
+        "STYLE",
+        "LYRICS"
+      ],
+      "optional_main_input": "IPHONE_ONLY_EXPLICIT",
+      "pc_slider": "ONLY_CREATOR_CONFIRMED_VISIBLE",
+      "utf16_budget_source": "CREATOR_REPORTED_REFERENCE_ONLY",
+      "no_autonomous_composer": true,
+      "no_suno_execution": true,
+      "no_foreign_authority": true,
+      "no_global_learning": true
+    },
+    "creator_evidence_learning_r14": {
+      "status": "LOCAL_SOURCE_IMPLEMENTED_HOST_ACCEPTANCE_OPEN",
+      "source": "engine/creator_learning.py",
+      "ui": "engine/daemon_static/index.html",
+      "storage": "runtime/creator_evidence/",
+      "scope": "EXPLICIT_CREATOR_CONFIRMED_TRACK_LOCAL_OUTCOMES",
+      "purpose": "Compare creator intent and decision against reported Suno result with provenance, contradictory cases and per-track summary",
+      "no_auto_global_promotion": true,
+      "no_audio_claim": true,
+      "no_cross_system_learning": true,
+      "no_autonomous_music_controller": true
+    },
+    "semantic_reinforcement_r198": {
+      "status": "CANDIDATE_LOCAL_REGRESSION_PASS_HOST_OPEN",
+      "scope": "KAIRON_TRACK_LOCAL_CREATOR_REVIEW",
+      "source": "engine/semantic_reinforcement.py",
+      "guard": "engine/semantic_guard.py",
+      "consumer": "engine/device_output.py",
+      "original_commit": "0c5966a0136de308a0bbd78519c3c1c4936917f8",
+      "original_blob": "6c719ca908cde377004bba807609fa1b99a5bd7e",
+      "original_test_blob": "888eca0d628ec88402c9ecdcfa5ba17dedbde02c",
+      "reviewed_variant_requires_creator_approval": true,
+      "no_auto_rewrite": true,
+      "no_audio_claim": true,
+      "no_global_learning": true,
+      "no_foreign_authority": true
+    },
+    "musical_forces_r199": {
+      "status": "CANDIDATE_LOCAL_REGRESSION_PASS_HOST_OPEN",
+      "source": "engine/musical_forces.py",
+      "consumer": "engine/track_preanalysis.py",
+      "tests": "tests/test_musical_forces.py",
+      "reference_blob": "8cfcf32b7ec41c65785521d08e8c6faca62c1664",
+      "scope": "TRACK_LOCAL_CREATOR_REVIEW",
+      "no_auto_promotion": true,
+      "no_audio_claim": true,
+      "no_new_controller": true
+    },
+    "motor_intelligence_r200": {
+      "status": "CANDIDATE_LOCAL_REGRESSION_PASS_HOST_OPEN",
+      "source": "engine/motor_intelligence.py",
+      "consumer": "engine/device_output.py",
+      "tests": "tests/test_motor_intelligence.py",
+      "references": [
+        "6a92e3718db86ab27b75a501d38b05d48a2af739",
+        "4750e7cda4d5e4bf3bd360200b48597fb361cfe8",
+        "36d19a0d14164e8de3d19b022e6f75b4d4821991"
+      ],
+      "no_audio_claim": true,
+      "no_auto_promotion": true,
+      "no_new_controller": true
+    },
+    "production_quality_r201": {
+      "status": "CANDIDATE_LOCAL_REGRESSION_PASS_HOST_OPEN",
+      "source": "engine/production_quality.py",
+      "consumer": "engine/device_output.py",
+      "tests": "tests/test_production_quality.py",
+      "reference_blob": "9a6170b412015191f7e58755f3e1a4e1ce81c4cb",
+      "no_audio_claim": true,
+      "no_auto_promotion": true,
+      "no_new_controller": true
+    },
+    "music_memory_r202": {
+      "status": "CANDIDATE_PUBLISHED_LOCAL_REGRESSION_PASS_HOST_OPEN",
+      "source": "engine/music_memory.py",
+      "consumers": [
+        "engine/creator_learning.py",
+        "engine/production_quality.py",
+        "engine/device_output.py"
+      ],
+      "tests": [
+        "tests/test_music_memory.py",
+        "tests/test_a10_integration.py",
+        "tests/test_historical_memory.py"
+      ],
+      "evidence": "evidence/historical_music_memory.json",
+      "published_commit": "eaac0f78fae5868a4de949139e3c30b025ccfe57",
+      "local_regression_passed": 140,
+      "scope": "TRACK_LOCAL_PROVENANCE_BOUND_REVIEW",
+      "no_audio_claim": true,
+      "no_auto_promotion": true,
+      "no_global_learning": true,
+      "explicit_evidence_root_required": true
+    },
+    "context_preset_r209": {
+      "status": "CANDIDATE_SOURCE_AND_LOCAL_REGRESSION_PASS_HOST_OPEN",
+      "source": "engine/context_preset.py",
+      "consumer": "engine/portable.py::analyze",
+      "tests": "tests/test_context_preset.py",
+      "candidate_types": [
+        "TRACK_ONLY",
+        "PRESET_CANDIDATE",
+        "MANDALA_CANDIDATE"
+      ],
+      "scope": "KAIRON_TRACK_LOCAL_CREATOR_REVIEW",
+      "automatic_preset_save": false,
+      "no_new_authority": true,
+      "no_cross_system_merge": true,
+      "windows_optional": true,
+      "creator_approval_required": true,
+      "audio_verified": false
+    },
+    "mandala_r211": {
+      "status": "CANDIDATE_SOURCE_IMPLEMENTED_FULL_REGRESSION_OPEN",
+      "source": "engine/mandala.py",
+      "consumer": "engine/context_preset.py",
+      "tests": "tests/test_mandala.py",
+      "automatic_promotion": false,
+      "audio_verified": false
+    }
+  },
+  "native_framework_priority_r205": {
+    "system_id": "666TDI-001",
+    "identity_authority": "KAIRON",
+    "native_plugin_count": 1,
+    "plugin_role": "NATIVE_FRAMEWORK_SURFACE",
+    "windows_role": "OPTIONAL_BONUS",
+    "status": "CANDIDATE_POLICY",
+    "source": "whole/KAIRON_CONTRACT.json"
+  }
+}

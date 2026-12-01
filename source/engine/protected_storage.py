@@ -21,4 +21,17 @@ def storage_paths(public_root, configured=None):
     evidence = (root / "source" / "evidence").resolve()
     if root not in runtime.parents or root not in evidence.parents:
         raise ValueError("PRIVATE_STORAGE_PATH_ESCAPE")
+    validate_private_tree(runtime)
+    validate_private_tree(evidence)
     return runtime, evidence
+
+def validate_private_tree(root):
+    """Reject symlinks in existing private storage descendants."""
+    root = Path(root)
+    if root.is_symlink():
+        raise ValueError("PRIVATE_STORAGE_SYMLINK")
+    if root.exists():
+        for directory, dirs, files in os.walk(root, followlinks=False):
+            for name in dirs + files:
+                if (Path(directory) / name).is_symlink():
+                    raise ValueError("PRIVATE_STORAGE_SYMLINK")

@@ -1,0 +1,46 @@
+{
+  "schema": "KAIRON_NATIVE_PROTECTED_STORAGE_V1",
+  "revision": "R27.13",
+  "system_id": "666TDI-001",
+  "status": "CANDIDATE_NATIVE_CONTRACT",
+  "runtime": "GPT_NATIVE_CHAT",
+  "python_required": false,
+  "windows": "HOLD",
+  "storage": {
+    "role": "PRIVATE_STORAGE_ONLY",
+    "repository": "xfraggelpower666x/KAIRON-PRIVATE-VAULT",
+    "branch": "666SOUNDsDESIGn",
+    "required_visibility": "private",
+    "authority": false,
+    "policy": "governance/STORAGE_BOUNDARY_R27.json",
+    "historical_memory": "source/evidence/historical_music_memory.json",
+    "runtime_root": "source/runtime/",
+    "creator_evidence": "source/runtime/creator_evidence/"
+  },
+  "read_protocol": [
+    "Verify authorized connector and private repository visibility",
+    "Resolve fresh vault HEAD and policy at that revision",
+    "Verify system identity, commit-tree-blob membership and record digests",
+    "Read only task-relevant evidence; never copy private records into public source, logs, plugin release or public backup",
+    "Treat missing, inaccessible, invalid or contradictory evidence explicitly; do not silently substitute historical snapshots"
+  ],
+  "missing_evidence": {
+    "status": "PARTIAL",
+    "creative_chat_allowed": true,
+    "claim_verified_memory": false,
+    "automatic_fallback": false
+  },
+  "writes": {
+    "explicit_authorization": true,
+    "private_target_only": true,
+    "prechange_backup": true,
+    "compare_and_swap": true,
+    "direct_readback": true,
+    "automatic_dispatch": false
+  },
+  "release": {
+    "host_acceptance": "OPEN",
+    "portable_adapter": "OPEN",
+    "production_promotion": false
+  }
+}

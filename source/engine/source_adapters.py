@@ -2,11 +2,12 @@
 from __future__ import annotations
 from pathlib import Path
 import json,hashlib,unicodedata
+from .private_resources import read_private_json
 ROOT=Path(__file__).resolve().parents[1]
 class AdapterError(ValueError): pass
 
 def intake_registry():
-    records=json.loads((ROOT/'registry'/'r06_intake_inventory.json').read_text(encoding='utf-8'))
+    records=read_private_json(ROOT.parent, 'inventory')
     if len(records)!=8 or len(set(x['source_id'] for x in records))!=8:
         raise AdapterError('INVENTORY_INCONSISTENT')
     for item in records:
@@ -15,7 +16,7 @@ def intake_registry():
     return records
 
 def candidate_catalog():
-    x=json.loads((ROOT/'registry'/'r06_music_candidates.json').read_text(encoding='utf-8'))
+    x=read_private_json(ROOT.parent, 'catalog')
     if x['system_id']!='666TDI-001' or x['identity']!='666TDI' or x['character_pronouns']!='er/ihn/ihm':
         raise AdapterError('IDENTITY_VIOLATION')
     if any(i['status']!='HISTORICAL_NON_BINDING_CANDIDATE' for group in ('patterns','presets') for i in x[group]):

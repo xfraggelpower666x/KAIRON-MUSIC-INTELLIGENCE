@@ -35,3 +35,12 @@ def validate_private_tree(root):
             for name in dirs + files:
                 if (Path(directory) / name).is_symlink():
                     raise ValueError("PRIVATE_STORAGE_SYMLINK")
+
+def revalidate_bound_paths(public_root, runtime, evidence):
+    """Recheck bound storage before each operation; reject changed path identity."""
+    runtime, evidence = Path(runtime), Path(evidence)
+    root = runtime.parent.parent
+    actual = storage_paths(public_root, root)
+    if actual != (runtime, evidence):
+        raise ValueError("PRIVATE_STORAGE_BINDING_CHANGED")
+    return actual

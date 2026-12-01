@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-from .protected_storage import storage_paths
+from .protected_storage import storage_paths, revalidate_bound_paths
 
 # Explicit opt-in; importing the optional engine does not require private storage.
 DATA = None
@@ -21,6 +21,8 @@ def bind_private_storage(configured=None):
 def _require_storage():
     if DATA is None or HISTORICAL is None:
         bind_private_storage()
+    else:
+        revalidate_bound_paths(ROOT.parent, DATA, HISTORICAL)
 SYSTEM = '666TDI-001'
 VERSION = '2.5.0'
 VALID_EVENTS = {'SESSION_STARTED','TRACK_CREATED','INTENT_ANALYZED','CARD_ACTIVATED','COMPILED','FEEDBACK_RECORDED','LEARNING_PROMOTED','HANDOFF_CREATED'}

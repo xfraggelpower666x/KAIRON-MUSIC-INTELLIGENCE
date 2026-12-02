@@ -1,0 +1,19 @@
+name: KAIRON independent musical regression
+on:
+  push:
+    branches: ['666SOUNDsDESIGn']
+    paths:
+      - '.github/workflows/kairon-independent-musical.yml'
+      - 'acceptance/musical_regression.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  musical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: PYTHONPATH=source python3 acceptance/musical_regression.py

@@ -24,11 +24,11 @@ class Isolation(unittest.TestCase):
         self.fixture(self.runtime)
         with self.assertRaisesRegex(ValueError,'HISTORICAL_SOURCE_MISSING'):
             c.music_memory_audit(self.runtime,{},historical_root=self.history)
-    def test_implicit_fallback_diagnostic(self):
+    def test_implicit_fallback_denied(self):
         self.fixture(self.runtime)
         result=c.music_memory_audit(self.runtime,{})
-        print('DIAGNOSTIC_IMPLICIT_FALLBACK_REFERENCE_COUNT='+str(result['reference_count']),flush=True)
-        self.assertEqual(result['reference_count'],1, 'Behavior changed: review isolation finding')
+        print('SECURITY_IMPLICIT_FALLBACK_REFERENCE_COUNT='+str(result['reference_count']),flush=True)
+        self.assertEqual(result['reference_count'],0)
     def test_explicit_symlink_rejected(self):
         self.fixture(self.runtime)
         (self.history/'historical_music_memory.json').symlink_to(self.runtime/'historical_music_memory.json')

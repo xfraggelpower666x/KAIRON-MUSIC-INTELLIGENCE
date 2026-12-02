@@ -165,10 +165,10 @@ def music_memory_audit(root, context, current_track=None, *, historical_root=Non
   if "music_context" in row and row.get("creator_confirmed") is True:
    record={**base,"context":row["music_context"],"creator_confirmed":True,"decision_id":row["category"]+":"+row["decision_id"],"rating":row["rating"],"observed_outcome":row["observed_outcome"]}
    record["sha256"]=music_memory.digest(record); feedback.append(record)
- historical=Path(root if historical_root is None else historical_root).resolve()/"historical_music_memory.json"
+ historical=None if historical_root is None else Path(historical_root).resolve()/"historical_music_memory.json"
  if historical_root is not None and not historical.is_file(): raise ValueError("HISTORICAL_SOURCE_MISSING")
  observations=[]; notes=[]
- if historical.exists():
+ if historical is not None and historical.exists():
   if historical.is_symlink(): raise ValueError("HISTORICAL_SYMLINK")
   data=json.loads(historical.read_text(encoding="utf-8"))
   if data.get("schema")!="KAIRON_HISTORICAL_MEMORY_R20_2" or data.get("system_id")!=SYSTEM_ID: raise ValueError("HISTORICAL_SCOPE")

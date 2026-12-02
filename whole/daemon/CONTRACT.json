@@ -209,5 +209,19 @@
     "release_gates_do_not_block_creative_chat": true,
     "automatic_dispatch": false,
     "host_acceptance": "OPEN"
+  },
+  "r28_migration_resolution": {
+    "status": "STAGED_NON_AUTHORITY",
+    "historical_adapter_fields": "REFERENCE_ONLY_NOT_EXECUTION_BINDINGS",
+    "native_guidance": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+    "native_registry": "rehydration/NATIVE_MIGRATION_BINDINGS_R28.json",
+    "root_lock": "governance/GPT_NATIVE_ROOT_LOCK_R263.json",
+    "runtime_binding_storage": "AUTHORIZED_PRIVATE_VAULT",
+    "runtime_binding": "migration/runtime_candidates/R28/BINDINGS.json",
+    "execution_allowed": false,
+    "python_default": "DENY",
+    "development": "HOLD",
+    "windows": "HOLD",
+    "promotion": false
   }
 }

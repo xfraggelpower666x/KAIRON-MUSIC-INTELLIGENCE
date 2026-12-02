@@ -21,9 +21,11 @@
       "status": "EXACT"
     },
     "whole/daemon/CONTRACT.json": {
-      "sha": "15cead323e306c6b93e5176d6e933afa6b9b9378",
+      "sha": "afded60f492321d048ecbe070224d301acaf6687",
       "original_sha": "15cead323e306c6b93e5176d6e933afa6b9b9378",
-      "status": "EXACT"
+      "status": "CANDIDATE_BOUND",
+      "previous_sha": "15cead323e306c6b93e5176d6e933afa6b9b9378",
+      "change": "R28_PUBLIC_CONTENT_AUTHORITY_BINDING_REPAIR"
     },
     "triggers/TRIGGER_REGISTRY.json": {
       "sha": "8695302d852a84dfe833bff89b9daca5c85ab98e",
@@ -200,10 +202,10 @@
       "status": "CANDIDATE_BOUND"
     },
     "rehydration/GPT_NATIVE_EXECUTION_R264.md": {
-      "sha": "84c8184ce92bff14d0529cc98797c90aef3a3073",
+      "sha": "b03a5b89f686a6d5deec9003e34719a8760160d9",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_AUTHORIZED_STRICT_PYTHON_DEFAULT_DENY",
-      "previous_sha": "834135fcbdcddbbd32a3ca069dd008bd79b7cc28"
+      "change": "R28_PUBLIC_CONTENT_AUTHORITY_BINDING_REPAIR",
+      "previous_sha": "84c8184ce92bff14d0529cc98797c90aef3a3073"
     },
     "source/engine/protected_storage.py": {
       "sha": "25da837621d12932e8ecc98ca059e0216d998664",
@@ -218,8 +220,10 @@
       "status": "CANDIDATE_BOUND"
     },
     "governance/NATIVE_FRAMEWORK_LIFECYCLE.json": {
-      "sha": "1281444a9cd25884a75ad3740dd87efb2bded1aa",
-      "status": "HISTORICAL_ORIGINAL_NOT_CURRENT_AUTHORITY"
+      "sha": "56c198ebac9273a341f9a652990c0a760edaffac",
+      "status": "HISTORICAL_ORIGINAL_NOT_CURRENT_AUTHORITY",
+      "previous_sha": "1281444a9cd25884a75ad3740dd87efb2bded1aa",
+      "change": "R28_PUBLIC_CONTENT_AUTHORITY_BINDING_REPAIR"
     },
     "whole/migration/R26_2_CURRENT_STATE.json": {
       "sha": "fcda1f2d9bd8645b35e76eacb02b62be6bc6204b",

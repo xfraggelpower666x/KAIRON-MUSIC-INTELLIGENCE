@@ -7,7 +7,7 @@
     "repository": "xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM",
     "branch": "integration/kairon-r19-native-20261126",
     "path": "PROJECTS/KAIRON/",
-    "state": "STAGED_CANDIDATE_NOT_PRODUCTIVE"
+    "state": "HISTORICAL_ORIGINAL_NOT_CURRENT_AUTHORITY"
   },
   "native_surfaces": [
     "CHAT",
@@ -63,5 +63,12 @@
     "path": "governance/GPT_NATIVE_ROOT_LOCK_R263.json",
     "revision": "R26.3",
     "mandatory": true
+  },
+  "migration_candidate": {
+    "repository": "xfraggelpower666x/KAIRON-MUSIC-INTELLIGENCE",
+    "branch": "666SOUNDsDESIGn",
+    "registry": "rehydration/NATIVE_MIGRATION_BINDINGS_R28.json",
+    "authority": false,
+    "production_promotion": false
   }
 }

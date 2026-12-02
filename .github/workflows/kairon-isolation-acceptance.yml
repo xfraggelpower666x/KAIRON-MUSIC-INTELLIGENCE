@@ -1,15 +1,17 @@
 name: KAIRON isolation and historical acceptance
 on:
-  push:
-    branches: ['666SOUNDsDESIGn']
-    paths:
-      - '.github/workflows/kairon-isolation-acceptance.yml'
-      - 'acceptance/isolation_regression.py'
   workflow_dispatch:
+    inputs:
+      creator_authorized_python:
+        description: 'Current explicit creator authorization for this Python task only'
+        required: true
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
   isolation:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.creator_authorized_python == true }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

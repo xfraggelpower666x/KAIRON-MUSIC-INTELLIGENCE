@@ -1,17 +1,17 @@
 name: KAIRON independent storage regression
 on:
-  push:
-    branches: ['666SOUNDsDESIGn']
-    paths:
-      - '.github/workflows/kairon-independent-storage.yml'
-      - 'source/engine/protected_storage.py'
-      - 'source/engine/private_resources.py'
-      - 'tests/**'
   workflow_dispatch:
+    inputs:
+      creator_authorized_python:
+        description: 'Current explicit creator authorization for this Python task only'
+        required: true
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
   storage-regression:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.creator_authorized_python == true }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

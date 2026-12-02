@@ -29,16 +29,14 @@
     ],
     "production_required": true,
     "metadata_prefix": "Optional explicit BPM and relevant key, then immediately three distinct positive dark-psychedelic genre anchors before any other descriptive clauses.",
-    "slot_1": "Dark Psychedelic",
-    "slot_2_3": "Two distinct contextually appropriate dark psychedelic musical genres; examples below are open, not rotation",
+    "slot_1": "Dark PsyTrance",
+    "slot_2_3": "Two distinct contextually appropriate complementary dark psychedelic musical genres; vary combination and weight; no fixed rotation",
     "examples": [
       "Dark Full-On Psytrance",
       "Dark Forest Psytrance",
       "Twisted Dark Goa",
-      "Dark Psytrance",
       "Dark Psytechno",
-      "Dark Industrial Psytrance",
-      "Dark Cosmic Dub Psytrance"
+      "Dark Industrial Psytrance"
     ],
     "not_genre_anchors": [
       "psychoacoustic",
@@ -47,8 +45,14 @@
       "internal capability names",
       "negative or excluded genres"
     ],
-    "gate": "HOLD if either final field lacks three distinct leading positive anchors including R05 root, or intervening descriptive text displaces them. Repair then recheck. No silent truncation. Explicit experimental scope per R05 is not production approval.",
-    "position_evidence": "Early priority is a native empirical working assumption, not official Suno weighting proof."
+    "gate": "HOLD if either final field lacks three distinct leading positive anchors including Dark PsyTrance as R05 root, or intervening descriptive text displaces them, or excluded genres are positive anchors. Dark Psychedelic describes sound character, not a genre slot. Repair then recheck; no silent truncation.",
+    "position_evidence": "Early priority is a native empirical working assumption, not official Suno weighting proof.",
+    "sound_character": "Dark Psychedelic",
+    "excluded_genres": [
+      "Core",
+      "Dub",
+      "Hard Techno"
+    ]
   },
   "fields": {
     "LOW": {
@@ -91,7 +95,7 @@
     "no_fixed_frequency_matrix": true,
     "no_fixed_ratio": true
   },
-  "assembly": "Check final literal prompts for genre front, individual functional motor/MID/HIGH cues, R06 integrated maximum clean club mastering, R07 lyrical isolation, R09 meaningful chaos and psychoacoustic language when relevant, UTF16 limits, meaningful emojis and ending. No internal pseudo-commands. Compare actual preceding prompt pairs for anti-sameness; shared root and time authority are not novelty or proof of sameness.",
+  "assembly": "Check final literal prompts for genre front, individual functional motor/MID/HIGH cues, R06 integrated maximum clean club mastering, R07 lyrical isolation, R09 meaningful chaos and psychoacoustic language when relevant, UTF16 limits, meaningful emojis and ending. No internal pseudo-commands. Compare actual preceding prompt pairs for anti-sameness; shared root and time authority are not novelty or proof of sameness. Apply the creator_learning_evolution title and emoji checks before final copy fields; preserve originals and distinguish candidate text compliance from rendered audio.",
   "preserve": "NMI-R01–R09 and prior files, R1.4 Python source, isolated R1.5 candidate, native identities",
   "foreign_activation": false,
   "automatic_promotion": false,
@@ -104,5 +108,19 @@
     "window": "Choose track-specific mixable phrase length, normally 16 or 32 bars when appropriate; not a fixed duration mandate.",
     "prompt": "Include compact functional original BPM/grid and return-to-entry-tempo instruction in both Style and Extended; specify exit behavior in lyric arrangement cues when relevant.",
     "audio_gate": "Prompt compliance is not DJ audio verification. Actual render needs beatgrid inspection, tempo comparison across entry/exit and listening; if unavailable AUDIO_UNVERIFIED/DJ_SYNC_UNVERIFIED. No invented tolerance or guarantee."
+  },
+  "creator_learning_evolution": {
+    "date": "2026-12-02",
+    "previous_blob": "4750e7cda4d5e4bf3bd360200b48597fb361cfe8",
+    "scope": "A01 A02 A03 A04 A05 A06 A07 A08",
+    "title_guard": {
+      "max_utf16": 80,
+      "allowed_pattern": "^[A-Za-z0-9 -]{1,80}$",
+      "preserve_historical_titles": true
+    },
+    "emoji": "Stronger meaningful semantic presence in Extended, Style, lyric directions, mantras and endguard; no fixed quota, no title emoji; preserve sung words and UTF16 limits.",
+    "instruments": "Optional context-selected electric guitar, bass guitar, violin, cello or saxophone; vary playing, timbre, musical interaction and placement; no fixed rotation.",
+    "pressure": "Apply R09 increased perceived pressure and wildness without sacrificing LOW time authority or R06 clean mastering.",
+    "status": "CREATOR_AUTHORIZED_CANDIDATE; AUDIO_UNVERIFIED"
   }
 }

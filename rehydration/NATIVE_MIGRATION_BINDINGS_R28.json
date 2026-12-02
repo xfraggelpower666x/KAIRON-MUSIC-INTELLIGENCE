@@ -9,11 +9,11 @@
   "original_registry": "rehydration/NATIVE_EXECUTION_REGISTRY_R264.json",
   "bindings": {
     "governance/GPT_NATIVE_ROOT_LOCK_R263.json": {
-      "sha": "cbe7e8ab5229d56d67b25d0c2f0302046637a297",
+      "sha": "5635543de1fccdf28ab6ad821c3b86ef7d94e6aa",
       "original_sha": "fb6131d809d763e2f06135a1e928ade5cd7107df",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "fb6131d809d763e2f06135a1e928ade5cd7107df",
-      "change": "CREATOR_AUTHORIZED_NATIVE_EXECUTION_DRIFT_GUARD"
+      "previous_sha": "cbe7e8ab5229d56d67b25d0c2f0302046637a297",
+      "change": "CREATOR_AUTHORIZED_STRICT_PYTHON_DEFAULT_DENY"
     },
     "whole/KAIRON_CONTRACT.json": {
       "sha": "bee5f746dcbb16083a07acfe3c443755508727d2",
@@ -181,11 +181,11 @@
       "status": "EXACT"
     },
     "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md": {
-      "sha": "8c53f2b2d7158ce4632282cc7e8c142c4f97f46d",
+      "sha": "cbb27e33f6e11a09d61bdb3dbc221e3a6321c5f8",
       "original_sha": "4f29758806dbde5b381eb09d9eaeb80df475591a",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_AUTHORIZED_NATIVE_EXECUTION_DRIFT_GUARD",
-      "previous_sha": "6c350c578f0f6c70cafc42087f65bbd93d966895"
+      "change": "CREATOR_AUTHORIZED_STRICT_PYTHON_DEFAULT_DENY",
+      "previous_sha": "8c53f2b2d7158ce4632282cc7e8c142c4f97f46d"
     },
     "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json": {
       "sha": "3fb75b4fde8f7192d7655a69f9aa74922ebc51b0",
@@ -200,10 +200,10 @@
       "status": "CANDIDATE_BOUND"
     },
     "rehydration/GPT_NATIVE_EXECUTION_R264.md": {
-      "sha": "834135fcbdcddbbd32a3ca069dd008bd79b7cc28",
+      "sha": "84c8184ce92bff14d0529cc98797c90aef3a3073",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_AUTHORIZED_NATIVE_EXECUTION_DRIFT_GUARD",
-      "previous_sha": "6b37f922873fd8669e116664bf68f2f8e706bea1"
+      "change": "CREATOR_AUTHORIZED_STRICT_PYTHON_DEFAULT_DENY",
+      "previous_sha": "834135fcbdcddbbd32a3ca069dd008bd79b7cc28"
     },
     "source/engine/protected_storage.py": {
       "sha": "25da837621d12932e8ecc98ca059e0216d998664",

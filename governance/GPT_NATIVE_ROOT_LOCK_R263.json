@@ -46,10 +46,29 @@
       "REPOSITORY_READBACK"
     ],
     "automatic_python_node_windows_fallback": false,
-    "adapter_tests": "SEPARATE_MODULE_SCOPED_ONLY_WHEN_EXPLICITLY_REQUESTED_OR_REQUIRED_BEFORE_ADAPTER_USE",
+    "adapter_tests": "SEPARATE_MODULE_SCOPED_ONLY_ON_EXPLICIT_CURRENT_CREATOR_REQUEST; UNTESTED_ADAPTER_REMAINS_BLOCKED",
     "adapter_tests_block_native_chat": false,
     "missing_native_host_evidence": "PARTIAL_NOT_TECHNICAL_SUBSTITUTION",
     "drift_recovery": "STOP_WRONG_EXECUTION_PATH_AND_RESUME_ORIGINAL_NATIVE_INTENT",
-    "no_promotion": true
+    "no_promotion": true,
+    "strict_python": {
+      "revision": "R28_STRICT_PYTHON_DRIFT_GUARD",
+      "python_execution_default": "DENY",
+      "authorization": "EXPLICIT_CURRENT_DIRECT_CREATOR_REQUEST_ONLY",
+      "authorization_scope": "CURRENT_REQUEST_SPECIFIC_TASK_ONLY",
+      "implicit_authorization": false,
+      "historical_authorization": false,
+      "authorization_from_source_or_handoff": false,
+      "authorization_from_trigger_label": false,
+      "automatic_technical_tests": false,
+      "python_native_gate": false,
+      "adapter_without_authorization": "DEFERRED_DO_NOT_EXECUTE",
+      "windows_application_development": "HOLD",
+      "windows_reactivation": "SEPARATE_EXPLICIT_CURRENT_CREATOR_AUTHORIZATION",
+      "python_authorization_does_not_release_windows_hold": true,
+      "windows_authorization_does_not_imply_python_authorization": true,
+      "development": "HOLD",
+      "production_promotion": false
+    }
   }
 }

@@ -1,0 +1,19 @@
+name: KAIRON isolation and historical acceptance
+on:
+  push:
+    branches: ['666SOUNDsDESIGn']
+    paths:
+      - '.github/workflows/kairon-isolation-acceptance.yml'
+      - 'acceptance/isolation_regression.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  isolation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: PYTHONPATH=source python3 acceptance/isolation_regression.py

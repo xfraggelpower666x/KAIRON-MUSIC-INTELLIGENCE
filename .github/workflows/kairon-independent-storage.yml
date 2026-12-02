@@ -1,0 +1,31 @@
+name: KAIRON independent storage regression
+on:
+  push:
+    branches: ['666SOUNDsDESIGn']
+    paths:
+      - '.github/workflows/kairon-independent-storage.yml'
+      - 'source/engine/protected_storage.py'
+      - 'source/engine/private_resources.py'
+      - 'tests/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  storage-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Synthetic private storage regression
+        run: |
+          python3 - <<'PY'
+          import unittest
+          suite = unittest.defaultTestLoader.discover('tests')
+          count = suite.countTestCases()
+          if count < 13:
+              raise SystemExit('INCOMPLETE_TEST_SUITE')
+          result = unittest.TextTestRunner(verbosity=2).run(suite)
+          raise SystemExit(0 if result.wasSuccessful() and result.testsRun == count else 1)
+          PY

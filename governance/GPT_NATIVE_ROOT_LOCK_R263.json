@@ -31,5 +31,25 @@
     "WINDOWS_STUDIO"
   ],
   "production_promotion": false,
-  "host_acceptance": "OPEN"
+  "host_acceptance": "OPEN",
+  "native_execution_drift_guard": {
+    "revision": "R28_NATIVE_EXECUTION_DRIFT_GUARD",
+    "mandatory_before_tool_selection": true,
+    "native_default": "GPT_NATIVE_CHAT_AND_AUTHORIZED_CONNECTORS",
+    "native_tasks": [
+      "MUSICAL_REASONING",
+      "SEMANTIC_CAUSAL_ANALYSIS",
+      "GUIDANCE",
+      "REHYDRATION",
+      "CONTINUITY",
+      "TRIGGER_RESOLUTION",
+      "REPOSITORY_READBACK"
+    ],
+    "automatic_python_node_windows_fallback": false,
+    "adapter_tests": "SEPARATE_MODULE_SCOPED_ONLY_WHEN_EXPLICITLY_REQUESTED_OR_REQUIRED_BEFORE_ADAPTER_USE",
+    "adapter_tests_block_native_chat": false,
+    "missing_native_host_evidence": "PARTIAL_NOT_TECHNICAL_SUBSTITUTION",
+    "drift_recovery": "STOP_WRONG_EXECUTION_PATH_AND_RESUME_ORIGINAL_NATIVE_INTENT",
+    "no_promotion": true
+  }
 }

@@ -9,9 +9,11 @@
   "original_registry": "rehydration/NATIVE_EXECUTION_REGISTRY_R264.json",
   "bindings": {
     "governance/GPT_NATIVE_ROOT_LOCK_R263.json": {
-      "sha": "fb6131d809d763e2f06135a1e928ade5cd7107df",
+      "sha": "cbe7e8ab5229d56d67b25d0c2f0302046637a297",
       "original_sha": "fb6131d809d763e2f06135a1e928ade5cd7107df",
-      "status": "EXACT"
+      "status": "CANDIDATE_BOUND",
+      "previous_sha": "fb6131d809d763e2f06135a1e928ade5cd7107df",
+      "change": "CREATOR_AUTHORIZED_NATIVE_EXECUTION_DRIFT_GUARD"
     },
     "whole/KAIRON_CONTRACT.json": {
       "sha": "bee5f746dcbb16083a07acfe3c443755508727d2",
@@ -179,10 +181,11 @@
       "status": "EXACT"
     },
     "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md": {
-      "sha": "6c350c578f0f6c70cafc42087f65bbd93d966895",
+      "sha": "8c53f2b2d7158ce4632282cc7e8c142c4f97f46d",
       "original_sha": "4f29758806dbde5b381eb09d9eaeb80df475591a",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_AUTHORIZED_MANDATORY_CLICK_CONTINUATION"
+      "change": "CREATOR_AUTHORIZED_NATIVE_EXECUTION_DRIFT_GUARD",
+      "previous_sha": "6c350c578f0f6c70cafc42087f65bbd93d966895"
     },
     "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json": {
       "sha": "3fb75b4fde8f7192d7655a69f9aa74922ebc51b0",
@@ -197,9 +200,10 @@
       "status": "CANDIDATE_BOUND"
     },
     "rehydration/GPT_NATIVE_EXECUTION_R264.md": {
-      "sha": "6b37f922873fd8669e116664bf68f2f8e706bea1",
+      "sha": "834135fcbdcddbbd32a3ca069dd008bd79b7cc28",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_AUTHORIZED_MANDATORY_CLICK_CONTINUATION"
+      "change": "CREATOR_AUTHORIZED_NATIVE_EXECUTION_DRIFT_GUARD",
+      "previous_sha": "6b37f922873fd8669e116664bf68f2f8e706bea1"
     },
     "source/engine/protected_storage.py": {
       "sha": "25da837621d12932e8ecc98ca059e0216d998664",

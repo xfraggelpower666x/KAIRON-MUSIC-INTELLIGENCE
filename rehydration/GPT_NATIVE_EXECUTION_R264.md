@@ -22,3 +22,6 @@ Resolve `native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json` and the priv
 
 ## R28 persistent visual continuation
 On every KAIRON response apply the mandatory clickable continuation policy in `whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md`, including failed or partial work and continuity. Resolve the verified successor binding in `rehydration/NATIVE_MIGRATION_BINDINGS_R28.json`. Use context-specific next action controls, not automatic dispatch; if controls are unavailable give the exact command. No unrelated activation or unverified execution claims.
+
+## R28 mandatory native execution drift guard
+Before selecting tools or proposing a continuation, classify the actual creator intent. Musical reasoning, semantic/causal relations, guidance, rehydration, trigger resolution, continuity and direct repository evidence are GPT-native tasks: execute in chat with authorized connectors, not Python, Node or Windows. Never substitute adapter tests for native host evidence or make deferred adapters a native-chat gate. Technical tests are separate, module-scoped, only for an explicitly requested technical task or before actual adapter use; respect explicit prohibitions and HOLD. If execution drifts, stop the wrong path and resume the original native intent in the same turn where possible. Missing host evidence remains PARTIAL. No automatic dispatch or promotion.

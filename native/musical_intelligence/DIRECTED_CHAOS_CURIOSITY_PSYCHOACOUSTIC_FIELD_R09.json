@@ -34,7 +34,7 @@
       "not_required": "No constant maximal density, no compulsory chaos in every section"
     },
     "curiosity": {
-      "meaning": "Neugier explores; Kuriosität creates unusual relations within current Dark Psychedelic identity",
+      "meaning": "Neugier explores; Kuriosität creates unusual relations within Dark PsyTrance genre identity and Dark Psychedelic sound character",
       "examples": [
         "percussion assumes melodic function",
         "acid phrase answers vocal rhythm",
@@ -79,5 +79,14 @@
   "preserve": "NMI-R01–R08, all previous files and identities, R1.4 program source, isolated R1.5 candidate",
   "foreign_activation": false,
   "new_controller": false,
-  "implementation": "GPT-native additive knowledge and workflow; existing Python source unchanged"
+  "implementation": "GPT-native additive knowledge and workflow; existing Python source unchanged",
+  "creator_learning_evolution": {
+    "date": "2026-12-02",
+    "previous_blob": "2ecd7861730dc501c21f3650d71d1cdb918a26a5",
+    "scope": "A04 A05 A07",
+    "pressure": "Increase perceived physical, temporal, emotional and spatial pressure through controlled sub, transient contrast, rhythmic expectation, resonant interaction and near/far movement; not simply louder, faster or more effects.",
+    "wildness": "Increase psychedelic wildness and spontaneous reciprocal musical events, with continuous evolving micro-events where appropriate. Avoid over-specified competing instructions; keep physical timing, clarity and dynamic contrast.",
+    "evidence": "CREATOR_DIRECT; isolated acoustic causality UNVERIFIED",
+    "fixed_recipe": false
+  }
 }

@@ -53,14 +53,18 @@
       "status": "EXACT"
     },
     "native/musical_intelligence/DIRECTED_CHAOS_CURIOSITY_PSYCHOACOUSTIC_FIELD_R09.json": {
-      "sha": "2ecd7861730dc501c21f3650d71d1cdb918a26a5",
+      "sha": "8a1949d04986cb50a5a6114862c9aaadd16eab66",
       "original_sha": "2ecd7861730dc501c21f3650d71d1cdb918a26a5",
-      "status": "EXACT"
+      "status": "CANDIDATE_BOUND",
+      "previous_sha": "2ecd7861730dc501c21f3650d71d1cdb918a26a5",
+      "change": "CREATOR_AUTHORIZED_MUSICAL_LEARNING_20261202"
     },
     "native/musical_intelligence/GENRE_FRONT_MOTOR_MID_HIGH_R10.json": {
-      "sha": "4750e7cda4d5e4bf3bd360200b48597fb361cfe8",
+      "sha": "d6e4010a8fe57261a303e4a3b990f763daa9468f",
       "original_sha": "4750e7cda4d5e4bf3bd360200b48597fb361cfe8",
-      "status": "EXACT"
+      "status": "CANDIDATE_BOUND",
+      "previous_sha": "4750e7cda4d5e4bf3bd360200b48597fb361cfe8",
+      "change": "CREATOR_AUTHORIZED_MUSICAL_LEARNING_20261202"
     },
     "native/musical_intelligence/GENRE_MOTOR_DJ_REGRESSION_R10.json": {
       "sha": "36d19a0d14164e8de3d19b022e6f75b4d4821991",
@@ -88,14 +92,18 @@
       "status": "EXACT"
     },
     "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R05.md": {
-      "sha": "2ea953a9f97723214a6e43558e1908f449f3def2",
+      "sha": "083b1f47b1031bd9cc733611cd3b7e64beb39f66",
       "original_sha": "2ea953a9f97723214a6e43558e1908f449f3def2",
-      "status": "EXACT"
+      "status": "CANDIDATE_BOUND",
+      "previous_sha": "2ea953a9f97723214a6e43558e1908f449f3def2",
+      "change": "CREATOR_AUTHORIZED_MUSICAL_LEARNING_20261202"
     },
     "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R06.md": {
-      "sha": "efd704940a714a258ff6aa8334bd564e3142653c",
+      "sha": "1831ff587ce894513683a5841cef6af10a0a4d88",
       "original_sha": "efd704940a714a258ff6aa8334bd564e3142653c",
-      "status": "EXACT"
+      "status": "CANDIDATE_BOUND",
+      "previous_sha": "efd704940a714a258ff6aa8334bd564e3142653c",
+      "change": "CREATOR_AUTHORIZED_MUSICAL_LEARNING_20261202"
     },
     "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R07.md": {
       "sha": "da1fa85dd710d4346fb78c8eabda23c61b4f015c",
@@ -113,9 +121,11 @@
       "status": "EXACT"
     },
     "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md": {
-      "sha": "16643529462e8ad5b40660781ba75d1c60feb97a",
+      "sha": "6f1d51cee8be4a304a9a09e99e568841fe9f9dbc",
       "original_sha": "16643529462e8ad5b40660781ba75d1c60feb97a",
-      "status": "EXACT"
+      "status": "CANDIDATE_BOUND",
+      "previous_sha": "16643529462e8ad5b40660781ba75d1c60feb97a",
+      "change": "CREATOR_AUTHORIZED_MUSICAL_LEARNING_20261202"
     },
     "native/musical_intelligence/MUSICAL_FORCES_REGRESSION_R09.json": {
       "sha": "8cfcf32b7ec41c65785521d08e8c6faca62c1664",
@@ -256,10 +266,12 @@
       "storage": "PUBLIC_CORE"
     },
     "native/musical_intelligence/DARK_PSYCHEDELIC_PRODUCTION_GUARD_R05.json": {
-      "sha": "6a92e3718db86ab27b75a501d38b05d48a2af739",
+      "sha": "9233b1041c4f4dce49041ec310cddea797d78f28",
       "original_sha": "6a92e3718db86ab27b75a501d38b05d48a2af739",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
-      "status": "EXACT_PRIVATE"
+      "status": "CANDIDATE_BOUND_PRIVATE",
+      "previous_sha": "6a92e3718db86ab27b75a501d38b05d48a2af739",
+      "change": "CREATOR_AUTHORIZED_MUSICAL_LEARNING_20261202"
     },
     "native/musical_intelligence/LYRICAL_INTELLIGENCE_R02.json": {
       "sha": "49e78c31226bb50339d90e079ec77a6657401254",
@@ -268,10 +280,12 @@
       "storage": "PUBLIC_CORE"
     },
     "native/musical_intelligence/PRODUCTION_QUALITY_ANTI_SAMENESS_R06.json": {
-      "sha": "9a6170b412015191f7e58755f3e1a4e1ce81c4cb",
+      "sha": "ab431a8657dc1b43ffc57654c054b1a2b68a0507",
       "original_sha": "9a6170b412015191f7e58755f3e1a4e1ce81c4cb",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
-      "status": "EXACT_PRIVATE"
+      "status": "CANDIDATE_BOUND_PRIVATE",
+      "previous_sha": "9a6170b412015191f7e58755f3e1a4e1ce81c4cb",
+      "change": "CREATOR_AUTHORIZED_MUSICAL_LEARNING_20261202"
     },
     "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json": {
       "sha": "1a0e127ebfb72ca28d543bdb7c60c446487d75cb",
@@ -335,6 +349,31 @@
     "private_resolution": "fresh authorized vault head and exact blob; no fallback to public source",
     "historical_release_and_manifest": "REFERENCE_ONLY_NOT_CURRENT",
     "runtime_acceptance": "OPEN",
+    "production_promotion": false
+  },
+  "musical_learning_evolution": {
+    "date": "2026-12-02",
+    "status": "CANDIDATE_BOUND_SOURCE_ONLY",
+    "authority": "DIRECT_CREATOR_SCOPED_AUTHORIZATION",
+    "evidence": {
+      "path": "source/runtime/creator_evidence/musical_learning_20261202.json",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "sha": "162da2071bc2d1434966cf2a904cff2354a4eba0",
+      "role": "CREATOR_LEARNING_EVIDENCE",
+      "load": "Resolve with fresh authorized vault HEAD and exact blob during native musical rehydration; apply creator corrections as newer candidate guidance; track history is comparison evidence, not a template."
+    },
+    "supersession": "Newer creator root Dark PsyTrance supersedes historical Dark Psychedelic genre root; preserve historical regression evidence as historical, not current validation.",
+    "corrected_contracts": [
+      "native/musical_intelligence/DARK_PSYCHEDELIC_PRODUCTION_GUARD_R05.json",
+      "native/musical_intelligence/PRODUCTION_QUALITY_ANTI_SAMENESS_R06.json",
+      "native/musical_intelligence/DIRECTED_CHAOS_CURIOSITY_PSYCHOACOUSTIC_FIELD_R09.json",
+      "native/musical_intelligence/GENRE_FRONT_MOTOR_MID_HIGH_R10.json",
+      "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R05.md",
+      "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R06.md",
+      "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md"
+    ],
+    "host_acceptance": "OPEN",
+    "technical_regression": "DEFERRED",
     "production_promotion": false
   }
 }

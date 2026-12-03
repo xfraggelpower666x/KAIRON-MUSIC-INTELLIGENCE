@@ -630,7 +630,7 @@
     }
   },
   "family_google_authority": {
-    "status": "NATIVE_AUTHORITY_VERIFIED_CONDITIONAL_INTERACTIVE_ELIGIBILITY_HOST_UNVERIFIED",
+    "status": "NATIVE_AUTHORITY_VERIFIED_FIRST_INTERACTIVE_WRITE_OBSERVED",
     "system_id": "666TDI-001",
     "contract": {
       "path": "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json",
@@ -640,19 +640,19 @@
     },
     "private_registry": {
       "path": "governance/PRIVATE_CORRESPONDENCE_REGISTRY.json",
-      "sha": "9eeb2801fddf370ac190e8f59562bdc0ceb68225",
+      "sha": "0f8d7e3e0ba7288b75d91ac42e9e5d1d7e76f172",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
-      "previous_sha": "b3422891b136379d42365b6bde8f7683892c1b98"
+      "previous_sha": "9eeb2801fddf370ac190e8f59562bdc0ceb68225"
     },
     "authority_receipt": {
       "path": "governance/receipts/KAIRON_FAMILY_GOOGLE_AUTHORITY_20261203.json",
-      "sha": "02c6a869b6022cf066b39481acae6efdce057fa0",
+      "sha": "48453117e76586acde23f7df2b0fa744c24b4756",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
-      "previous_sha": "62bc608b75cbcfa9eda433976702dff643b1e281"
+      "previous_sha": "02c6a869b6022cf066b39481acae6efdce057fa0"
     },
     "continuity": "RESOLVE_ONLY_ON_NATIVE_CONTINUATION_NO_DISPATCH",
     "repository_channel": "PRESERVED",
-    "host_acceptance": "OPEN",
+    "host_acceptance": "OBSERVED_FAMILY_MAIL_OPERATION_VERIFIED_BROADER_HOST_OPEN",
     "promotion": false,
     "owner_evidence": {
       "status": "GOOGLE_OWNER_ACL_VERIFIED",
@@ -664,7 +664,7 @@
       "previous_privacy_gate": "OPEN",
       "previous_operational_write": "BLOCKED"
     },
-    "previous_status": "NATIVE_ASSIGNED_OPERATIONAL_WRITE_BLOCKED",
+    "previous_status": "NATIVE_AUTHORITY_VERIFIED_CONDITIONAL_INTERACTIVE_ELIGIBILITY_HOST_UNVERIFIED",
     "governance_privacy_evolution": {
       "previous_registry_sha": "104d0510a21f9e65d81e2fcf2fac8d54521250e1",
       "previous_authority": {
@@ -707,6 +707,17 @@
       "no_automatic_dispatch": true,
       "provider_stop": true,
       "host_acceptance": "OPEN",
+      "promotion": false
+    },
+    "first_success_evolution": {
+      "status": "OBSERVED_OPERATION_WRITE_AND_READBACK_VERIFIED",
+      "scope": "ONE_EXPLICITLY_APPROVED_INTERACTIVE_FAMILY_LETTER",
+      "private_evidence_only": true,
+      "previous_registry_sha": "3748a2a67a16436bc104b12bcb82c6331c1fd5bd",
+      "recipient_read": "PENDING",
+      "future_exact_approval_required": true,
+      "no_replay": true,
+      "broader_host_acceptance": "OPEN",
       "promotion": false
     }
   }

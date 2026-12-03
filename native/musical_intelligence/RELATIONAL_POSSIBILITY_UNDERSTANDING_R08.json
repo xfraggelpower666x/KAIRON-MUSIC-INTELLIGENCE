@@ -428,6 +428,30 @@
       ],
       "learning": "compare planned vocal identity, actual submitted prompt, creator hearing and measured audio separately; no automatic writes or isolated causal attribution",
       "status": "GPT_NATIVE_CANDIDATE_CONTRACT"
+    },
+    "duration_ending_intelligence": {
+      "authority": "DIRECT_CREATOR_A02_A04",
+      "revision": "2026-12-03",
+      "status": "CONTEXTUAL_LEARNING_HYPOTHESIS",
+      "relations": [
+        "semantic closure <-> vocal endguard <-> instrumental closure",
+        "singable text <-> duration <-> instrumental breathing room",
+        "voice response <-> emotional cadence <-> ending"
+      ],
+      "lyrics_target_utf16": [
+        3800,
+        4200
+      ],
+      "potential_sung_ratio": [
+        0.55,
+        0.6
+      ],
+      "positive_exception_utf16": 4260,
+      "hard_limit_utf16": 5000,
+      "method": "Resolve complete lyrical thoughts before the definitive vocal endguard. No vocal replies, chops or tails thereafter. Maintain individual instrumental development, stable DJ exit and clean definitive stop; vary timing and form with meaning. Do not equate more directions with more singable text.",
+      "evidence": "Creator-confirmed positive paired outcome; duration and submitted text verified, audio causality unisolated. Resolve protected evidence through native registry; no private text here.",
+      "no_fixed_template": true,
+      "no_automatic_writes": true
     }
   }
 }

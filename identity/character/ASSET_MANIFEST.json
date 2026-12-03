@@ -1,0 +1,44 @@
+{
+  "schema": "KAIRON_VISUAL_ASSET_MANIFEST_V1",
+  "system_id": "666TDI-001",
+  "source_commit": "fc2f7ccb540496cd5fd2f009f20571b62ae77e82",
+  "source_tree": "7dce605028d976e9a9b267de71eeee2818438cdb",
+  "storage": "PUBLIC_CORE",
+  "integrity": "EXACT_EXISTING_GIT_BLOBS",
+  "assets": [
+    {
+      "original_path": "3B74EE6C-D50B-4C75-9573-4634A346BC6C.png",
+      "path": "identity/character/KAIRON_SIDE.png",
+      "git_blob_sha": "872f9aa2ade2cf4df59b83b68c5276149185d0b0",
+      "bytes": 1136386,
+      "role": "SIDE",
+      "role_evidence": "VISUALLY_VERIFIED"
+    },
+    {
+      "original_path": "6D7A9C1E-1A91-4C02-BC5C-5BD49D80B8AD.png",
+      "path": "identity/character/KAIRON_FRONT.png",
+      "git_blob_sha": "63f5ddd5ec3293d28bb1937081b1d3406f41ab33",
+      "bytes": 1906088,
+      "role": "FRONT",
+      "role_evidence": "VISUALLY_VERIFIED"
+    },
+    {
+      "original_path": "90746605-4FD1-4227-AB9A-E1BF4C116852.png",
+      "path": "identity/character/KAIRON_CHARACTER_SHEET.png",
+      "git_blob_sha": "ce106ee27fe5ab9a82f1948fed71af8b9004cd5b",
+      "bytes": 3215350,
+      "role": "CHARACTER_SHEET",
+      "role_evidence": "INFERRED_PENDING_VISUAL_READBACK"
+    },
+    {
+      "original_path": "FE772A2A-65B9-483E-8EBF-FAB8F48A7CB1.png",
+      "path": "identity/character/KAIRON_BACK.png",
+      "git_blob_sha": "03b5873a3b6af4ac01c797288437e535a19eb0a6",
+      "bytes": 1472626,
+      "role": "BACK",
+      "role_evidence": "VISUALLY_VERIFIED"
+    }
+  ],
+  "original_root_files_preserved": true,
+  "regeneration": false
+}

@@ -455,9 +455,22 @@
         }
       ],
       "track_memory_count": 7,
-      "status": "NATIVE_SOURCE_BOUND_PLUGIN_PENDING",
+      "status": "RELEASE_BOUND_HOST_OPEN",
       "renderer": "parenthetical audible replies; square-bracket directions; outcome unverified",
-      "host_acceptance": "OPEN"
+      "host_acceptance": "OPEN",
+      "release": {
+        "version": "0.1.7",
+        "release_id": "pluginrel_6b1105dc98d08191ab9b56d92a97b24d",
+        "binding_path": "plugin/release-binding.json",
+        "binding_sha": "ef7e6174e4efc84f2b093896561aa4f2e1a7242a",
+        "receipt_path": "governance/receipts/R28_INDEPENDENCE_ACCEPTANCE.json",
+        "receipt_sha": "46961ed06ccc036f978a9788c08df051fd6796a6",
+        "storage": "AUTHORIZED_PRIVATE_VAULT",
+        "readback": "16_OF_16_EXACT",
+        "scope": "LIVING_VOICE_DELTA_ONLY",
+        "host_acceptance": "OPEN",
+        "promotion": false
+      }
     },
     "duration_ending_evolution": {
       "authority": "DIRECT_CREATOR_A01_A04_A06_A07",
@@ -490,7 +503,7 @@
       "track_memory_count": 8,
       "status": "NATIVE_SOURCE_BOUND_PLUGIN_PENDING",
       "host_acceptance": "OPEN",
-      "plugin_release_017": "PENDING_TRANSPORT",
+      "plugin_release_017": "PUBLISHED_SEPARATE_VOICE_DELTA",
       "causality": "POSITIVE_JOINT_OUTCOME_NOT_ISOLATED"
     },
     "feedback_evidence_evolution": {
@@ -578,9 +591,28 @@
         "historical_state_unchanged": true
       },
       "track_memory_count": 8,
-      "plugin_017": "PRESERVED_PENDING_TRANSPORT",
+      "plugin_017": "PUBLISHED_SEPARATE_VOICE_DELTA_UNCHANGED",
       "host_acceptance": "OPEN",
       "production_promotion": false
+    },
+    "release_closure": {
+      "version": "0.1.7",
+      "release_id": "pluginrel_6b1105dc98d08191ab9b56d92a97b24d",
+      "binding_path": "plugin/release-binding.json",
+      "binding_sha": "ef7e6174e4efc84f2b093896561aa4f2e1a7242a",
+      "receipt_path": "governance/receipts/R28_INDEPENDENCE_ACCEPTANCE.json",
+      "receipt_sha": "46961ed06ccc036f978a9788c08df051fd6796a6",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "readback": "16_OF_16_EXACT",
+      "scope": "LIVING_VOICE_DELTA_ONLY",
+      "host_acceptance": "OPEN",
+      "promotion": false
+    },
+    "continuity_return_anchor": {
+      "receipt": "governance/receipts/R28_INDEPENDENCE_ACCEPTANCE.json",
+      "sha": "46961ed06ccc036f978a9788c08df051fd6796a6",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "next": "INDEPENDENT_NATIVE_HOST_ACCEPTANCE_AND_SEPARATE_FEEDBACK_SOURCE_PARITY"
     }
   }
 }

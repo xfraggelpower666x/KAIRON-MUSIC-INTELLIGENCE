@@ -121,11 +121,11 @@
       "status": "EXACT"
     },
     "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md": {
-      "sha": "546e30322e6fa48841a68bd89c237bf434db9a67",
+      "sha": "7bc31bcda446b81f3bb1587e3b4ba438380a6691",
       "original_sha": "16643529462e8ad5b40660781ba75d1c60feb97a",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "22fb629c03e4df79d4e331dcf76e028d5c4001ef",
-      "change": "CREATOR_AUTHORIZED_LIVING_VOICE_EVOLUTION_20261203",
+      "previous_sha": "546e30322e6fa48841a68bd89c237bf434db9a67",
+      "change": "CREATOR_AUTHORIZED_DURATION_ENDING_LEARNING_20261203",
       "storage": "PUBLIC_CORE"
     },
     "native/musical_intelligence/MUSICAL_FORCES_REGRESSION_R09.json": {
@@ -281,20 +281,20 @@
       "storage": "PUBLIC_CORE"
     },
     "native/musical_intelligence/PRODUCTION_QUALITY_ANTI_SAMENESS_R06.json": {
-      "sha": "c3cef5622862ad17f8a9f7f363f17779b39e68f8",
+      "sha": "49afb693806e9205774fb5ea22dd00b5a9abb033",
       "original_sha": "9a6170b412015191f7e58755f3e1a4e1ce81c4cb",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "status": "CANDIDATE_BOUND_PRIVATE",
-      "previous_sha": "316082dee900b5e49f7704b2d6437aa20785b1a5",
-      "change": "CREATOR_AUTHORIZED_LIVING_VOICE_EVOLUTION_20261203"
+      "previous_sha": "c3cef5622862ad17f8a9f7f363f17779b39e68f8",
+      "change": "CREATOR_AUTHORIZED_DURATION_ENDING_LEARNING_20261203"
     },
     "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json": {
-      "sha": "aa3722b365c8e8279dc6ad5153cb8b7402ab6898",
+      "sha": "87524c3f4acc3b15f26cda76c79fd7484b6384fd",
       "original_sha": "1a0e127ebfb72ca28d543bdb7c60c446487d75cb",
       "status": "CANDIDATE_BOUND",
       "storage": "PUBLIC_CORE",
-      "previous_sha": "ec180bad33bdb9412751557820814fd6cd9e54dc",
-      "change": "CREATOR_AUTHORIZED_LIVING_VOICE_EVOLUTION_20261203"
+      "previous_sha": "aa3722b365c8e8279dc6ad5153cb8b7402ab6898",
+      "change": "CREATOR_AUTHORIZED_DURATION_ENDING_LEARNING_20261203"
     },
     "native/musical_intelligence/RIDERS_AUDIO_EVIDENCE_R04.json": {
       "sha": "180f268b71ed919439b94b119c1997641bc3a6ec",
@@ -339,12 +339,12 @@
       }
     },
     "source/runtime/creator_evidence/track_memory_cards_20261203.json": {
-      "sha": "987879e1a687d8e9e611de1503d44281cb2b5536",
+      "sha": "d0ef5b4bf29f06dda72952906c320a2e2149a4a5",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "status": "CANDIDATE_BOUND_PRIVATE",
       "role": "TRACK_MEMORY_CARDS",
-      "change": "CREATOR_AUTHORIZED_LIVING_VOICE_EVOLUTION_20261203",
-      "previous_sha": "f0bcceae1d340814eba5a2888ebe05af945b7794"
+      "change": "CREATOR_AUTHORIZED_DURATION_ENDING_LEARNING_20261203",
+      "previous_sha": "987879e1a687d8e9e611de1503d44281cb2b5536"
     }
   },
   "pending": [],
@@ -394,31 +394,31 @@
     "bindings": [
       {
         "path": "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json",
-        "sha": "aa3722b365c8e8279dc6ad5153cb8b7402ab6898",
+        "sha": "87524c3f4acc3b15f26cda76c79fd7484b6384fd",
         "storage": "PUBLIC_CORE",
         "role": "RELATIONAL_CARD_CONTRACT"
       },
       {
         "path": "native/musical_intelligence/PRODUCTION_QUALITY_ANTI_SAMENESS_R06.json",
-        "sha": "c3cef5622862ad17f8a9f7f363f17779b39e68f8",
+        "sha": "49afb693806e9205774fb5ea22dd00b5a9abb033",
         "storage": "AUTHORIZED_PRIVATE_VAULT",
         "role": "WHOLE_TRACK_ANTI_SAMENESS"
       },
       {
         "path": "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md",
-        "sha": "546e30322e6fa48841a68bd89c237bf434db9a67",
+        "sha": "7bc31bcda446b81f3bb1587e3b4ba438380a6691",
         "storage": "PUBLIC_CORE",
         "role": "NATIVE_WORKFLOW"
       },
       {
         "path": "source/runtime/creator_evidence/track_memory_cards_20261203.json",
-        "sha": "987879e1a687d8e9e611de1503d44281cb2b5536",
+        "sha": "d0ef5b4bf29f06dda72952906c320a2e2149a4a5",
         "storage": "AUTHORIZED_PRIVATE_VAULT",
         "role": "TRACK_MEMORY_CARDS"
       }
     ],
     "load": "On native musical rehydration, verify fresh heads and exact blobs; apply R08 and R06 with workflow R10 and protected track memories. Current meaning first; compare recent whole-track relationships; no automatic execution or persistent writes.",
-    "supersession": "Current living-card guidance refines previous musical learning; newer R06 and R10 blobs supersede their earlier candidate bindings; historical evidence stays intact. Dark PsyTrance remains root. Voice and response refinements and seven-card memory supersede the preceding four bindings; earlier evidence preserved in previous_bindings and backup.",
+    "supersession": "Current living-card guidance refines previous musical learning; newer R06 and R10 blobs supersede their earlier candidate bindings; historical evidence stays intact. Dark PsyTrance remains root. Voice and response refinements and seven-card memory supersede the preceding four bindings; earlier evidence preserved in previous_bindings and backup. Duration and ending learning with eight-card memory supersedes the preceding voice-evolution source bindings; history retained.",
     "host_acceptance": "OPEN",
     "technical_regression": "DEFERRED",
     "production_promotion": false,
@@ -456,6 +456,40 @@
       "status": "NATIVE_SOURCE_BOUND_PLUGIN_PENDING",
       "renderer": "parenthetical audible replies; square-bracket directions; outcome unverified",
       "host_acceptance": "OPEN"
+    },
+    "duration_ending_evolution": {
+      "authority": "DIRECT_CREATOR_A01_A04_A06_A07",
+      "previous_bindings": [
+        {
+          "path": "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json",
+          "sha": "aa3722b365c8e8279dc6ad5153cb8b7402ab6898",
+          "storage": "PUBLIC_CORE",
+          "role": "RELATIONAL_CARD_CONTRACT"
+        },
+        {
+          "path": "native/musical_intelligence/PRODUCTION_QUALITY_ANTI_SAMENESS_R06.json",
+          "sha": "c3cef5622862ad17f8a9f7f363f17779b39e68f8",
+          "storage": "AUTHORIZED_PRIVATE_VAULT",
+          "role": "WHOLE_TRACK_ANTI_SAMENESS"
+        },
+        {
+          "path": "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md",
+          "sha": "546e30322e6fa48841a68bd89c237bf434db9a67",
+          "storage": "PUBLIC_CORE",
+          "role": "NATIVE_WORKFLOW"
+        },
+        {
+          "path": "source/runtime/creator_evidence/track_memory_cards_20261203.json",
+          "sha": "987879e1a687d8e9e611de1503d44281cb2b5536",
+          "storage": "AUTHORIZED_PRIVATE_VAULT",
+          "role": "TRACK_MEMORY_CARDS"
+        }
+      ],
+      "track_memory_count": 8,
+      "status": "NATIVE_SOURCE_BOUND_PLUGIN_PENDING",
+      "host_acceptance": "OPEN",
+      "plugin_release_017": "PENDING_TRANSPORT",
+      "causality": "POSITIVE_JOINT_OUTCOME_NOT_ISOLATED"
     }
   }
 }

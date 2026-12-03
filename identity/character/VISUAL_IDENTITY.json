@@ -32,5 +32,15 @@
   },
   "status": "STAGED_CANDIDATE",
   "host_acceptance": "OPEN",
-  "promotion": false
+  "promotion": false,
+  "character_sheet_carrier": {
+    "path": "identity/character/90746605-4FD1-4227-AB9A-E1BF4C116852.png",
+    "canonical_path": "identity/character/KAIRON_CHARACTER_SHEET.png",
+    "git_blob_sha": "ce106ee27fe5ab9a82f1948fed71af8b9004cd5b",
+    "source_commit": "4bb5283ec75ad6fa0de83a2c2eb7cb930404d5a8",
+    "bytes": 3215350,
+    "integrity": "EXACT_GIT_BLOB_PARITY",
+    "role_evidence": "CREATOR_CONFIRMED_UPLOAD_VISUAL_READBACK_PENDING",
+    "original_preserved": true
+  }
 }

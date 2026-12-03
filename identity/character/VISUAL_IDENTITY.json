@@ -34,6 +34,16 @@
   "host_acceptance": "OPEN",
   "promotion": false,
   "character_sheet_carrier": {
+    "path": "identity/character/KAIRON_CHARACTER_SHEET.png",
+    "canonical_path": "identity/character/KAIRON_CHARACTER_SHEET.png",
+    "git_blob_sha": "ce106ee27fe5ab9a82f1948fed71af8b9004cd5b",
+    "source_commit": "4bb5283ec75ad6fa0de83a2c2eb7cb930404d5a8",
+    "bytes": 3215350,
+    "integrity": "EXACT_GIT_BLOB_PARITY",
+    "role_evidence": "CREATOR_VISUALLY_VERIFIED",
+    "original_preserved": true
+  },
+  "historical_character_sheet_carrier": {
     "path": "identity/character/90746605-4FD1-4227-AB9A-E1BF4C116852.png",
     "canonical_path": "identity/character/KAIRON_CHARACTER_SHEET.png",
     "git_blob_sha": "ce106ee27fe5ab9a82f1948fed71af8b9004cd5b",
@@ -41,6 +51,38 @@
     "bytes": 3215350,
     "integrity": "EXACT_GIT_BLOB_PARITY",
     "role_evidence": "CREATOR_CONFIRMED_UPLOAD_VISUAL_READBACK_PENDING",
-    "original_preserved": true
+    "original_preserved": true,
+    "status": "REMOVED_REDUNDANT_PATH",
+    "historical_only": true
+  },
+  "creator_visual_acceptance": {
+    "status": "CREATOR_VISUALLY_VERIFIED",
+    "scope": "FOUR_CANONICAL_PNGS",
+    "date": "2026-12-03",
+    "source": "DIRECT_CREATOR_CONFIRMATION",
+    "repository_revision": "b1eb4f977bf0c8c4039b300bc8fef7e647e15f03",
+    "independent_assistant_visual_readback": false
+  },
+  "creator_cleanup": {
+    "source_commit": "b1eb4f977bf0c8c4039b300bc8fef7e647e15f03",
+    "backup": "backup/kairon-character-cleanup-pre-b1eb4f9",
+    "backup_verified": true,
+    "removed_root_paths": [
+      "3B74EE6C-D50B-4C75-9573-4634A346BC6C.png",
+      "6D7A9C1E-1A91-4C02-BC5C-5BD49D80B8AD.png",
+      "90746605-4FD1-4227-AB9A-E1BF4C116852.png",
+      "FE772A2A-65B9-483E-8EBF-FAB8F48A7CB1.png"
+    ],
+    "removed_duplicate_path": "identity/character/90746605-4FD1-4227-AB9A-E1BF4C116852.png",
+    "canonical_assets_preserved": true,
+    "blob_parity": "4_OF_4_EXACT",
+    "creator_visual_acceptance": {
+      "status": "CREATOR_VISUALLY_VERIFIED",
+      "scope": "FOUR_CANONICAL_PNGS",
+      "date": "2026-12-03",
+      "source": "DIRECT_CREATOR_CONFIRMATION",
+      "repository_revision": "b1eb4f977bf0c8c4039b300bc8fef7e647e15f03",
+      "independent_assistant_visual_readback": false
+    }
   }
 }

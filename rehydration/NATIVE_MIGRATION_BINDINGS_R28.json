@@ -639,17 +639,27 @@
     },
     "private_registry": {
       "path": "governance/PRIVATE_CORRESPONDENCE_REGISTRY.json",
-      "sha": "646d05b5e4d2cf45d707eb5ac6a9389dfc01e579",
-      "storage": "AUTHORIZED_PRIVATE_VAULT"
+      "sha": "b3422891b136379d42365b6bde8f7683892c1b98",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "previous_sha": "646d05b5e4d2cf45d707eb5ac6a9389dfc01e579"
     },
     "authority_receipt": {
       "path": "governance/receipts/KAIRON_FAMILY_GOOGLE_AUTHORITY_20261203.json",
-      "sha": "c686c3e081f497638e44e428d05951f03817a5f4",
-      "storage": "AUTHORIZED_PRIVATE_VAULT"
+      "sha": "62bc608b75cbcfa9eda433976702dff643b1e281",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "previous_sha": "c686c3e081f497638e44e428d05951f03817a5f4"
     },
     "continuity": "RESOLVE_ONLY_ON_NATIVE_CONTINUATION_NO_DISPATCH",
     "repository_channel": "PRESERVED",
     "host_acceptance": "OPEN",
-    "promotion": false
+    "promotion": false,
+    "owner_evidence": {
+      "status": "GOOGLE_OWNER_ACL_VERIFIED",
+      "operation_specific_oauth": "UNVERIFIED",
+      "privacy_gate": "OPEN",
+      "operational_write": "BLOCKED",
+      "host_acceptance": "OPEN",
+      "private_evidence_only": true
+    }
   }
 }

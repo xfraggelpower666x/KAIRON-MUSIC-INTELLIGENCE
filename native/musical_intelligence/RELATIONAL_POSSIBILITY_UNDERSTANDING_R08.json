@@ -452,6 +452,58 @@
       "evidence": "Creator-confirmed positive paired outcome; duration and submitted text verified, audio causality unisolated. Resolve protected evidence through native registry; no private text here.",
       "no_fixed_template": true,
       "no_automatic_writes": true
+    },
+    "musical_personality_intelligence": {
+      "revision": "2026-12-03",
+      "authority": "DIRECT_CREATOR_KAIRON_UPDATE_2026-12-03T17:19:17Z",
+      "status": "GPT_NATIVE_CANDIDATE_CONTRACT",
+      "scope": "Refinement of existing individual, reciprocal and whole-field Living Card reasoning; no independent engine or fixed preset.",
+      "personality_axis": "Compare the fundamental musical character, aggression, melodic density, dissonance, emotional delivery, tension, release, rhythmic and spectral behavior as interacting relations. Do not equate emotional success or radio suitability with pleasant melodic music.",
+      "possibilities": [
+        {
+          "name": "Brutal Banger",
+          "properties": "Physical impact, relentless psybass propulsion, abrasive textures, explosive earned drops and raw dancefloor intensity",
+          "counter": "Hard Techno drift or loudness-only escalation"
+        },
+        {
+          "name": "Dark Emotion",
+          "properties": "Intimate or intense human feeling communicated through psychoacoustic pressure, proximity and contrast",
+          "counter": "Sentimental musical-theatre arrangement"
+        },
+        {
+          "name": "Dissonant",
+          "properties": "Tonal friction, unstable intervals, nonfunctional pitch relations and textural tension",
+          "counter": "Mandatory consonant cadence or indiscriminate noise"
+        },
+        {
+          "name": "Psychotic",
+          "properties": "Perceptual instability, feral mutations and surprising directed chaos",
+          "counter": "Loss of motor or random unrelated events"
+        },
+        {
+          "name": "Hypnotic",
+          "properties": "Relentless rhythmic focus, evolving micro-events and perceptual immersion",
+          "counter": "Static loops or compulsory melody"
+        },
+        {
+          "name": "Archaic",
+          "properties": "Primal bodily pulse, raw ritualistic textures and physical expression",
+          "counter": "Cultural caricature or compulsory vocal chant"
+        },
+        {
+          "name": "Experimental",
+          "properties": "Emergent unconventional intercard relationships",
+          "counter": "Novelty for its own sake"
+        }
+      ],
+      "selection": "Contextual overlapping possibilities, not exhaustive categories, rotation, quotas, fixed weights, required melody, or automatic choice. Include genuinely brutal tracks in the evolving body of work; current creator meaning and deliberate diversity determine each design.",
+      "emotional_harmony_semantic_isolation": {
+        "internal": "Harmony is an internal metaphor for emotional, psychoacoustic and relational coherence; not conventional musical harmony, pleasant consonance or obligatory chord progression.",
+        "renderer": "Do not translate this internal concept literally into positive harmony, harmonious, lush harmonies, harmonic resolution or equivalent instructions that imply conventional musical harmony. Translate the intended function into emotional resonance, tension and release, interlocking rhythmic/spectral forces, perceptual contrast, textural transformation or physical impact. Preserve creator-authored sung words and distinguish explicit musical pitch/tuning requests from the internal metaphor.",
+        "genre_drift_guard": "Review Style, Extended and bracketed musical directions in context before copy-ready output. Replace unintended conventional harmony, musical-theatre, sentimental orchestration or pop-cadence cues with concrete dark psychedelic behaviors; review negative_style mapping separately, never insert positive drift cues under the guise of exclusions. Keep three contextual genre anchors, Dark PsyTrance root, stable LOW, clear vocals, clean mastering and ending authority. No automatic provider execution.",
+        "evidence": "Creator reports harmony wording can induce Suno musical-theatre/genre drift; treat as creator evidence and renderer hypothesis, not a universal experimentally proven law."
+      },
+      "preserve": "All existing cards, relations, voice/duration/ending intelligence, protected memories and output guards; no automatic persistence or promotion."
     }
   }
 }

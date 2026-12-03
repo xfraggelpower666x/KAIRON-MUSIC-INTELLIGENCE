@@ -86,5 +86,62 @@
     "cross_system_merge": false,
     "foreign_writes": false,
     "production_promotion": false
+  },
+  "provider_history": [
+    "L.Y.V.R.A. – SUNO – MCP"
+  ],
+  "feedback_evidence": {
+    "revision": "R28_FEEDBACK_EVIDENCE_PERFECT_ENDING_20261203",
+    "authority": "DIRECT_CREATOR_UPDATE_20261203",
+    "activation": "EVERY_DIRECT_CREATOR_FEEDBACK_TURN",
+    "provider": "LyvKai MCP Suno",
+    "native_authority": "KAIRON",
+    "operations": [
+      "library_search",
+      "library_list",
+      "audio_retrieve"
+    ],
+    "execution": "SYNCHRONOUS_GPT_NATIVE_READ_ONLY_ON_FEEDBACK_TURN",
+    "automatic_background_dispatch": false,
+    "identity_match": "Prefer exact clip IDs; otherwise exact title, recent creation window, workspace and submitted prompt match. Retain both variants; ambiguous match remains PARTIAL. Never silently assign A/B.",
+    "evidence": [
+      "clip_id",
+      "retrieved_at",
+      "query",
+      "model",
+      "duration_seconds",
+      "actual_submitted_fields",
+      "utf16_counts",
+      "potential_sung_text_outside_square_brackets",
+      "creator_rating_scope",
+      "limitations"
+    ],
+    "missing": "PARTIAL; retain creator feedback, do not invent duration or audio results; continue track-local reasoning",
+    "ending_feedback": {
+      "preserve_existing": "Ending Quality",
+      "optional_criteria": [
+        "lyrical_completion",
+        "vocal_endguard",
+        "instrumental_closure",
+        "final_impact",
+        "dj_exit_mixability",
+        "perfect_overall_ending"
+      ],
+      "scale": "0–10; unset is null, not zero; separate per version or explicit aggregate",
+      "no_inferred_subscores": true,
+      "creator_hearing_not_measured_audio": true
+    },
+    "learning": "Distinguish design, actual submission, metadata, creator hearing and measured audio; preserve contrary evidence, duration deviations and unknowns. No isolated causality or automatic global promotion.",
+    "private_only": true,
+    "persistent_write": "EXPLICIT_KAIRON_UPDATE_ONLY",
+    "no_credits": true,
+    "no_generation": true,
+    "no_downloads": true,
+    "no_foreign_writes": true,
+    "python": "DEFAULT_DENY",
+    "windows": "HOLD",
+    "host_acceptance": "OPEN",
+    "plugin_017": "PRESERVE_SEPARATE_CANDIDATE_UNCHANGED",
+    "production_promotion": false
   }
 }

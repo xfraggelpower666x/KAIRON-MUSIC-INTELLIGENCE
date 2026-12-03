@@ -358,18 +358,20 @@
       "change": "CREATOR_AUTHORIZED_MY_TASTE_CARD"
     },
     "identity/character/VISUAL_IDENTITY.json": {
-      "sha": "e5e95e63ad192b75d1957854b29cc3490f12d79f",
+      "sha": "5fb829cd5f12f61f3eb8965d188d6203e5b38367",
       "storage": "PUBLIC_CORE",
       "status": "CANDIDATE_BOUND",
       "role": "NATIVE_VISUAL_IDENTITY",
-      "change": "CREATOR_AUTHORIZED_NATIVE_VISUAL_IDENTITY"
+      "change": "CREATOR_AUTHORIZED_FINAL_PNG_CARRIER_BINDING",
+      "previous_sha": "e5e95e63ad192b75d1957854b29cc3490f12d79f"
     },
     "identity/character/ASSET_MANIFEST.json": {
-      "sha": "396903fc2e5f2a02a784c9229c97b3be344b0690",
+      "sha": "5b0057b79ff9d644c27260eba3772b5f58e2d7ea",
       "storage": "PUBLIC_CORE",
       "status": "CANDIDATE_BOUND",
       "role": "ORIGINAL_ASSET_MANIFEST",
-      "change": "CREATOR_AUTHORIZED_NATIVE_VISUAL_IDENTITY"
+      "change": "CREATOR_AUTHORIZED_FINAL_PNG_CARRIER_BINDING",
+      "previous_sha": "396903fc2e5f2a02a784c9229c97b3be344b0690"
     },
     "identity/character/KAIRON_SIDE.png": {
       "sha": "872f9aa2ade2cf4df59b83b68c5276149185d0b0",
@@ -402,6 +404,14 @@
       "role": "BACK",
       "change": "CREATOR_AUTHORIZED_NATIVE_VISUAL_IDENTITY",
       "role_evidence": "VISUALLY_VERIFIED"
+    },
+    "identity/character/90746605-4FD1-4227-AB9A-E1BF4C116852.png": {
+      "sha": "ce106ee27fe5ab9a82f1948fed71af8b9004cd5b",
+      "storage": "PUBLIC_CORE",
+      "status": "CANDIDATE_BOUND",
+      "role": "CHARACTER_SHEET_ADDITIONAL_CARRIER",
+      "role_evidence": "CREATOR_CONFIRMED_UPLOAD_VISUAL_READBACK_PENDING",
+      "change": "CREATOR_AUTHORIZED_FINAL_PNG_CARRIER_BINDING"
     }
   },
   "pending": [],
@@ -948,13 +958,13 @@
     "bindings": [
       {
         "path": "identity/character/VISUAL_IDENTITY.json",
-        "sha": "e5e95e63ad192b75d1957854b29cc3490f12d79f",
+        "sha": "5fb829cd5f12f61f3eb8965d188d6203e5b38367",
         "role": "NATIVE_VISUAL_IDENTITY",
         "storage": "PUBLIC_CORE"
       },
       {
         "path": "identity/character/ASSET_MANIFEST.json",
-        "sha": "396903fc2e5f2a02a784c9229c97b3be344b0690",
+        "sha": "5b0057b79ff9d644c27260eba3772b5f58e2d7ea",
         "role": "ORIGINAL_ASSET_MANIFEST",
         "storage": "PUBLIC_CORE"
       },
@@ -985,6 +995,13 @@
         "role": "BACK",
         "role_evidence": "VISUALLY_VERIFIED",
         "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "identity/character/90746605-4FD1-4227-AB9A-E1BF4C116852.png",
+        "sha": "ce106ee27fe5ab9a82f1948fed71af8b9004cd5b",
+        "storage": "PUBLIC_CORE",
+        "role": "CHARACTER_SHEET_ADDITIONAL_CARRIER",
+        "role_evidence": "CREATOR_CONFIRMED_UPLOAD_VISUAL_READBACK_PENDING"
       }
     ],
     "asset_count": 4,
@@ -1009,6 +1026,18 @@
     "python": false,
     "node": false,
     "credits": 0,
-    "promotion": false
+    "promotion": false,
+    "final_png_carrier": {
+      "path": "identity/character/90746605-4FD1-4227-AB9A-E1BF4C116852.png",
+      "canonical_path": "identity/character/KAIRON_CHARACTER_SHEET.png",
+      "sha": "ce106ee27fe5ab9a82f1948fed71af8b9004cd5b",
+      "source_commit": "4bb5283ec75ad6fa0de83a2c2eb7cb930404d5a8",
+      "identity_manifest_commit": "f6d492991c46dec3a3adf5dfca3d162be2696e29",
+      "backup": "backup/kairon-final-png-pre-4bb5283",
+      "backup_verified": true,
+      "blob_parity": "EXACT",
+      "visual_readback": "PENDING",
+      "originals_preserved": true
+    }
   }
 }

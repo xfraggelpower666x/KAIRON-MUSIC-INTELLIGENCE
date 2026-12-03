@@ -349,6 +349,13 @@
       "role": "TRACK_MEMORY_CARDS",
       "change": "CREATOR_AUTHORIZED_TRACK010",
       "previous_sha": "a4b35eff8329af92d9b39e16deb804c4a4d633a1"
+    },
+    "source/runtime/creator_evidence/my_taste_card_20261203.json": {
+      "sha": "91889116ea3f4482efd8fbf38a8526f736d7d28d",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "role": "CREATOR_MY_TASTE_CARD",
+      "status": "CANDIDATE_BOUND_PRIVATE",
+      "change": "CREATOR_AUTHORIZED_MY_TASTE_CARD"
     }
   },
   "pending": [],
@@ -616,10 +623,10 @@
     },
     "continuity_return_anchor": {
       "receipt": "governance/receipts/R28_INDEPENDENCE_ACCEPTANCE.json",
-      "sha": "efe9abdcd311a719bef53a7273798f9ce08851ed",
+      "sha": "fdc0599f0ae88e88ef358bfc1e7aea675c0b2778",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
-      "next": "FRESH_DUAL_HEADS_AUTOMATIC_DIVERSITY_CREATIVE_CONTINUITY",
-      "previous_sha": "f86d3d4b6491cf7c788e4c08b09d1006b5d51a7a"
+      "next": "FRESH_DUAL_HEADS_MY_TASTE_CARD_CREATIVE_CONTINUITY",
+      "previous_sha": "efe9abdcd311a719bef53a7273798f9ce08851ed"
     },
     "track009_continuity": {
       "memory_count": 9,
@@ -668,10 +675,10 @@
     },
     "previous_continuity_return_anchor": {
       "receipt": "governance/receipts/R28_INDEPENDENCE_ACCEPTANCE.json",
-      "sha": "f86d3d4b6491cf7c788e4c08b09d1006b5d51a7a",
+      "sha": "efe9abdcd311a719bef53a7273798f9ce08851ed",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
-      "next": "FRESH_DUAL_HEADS_PERSONALITY_SEMANTIC_CREATIVE_CONTINUITY",
-      "previous_sha": "53e006b5bdecd4f2a03c05b2b923251c98a5b3c5"
+      "next": "FRESH_DUAL_HEADS_AUTOMATIC_DIVERSITY_CREATIVE_CONTINUITY",
+      "previous_sha": "f86d3d4b6491cf7c788e4c08b09d1006b5d51a7a"
     },
     "track010_continuity": {
       "memory_count": 10,
@@ -746,6 +753,25 @@
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "memory_count": 10,
       "scope": "AUTOMATIC_CONTEXTUAL_CREATIVE_DIVERSITY_WITHIN_DIRECT_SOURCE_DISCOVERY",
+      "plugin_version": "0.1.8",
+      "promotion": false
+    },
+    "my_taste_card": {
+      "status": "PRIVATE_DRAFT_CARD_VERIFIED_PROVIDER_UNVERIFIED",
+      "binding": {
+        "path": "source/runtime/creator_evidence/my_taste_card_20261203.json",
+        "sha": "91889116ea3f4482efd8fbf38a8526f736d7d28d",
+        "storage": "AUTHORIZED_PRIVATE_VAULT",
+        "role": "CREATOR_MY_TASTE_CARD"
+      },
+      "version": "1.0",
+      "utf16": 1972,
+      "maximum": 2000,
+      "load": "Resolve exact private binding on native rehydration and explicit My Taste selection; separate from Track Memory Cards. Reference only; do not activate or submit automatically.",
+      "default_activation": "OFF_UNLESS_EXPLICITLY_SELECTED",
+      "receipt_path": "governance/receipts/R28_INDEPENDENCE_ACCEPTANCE.json",
+      "receipt_sha": "fdc0599f0ae88e88ef358bfc1e7aea675c0b2778",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
       "plugin_version": "0.1.8",
       "promotion": false
     }

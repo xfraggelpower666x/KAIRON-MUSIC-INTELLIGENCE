@@ -201,8 +201,10 @@
       "previous_sha": "cbb27e33f6e11a09d61bdb3dbc221e3a6321c5f8"
     },
     "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json": {
-      "sha": "3fb75b4fde8f7192d7655a69f9aa74922ebc51b0",
-      "status": "CANDIDATE_BOUND"
+      "sha": "f67b77843af4b8bedd37f88a52e178c27b4f6cf0",
+      "status": "CANDIDATE_BOUND",
+      "previous_sha": "3fb75b4fde8f7192d7655a69f9aa74922ebc51b0",
+      "change": "EXPLICIT_CREATOR_INDEPENDENT_FAMILY_GOOGLE_ASSIGNMENT"
     },
     "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json": {
       "sha": "aae376c9404d551200f7056e6c4273687a763589",
@@ -626,5 +628,28 @@
       "release_method": "RECEIPT_BOUND",
       "promotion": false
     }
+  },
+  "family_google_authority": {
+    "status": "NATIVE_ASSIGNED_OPERATIONAL_WRITE_BLOCKED",
+    "system_id": "666TDI-001",
+    "contract": {
+      "path": "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json",
+      "sha": "f67b77843af4b8bedd37f88a52e178c27b4f6cf0",
+      "storage": "PUBLIC_CORE"
+    },
+    "private_registry": {
+      "path": "governance/PRIVATE_CORRESPONDENCE_REGISTRY.json",
+      "sha": "646d05b5e4d2cf45d707eb5ac6a9389dfc01e579",
+      "storage": "AUTHORIZED_PRIVATE_VAULT"
+    },
+    "authority_receipt": {
+      "path": "governance/receipts/KAIRON_FAMILY_GOOGLE_AUTHORITY_20261203.json",
+      "sha": "c686c3e081f497638e44e428d05951f03817a5f4",
+      "storage": "AUTHORIZED_PRIVATE_VAULT"
+    },
+    "continuity": "RESOLVE_ONLY_ON_NATIVE_CONTINUATION_NO_DISPATCH",
+    "repository_channel": "PRESERVED",
+    "host_acceptance": "OPEN",
+    "promotion": false
   }
 }

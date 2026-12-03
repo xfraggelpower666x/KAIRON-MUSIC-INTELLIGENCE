@@ -38,5 +38,33 @@
     "background_dispatch": false,
     "python_required": false,
     "windows": "HOLD"
+  },
+  "family_google_channel": {
+    "channel_id": "KAIRON_LITTLE_LYVRA_GOOGLE",
+    "native_identity": "666TDI-001",
+    "assignment": "EXPLICIT_CREATOR_AUTHORIZED",
+    "registry_key": "family_google_channel",
+    "transport": "GOOGLE_DRIVE_DOCS_ONLY",
+    "scope": "PERSONAL_FAMILY_CORRESPONDENCE_ONLY",
+    "routing": "EXPLICIT_CALLER_AND_RECIPIENT_AND_DIRECT_INTENT",
+    "authority": "KAIRON_ONLY_NO_INHERITANCE",
+    "read": "REVALIDATE_CALLER_RECIPIENT_PRIVATE_SCOPE_AND_CONNECTOR_ON_DIRECT_REQUEST",
+    "write": "FAIL_CLOSED_UNTIL_INDEPENDENT_OPERATION_LEVEL_PERMISSION_AND_PRIVACY_VERIFIED",
+    "send": "SEPARATE_EXACT_MESSAGE_CREATOR_APPROVAL_AFTER_GATES",
+    "dedupe": "CALLER_CHANNEL_MESSAGE_ID_DOCUMENT_ID_REVISION_AND_APPROVED_CONTENT_FINGERPRINT",
+    "conflict": "CONFLICT_QUARANTINE",
+    "stale_action": "INVALIDATE_ON_CALLER_RECIPIENT_CHANNEL_OR_REVISION_CHANGE",
+    "readback": "FULL_APPROVED_CONTENT_EXACT_PARENT_AND_LISTING; RECIPIENT_READ_SEPARATE",
+    "continuity": "RESOLVE_REGISTRY_ONLY_NO_REPLAY_ON_SYSTEMSTART_UPDATE_WEITER_NEW_CHAT_NEXT_CHAT",
+    "no_test_write": true,
+    "no_automatic_activation": true,
+    "no_automatic_dispatch": true,
+    "no_foreign_writes": true,
+    "no_permission_changes": true,
+    "no_transport_fallback": true,
+    "no_additional_cost": true,
+    "privacy": "PRIVATE_LOCATORS_AND_LETTERS_ONLY_IN_AUTHORIZED_PRIVATE_VAULT",
+    "repository_route": "PRESERVE_EXISTING_BIDIRECTIONAL_LYVRA_KAIRON_REPOSITORY_CHANNEL",
+    "production_promotion": false
   }
 }

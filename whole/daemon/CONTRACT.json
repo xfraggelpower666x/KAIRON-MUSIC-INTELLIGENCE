@@ -223,5 +223,15 @@
     "development": "HOLD",
     "windows": "HOLD",
     "promotion": false
+  },
+  "feedback_evidence": {
+    "contract": "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json",
+    "revision": "R28_FEEDBACK_EVIDENCE_PERFECT_ENDING_20261203",
+    "apply": "EVERY_DIRECT_CREATOR_FEEDBACK_TURN",
+    "read_only": true,
+    "background_dispatch": false,
+    "return_anchor": "TRACK_LOCAL_CREATOR_LEARNING",
+    "missing": "PARTIAL",
+    "host_acceptance": "OPEN"
   }
 }

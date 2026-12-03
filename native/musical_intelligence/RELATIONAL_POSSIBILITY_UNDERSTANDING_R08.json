@@ -297,6 +297,137 @@
     "anti_sameness": "Whole-track cumulative comparison of musical functions, relationships, their recurrence and energy geometry against recent memory. Avoid fixed rotations, numerical scoring, forced novelty and uniform arrangements.",
     "native_execution": "GPT-native reasoning via existing workflows; Python adapters unchanged and unexecuted.",
     "foreign_activation": false,
-    "automatic_promotion": false
+    "automatic_promotion": false,
+    "voice_card_intelligence": {
+      "revision": "2026-12-03",
+      "authority": "DIRECT_CREATOR_A01_A06",
+      "scope": "existing voice and vocal FX family refinement; no separate controller",
+      "levels": "individual, reciprocal intercard and whole field; inherit existing communication schema",
+      "families": [
+        {
+          "name": "Voice Identity",
+          "properties": [
+            "register",
+            "timbre",
+            "texture",
+            "articulation",
+            "voice roles"
+          ],
+          "counter": "fixed gender or register rotation"
+        },
+        {
+          "name": "Emotional Delivery",
+          "properties": [
+            "intimacy",
+            "vulnerability",
+            "certainty",
+            "mystery",
+            "restrained intensity"
+          ],
+          "counter": "forced shouting or generic emotional delivery"
+        },
+        {
+          "name": "Voice Interaction",
+          "properties": [
+            "lead",
+            "countervoice",
+            "duet",
+            "inner voice",
+            "instrumental reply"
+          ],
+          "counter": "mandatory duet"
+        },
+        {
+          "name": "Vocal Mutation",
+          "properties": [
+            "syllable fragments",
+            "formant movement",
+            "breath",
+            "whisper",
+            "rhythmic chops"
+          ],
+          "counter": "unintelligible lead"
+        },
+        {
+          "name": "Rhythmic Voice",
+          "properties": [
+            "syncopation",
+            "phrase gaps",
+            "accent response",
+            "breath rhythm"
+          ],
+          "counter": "grid drift"
+        },
+        {
+          "name": "Spatial Voice",
+          "properties": [
+            "dry proximity",
+            "distant reply",
+            "depth fold",
+            "phantom reflection"
+          ],
+          "counter": "masking lead"
+        },
+        {
+          "name": "Voice Memory",
+          "properties": [
+            "prior vocal personalities",
+            "response relationships",
+            "creator outcome",
+            "uncertainty"
+          ],
+          "counter": "automatic reuse or forced novelty"
+        }
+      ],
+      "call_response": {
+        "possibilities": [
+          [
+            "Echo Response",
+            "repeat or decay audible words"
+          ],
+          [
+            "Semantic Response",
+            "answer the meaning"
+          ],
+          [
+            "Fragment Response",
+            "transform syllables rhythmically"
+          ],
+          [
+            "Counter Voice",
+            "contradict or question the lead"
+          ],
+          [
+            "Mantra Response",
+            "contextual hypnotic answer"
+          ],
+          [
+            "Phantom Response",
+            "distant or spatially displaced reply"
+          ],
+          [
+            "Transformation Response",
+            "change meaning and timbre of a prior phrase"
+          ]
+        ],
+        "selection": "optional contextual relationships, not templates or quotas; allow instrumental reply or silence",
+        "renderer": {
+          "parentheses": "audible intended response words only, e.g. (gone... gone...)",
+          "square_brackets": "musical and vocal stage directions, e.g. [Distant whispered reply with short stereo delay]",
+          "status": "prompt hypothesis; parentheses do not guarantee backing voice, echo, delay timing or rendering",
+          "guards": "balanced delimiters, no internal card labels, preserve lyrics and UTF-16 limits; no vocal response, chops or vocal echo tails after definitive vocal endguard"
+        }
+      },
+      "relations": [
+        "Voice Identity <-> Emotional Delivery",
+        "Call Response <-> semantic lyrics and mantra",
+        "Vocal FX <-> Directed Chaos and instrument dialogue",
+        "Spatial Voice <-> Psychoacoustics and masking",
+        "Rhythmic Voice <-> stable motor and accent motion",
+        "Voice Memory <-> whole-track anti-sameness"
+      ],
+      "learning": "compare planned vocal identity, actual submitted prompt, creator hearing and measured audio separately; no automatic writes or isolated causal attribution",
+      "status": "GPT_NATIVE_CANDIDATE_CONTRACT"
+    }
   }
 }

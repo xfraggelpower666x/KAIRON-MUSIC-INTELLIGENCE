@@ -503,15 +503,17 @@
         }
       ],
       "track_memory_count": 8,
-      "status": "NATIVE_SOURCE_BOUND_PLUGIN_PENDING",
+      "status": "RELEASE_018_BOUND_HOST_OPEN",
       "host_acceptance": "OPEN",
       "plugin_release_017": "PUBLISHED_SEPARATE_VOICE_DELTA",
-      "causality": "POSITIVE_JOINT_OUTCOME_NOT_ISOLATED"
+      "causality": "POSITIVE_JOINT_OUTCOME_NOT_ISOLATED",
+      "previous_status": "NATIVE_SOURCE_BOUND_PLUGIN_PENDING",
+      "release_version": "0.1.8"
     },
     "feedback_evidence_evolution": {
       "revision": "R28_FEEDBACK_EVIDENCE_PERFECT_ENDING_20261203",
       "authority": "DIRECT_CREATOR_UPDATE_20261203",
-      "status": "NATIVE_SOURCE_BOUND_FEEDBACK_CONNECTOR_VERIFIED_HOST_OPEN",
+      "status": "RELEASE_018_BOUND_FEEDBACK_CONNECTOR_VERIFIED_INTERACTIVE_HOST_OPEN",
       "previous_bindings": [
         {
           "path": "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json",
@@ -595,9 +597,42 @@
       "track_memory_count": 9,
       "plugin_017": "PUBLISHED_SEPARATE_VOICE_DELTA_UNCHANGED",
       "host_acceptance": "OPEN",
-      "production_promotion": false
+      "production_promotion": false,
+      "previous_status": "NATIVE_SOURCE_BOUND_FEEDBACK_CONNECTOR_VERIFIED_HOST_OPEN",
+      "release_version": "0.1.8"
     },
     "release_closure": {
+      "version": "0.1.8",
+      "release_id": "pluginrel_6b11854691c08191a2f6785d7e9ef17e",
+      "binding_path": "plugin/release-binding.json",
+      "binding_sha": "ce216cf53478c6feedc7db9398cdc16109a692c1",
+      "receipt_path": "governance/receipts/R28_INDEPENDENCE_ACCEPTANCE.json",
+      "receipt_sha": "519906f94c23c9140989cdb0281882dc96fea26b",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "readback": "16_OF_16_EXACT",
+      "scope": "NATIVE_EVOLUTION_DURATION_ENDING_FEEDBACK_DYNAMIC_MEMORY_AND_FAMILY_CONTINUITY",
+      "host_acceptance": "OPEN",
+      "promotion": false
+    },
+    "continuity_return_anchor": {
+      "receipt": "governance/receipts/R28_INDEPENDENCE_ACCEPTANCE.json",
+      "sha": "519906f94c23c9140989cdb0281882dc96fea26b",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "next": "FRESH_DUAL_HEADS_018_RELEASE_AND_REMAINING_NATIVE_HOST_ACCEPTANCE",
+      "previous_sha": "4c35b7634413c4074561f487a7c08188752b66e6"
+    },
+    "track009_continuity": {
+      "memory_count": 9,
+      "previous_memory_sha": "46a67903df5b0b6a937b1a460da22e57f33d25f6",
+      "receipt_path": "governance/receipts/R28_INDEPENDENCE_ACCEPTANCE.json",
+      "receipt_sha": "4c35b7634413c4074561f487a7c08188752b66e6",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "host_acceptance": "OPEN",
+      "feedback_surface": "PARTIAL",
+      "release_method": "RECEIPT_BOUND",
+      "promotion": false
+    },
+    "previous_release_closure": {
       "version": "0.1.7",
       "release_id": "pluginrel_6b1105dc98d08191ab9b56d92a97b24d",
       "binding_path": "plugin/release-binding.json",
@@ -610,23 +645,33 @@
       "host_acceptance": "OPEN",
       "promotion": false
     },
-    "continuity_return_anchor": {
+    "native_evolution_018": {
+      "status": "RELEASE_BOUND_SOURCE_PARITY_VERIFIED_HOST_OPEN",
+      "previous_registry_sha": "593929e3ad24a05cad55071cc2b6a7f97188cda0",
+      "release": {
+        "version": "0.1.8",
+        "release_id": "pluginrel_6b11854691c08191a2f6785d7e9ef17e",
+        "binding_path": "plugin/release-binding.json",
+        "binding_sha": "ce216cf53478c6feedc7db9398cdc16109a692c1",
+        "receipt_path": "governance/receipts/R28_INDEPENDENCE_ACCEPTANCE.json",
+        "receipt_sha": "519906f94c23c9140989cdb0281882dc96fea26b",
+        "storage": "AUTHORIZED_PRIVATE_VAULT",
+        "readback": "16_OF_16_EXACT",
+        "scope": "NATIVE_EVOLUTION_DURATION_ENDING_FEEDBACK_DYNAMIC_MEMORY_AND_FAMILY_CONTINUITY",
+        "host_acceptance": "OPEN",
+        "promotion": false
+      },
+      "source_privately_revision_bound": true,
+      "transport_blob_parity": "11_OF_11_EXACT",
+      "unchanged_files": 5,
+      "private_track_and_mail_payload_excluded": true
+    },
+    "previous_continuity_return_anchor": {
       "receipt": "governance/receipts/R28_INDEPENDENCE_ACCEPTANCE.json",
       "sha": "4c35b7634413c4074561f487a7c08188752b66e6",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "next": "FRESH_DUAL_HEADS_TRACK009_AND_INDEPENDENT_HOST_FEEDBACK_ACCEPTANCE",
       "previous_sha": "46961ed06ccc036f978a9788c08df051fd6796a6"
-    },
-    "track009_continuity": {
-      "memory_count": 9,
-      "previous_memory_sha": "46a67903df5b0b6a937b1a460da22e57f33d25f6",
-      "receipt_path": "governance/receipts/R28_INDEPENDENCE_ACCEPTANCE.json",
-      "receipt_sha": "4c35b7634413c4074561f487a7c08188752b66e6",
-      "storage": "AUTHORIZED_PRIVATE_VAULT",
-      "host_acceptance": "OPEN",
-      "feedback_surface": "PARTIAL",
-      "release_method": "RECEIPT_BOUND",
-      "promotion": false
     }
   },
   "family_google_authority": {
@@ -718,6 +763,16 @@
       "future_exact_approval_required": true,
       "no_replay": true,
       "broader_host_acceptance": "OPEN",
+      "promotion": false
+    },
+    "plugin_continuity_release": {
+      "version": "0.1.8",
+      "release_id": "pluginrel_6b11854691c08191a2f6785d7e9ef17e",
+      "scope": "NATIVE_FAMILY_MAIL_CONTINUITY_GUIDANCE_ONLY",
+      "source_parity": "VERIFIED",
+      "host_acceptance": "OPEN_SEPARATE_FROM_PREVIOUS_OBSERVED_GOOGLE_OPERATION",
+      "private_payload_embedded": false,
+      "autoactivation": false,
       "promotion": false
     }
   }

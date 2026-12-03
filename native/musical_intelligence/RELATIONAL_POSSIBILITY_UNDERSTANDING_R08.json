@@ -112,11 +112,191 @@
       "nonstandard narrative forms",
       "voice and sound reciprocal influence"
     ],
-    "protect": "R05 Dark Psychedelic, R06 maximum clean club mastering and cross-track diversity, R07 context isolation, deliberate creator intent, intelligibility and mixability",
+    "protect": "R05 as evolved by direct creator learning 2026-12-02: Dark PsyTrance root, Dark Psychedelic sound character, R06 maximum clean club mastering and cross-track diversity, R07 context isolation, deliberate creator intent, intelligibility and mixability",
     "no_textbook_template": true
   },
   "persistence": "Use existing native memory and evidence relations conceptually; preserve original records and retain scope; no autonomous writes or model-weight claims",
   "foreign_activation": false,
   "automatic_promotion": false,
-  "implementation": "GPT-native additive contract; existing Python engine unchanged"
+  "implementation": "GPT-native additive contract; existing Python engine unchanged",
+  "living_card_intelligence": {
+    "revision": "2026-12-03",
+    "status": "GPT_NATIVE_CANDIDATE_CONTRACT",
+    "scope": "A01-A08",
+    "method_reference": {
+      "repository": "LYVRA-Living-Yielding-Vibration-and-Resonance-Architecture",
+      "commit": "63c045fd55ada6e1511222c2eded03ff4e1079c2",
+      "blob": "636a35c826aed598ad63ac06dfa9aaa7896d32c1",
+      "role": "read-only methodological provenance; no foreign activation or dependency"
+    },
+    "preserve_existing_cards": [
+      "motor-straight",
+      "cyber-material",
+      "somatic-human",
+      "psy-orbit",
+      "memory-return",
+      "dark-pressure"
+    ],
+    "levels": {
+      "individual": "Interpret musical properties, context, purpose, possible consequences, provenance, uncertainty, counterexamples and alternatives.",
+      "intercard": "Exchange contextual hypotheses about reinforcement, masking, contradiction, inhibition, transformation and emergent possibilities. Reinterpret each relation when another property changes.",
+      "whole": "Reason about the entire current relational field, track meaning, protected DNA, recent track memories, consequences and alternatives. Resolve conflicts through musical judgment, not a central selector or independent agent."
+    },
+    "communication": {
+      "reachability": "all relevant card families reachable; dormant does not mean unavailable; no all-card activation",
+      "relation_types": [
+        "SUPPORTS",
+        "CONFLICTS",
+        "TRANSFORMS",
+        "INHIBITS",
+        "REINTERPRETS",
+        "CAUSE_HYPOTHESIS",
+        "RETURNS_WITH_HISTORY",
+        "COUNTEREVIDENCE"
+      ],
+      "message_fields": [
+        "source_property",
+        "target_property_or_relation",
+        "current_meaning",
+        "conditions",
+        "expected_musical_consequence",
+        "counterrelation",
+        "evidence_kind",
+        "provenance",
+        "uncertainty",
+        "alternative",
+        "scope"
+      ],
+      "resolution": "Reason reciprocally over relevant relationships, revisit affected choices, keep unresolved contradictions visible, stop when the musical intent has a coherent realization or disclose uncertainty. No automatic dispatch.",
+      "emergence": "Compose a new contextual relationship when no existing card alone expresses the meaning; label new possibility hypothesis until feedback supports it."
+    },
+    "families": [
+      "kick",
+      "psybass",
+      "bass articulation",
+      "groove",
+      "genre weighting",
+      "psychedelic FX",
+      "SFX",
+      "psychoacoustic movement",
+      "space",
+      "pressure",
+      "builds",
+      "drops",
+      "whole-track energy geometry",
+      "motif",
+      "instrumentation",
+      "voice and vocal FX",
+      "mantra",
+      "atmosphere",
+      "ending",
+      "mix/mastering",
+      "renderer",
+      "track memory"
+    ],
+    "own_possibilities": [
+      {
+        "name": "Resonance Predator",
+        "family": "psychedelic FX",
+        "properties": "wandering resonant focus and responsive timbral pursuit",
+        "purpose": "interlocking movement",
+        "counter": "repetitive filter sweeps",
+        "related_existing": "cyber-material / psy-orbit",
+        "status": "UNHEARD_HYPOTHESIS",
+        "selection": "context only; optional property refinement of existing families, not a duplicate engine",
+        "evidence": "creative proposal, no audio causal proof"
+      },
+      {
+        "name": "Gravity Fold",
+        "family": "psychoacoustics",
+        "properties": "depth compression and opening in upper fields",
+        "purpose": "perceptual contrast",
+        "counter": "unstable sub",
+        "related_existing": "psy-orbit / dark-pressure",
+        "status": "UNHEARD_HYPOTHESIS",
+        "selection": "context only; optional property refinement of existing families, not a duplicate engine",
+        "evidence": "creative proposal, no audio causal proof"
+      },
+      {
+        "name": "Pressure Avalanche",
+        "family": "energy",
+        "properties": "cascading event density and reciprocal accents",
+        "purpose": "earned pressure",
+        "counter": "loudness escalation",
+        "related_existing": "dark-pressure",
+        "status": "UNHEARD_HYPOTHESIS",
+        "selection": "context only; optional property refinement of existing families, not a duplicate engine",
+        "evidence": "creative proposal, no audio causal proof"
+      },
+      {
+        "name": "Mutation Cascade",
+        "family": "directed chaos",
+        "properties": "a response inherits and changes prior timbre or rhythm",
+        "purpose": "evolving musical dialogue",
+        "counter": "random unrelated effects",
+        "related_existing": "memory-return / cyber-material",
+        "status": "UNHEARD_HYPOTHESIS",
+        "selection": "context only; optional property refinement of existing families, not a duplicate engine",
+        "evidence": "creative proposal, no audio causal proof"
+      },
+      {
+        "name": "Invisible Detonation",
+        "family": "drop",
+        "properties": "unexpected release through motivic unveiling and contrast",
+        "purpose": "nonstandard release",
+        "counter": "mandatory riser or drop",
+        "related_existing": "dark-pressure",
+        "status": "UNHEARD_HYPOTHESIS",
+        "selection": "context only; optional property refinement of existing families, not a duplicate engine",
+        "evidence": "creative proposal, no audio causal proof"
+      },
+      {
+        "name": "Temporal Mirage",
+        "family": "perceptual motion",
+        "properties": "vary upper subdivision, accents and delays without changing master clock",
+        "purpose": "perceived temporal elasticity",
+        "counter": "grid ambiguity",
+        "related_existing": "motor-straight / psy-orbit",
+        "status": "UNHEARD_HYPOTHESIS",
+        "selection": "context only; optional property refinement of existing families, not a duplicate engine",
+        "evidence": "creative proposal, no audio causal proof"
+      },
+      {
+        "name": "Phantom Presence",
+        "family": "voice/space",
+        "properties": "contrast dry proximity and diffuse spectral reflections",
+        "purpose": "changing perceived presence",
+        "counter": "vocal masking",
+        "related_existing": "somatic-human / psy-orbit",
+        "status": "UNHEARD_HYPOTHESIS",
+        "selection": "context only; optional property refinement of existing families, not a duplicate engine",
+        "evidence": "creative proposal, no audio causal proof"
+      },
+      {
+        "name": "Living Aftershock",
+        "family": "ending",
+        "properties": "instrumental residual motifs mutate and dissipate",
+        "purpose": "causal closure",
+        "counter": "vocal reentry or restart",
+        "related_existing": "memory-return",
+        "status": "UNHEARD_HYPOTHESIS",
+        "selection": "context only; optional property refinement of existing families, not a duplicate engine",
+        "evidence": "creative proposal, no audio causal proof"
+      }
+    ],
+    "track_memory": {
+      "path": "source/runtime/creator_evidence/track_memory_cards_20261203.json",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "role": "recent track personality and actual creator feedback; resolve via native registry",
+      "use": "compare whole relationships and cumulative overlap, not isolated element counts. Keep current meaning primary, retain intentional continuity; reuse, transform, defer or reject with rationale.",
+      "unknown": "missing evidence does not establish novelty",
+      "feedback": "distinguish issued design, submitted prompt, creator hearing, measured audio; never invent decision IDs or causality"
+    },
+    "learning": "Reinterpret relations from creator-confirmed outcomes, contradictions and surprise; preserve provenance and original records; no automatic persistent writes or global promotion.",
+    "dna": "Dark PsyTrance root; contextual distinct dark anchors, Dark Psychedelic character; no Core, Dub, Hard Techno. Stable LOW, mono sub, clear vocals, clean mastering and ending authority.",
+    "anti_sameness": "Whole-track cumulative comparison of musical functions, relationships, their recurrence and energy geometry against recent memory. Avoid fixed rotations, numerical scoring, forced novelty and uniform arrangements.",
+    "native_execution": "GPT-native reasoning via existing workflows; Python adapters unchanged and unexecuted.",
+    "foreign_activation": false,
+    "automatic_promotion": false
+  }
 }

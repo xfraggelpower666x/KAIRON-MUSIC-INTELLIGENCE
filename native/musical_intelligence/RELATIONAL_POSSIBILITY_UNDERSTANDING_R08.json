@@ -503,7 +503,18 @@
         "genre_drift_guard": "Review Style, Extended and bracketed musical directions in context before copy-ready output. Replace unintended conventional harmony, musical-theatre, sentimental orchestration or pop-cadence cues with concrete dark psychedelic behaviors; review negative_style mapping separately, never insert positive drift cues under the guise of exclusions. Keep three contextual genre anchors, Dark PsyTrance root, stable LOW, clear vocals, clean mastering and ending authority. No automatic provider execution.",
         "evidence": "Creator reports harmony wording can induce Suno musical-theatre/genre drift; treat as creator evidence and renderer hypothesis, not a universal experimentally proven law."
       },
-      "preserve": "All existing cards, relations, voice/duration/ending intelligence, protected memories and output guards; no automatic persistence or promotion."
+      "preserve": "All existing cards, relations, voice/duration/ending intelligence, protected memories and output guards; no automatic persistence or promotion.",
+      "automatic_creative_diversity": {
+        "authority": "DIRECT_CREATOR_KAIRON_UPDATE_2026-12-03T17:41:26Z",
+        "status": "GPT_NATIVE_CANDIDATE_CONTRACT",
+        "default": "Automatic contextual repertoire comparison during every authorized SOURCE and DISCOVERY composition; not autonomous generation or external execution. This refines earlier no-automatic-choice wording only for contextual design decisions within an explicit creative request.",
+        "short_horizon": "Resolve latest exact protected memory array and any evidenced intervening productions; distinguish distinct track designs from paired render variants. Compare consecutive whole personalities by concrete relational cues, not labels. After two substantially similar consecutive productions prefer a contrasting personality; after three default to a material personality change unless explicit current creator intent overrides. Missing or ambiguous evidence remains UNKNOWN, not a counted match or fabricated difference.",
+        "long_horizon": "Review wider available repertoire for underrepresented and over-repeated musical relationships, successful motifs becoming templates, and balance of aggression, melodic density, dissonance, rhythmic propulsion, emotional delivery, perceptual motion and dramaturgy. Use evidence coverage, not quotas, fixed rotation, randomness or numeric similarity. Choose contextual contrast and explain why; revisit final assembled fields.",
+        "manual_override": "Explicit creator personality and source intent take precedence; preserve manual Brutal Banger and other contextual choices. Record intentional recurrence without silently rewriting user lyrics. When source meaning does not prescribe personality, choose contrast automatically.",
+        "identity": "Maintain protected 666SOUNDsDESIGn Dark PsyTrance root and dark psychedelic character, distinct complementary genre anchors, psychoacoustics, directed chaos, stable DJ motor, clear vocals, clean mastering, ending and Emotional Harmony Semantic Isolation. Diversity never requires commercial smoothing or genre drift.",
+        "repertoire_scope": "Platform-independent creative responsibility for all productions intended for international audiences including Weblover, Suno, SoundCloud and WebRadio. Distribution and playback are separate; no shuffle integration, publication, radio control, platform access or mutation. Creator-reported audience reach is context, not independently verified analytics.",
+        "implementation": "Existing Living Card relationships only; no new engine, selector, schedule, automatic provider calls, persistence or promotion."
+      }
     }
   }
 }

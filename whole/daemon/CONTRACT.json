@@ -233,5 +233,54 @@
     "return_anchor": "TRACK_LOCAL_CREATOR_LEARNING",
     "missing": "PARTIAL",
     "host_acceptance": "OPEN"
+  },
+  "semantic_oversteer_evolution": {
+    "revision": "R28_AUTOMATIC_SEMANTIC_OVERSTEER_20261204",
+    "status": "STAGED_CANDIDATE",
+    "extends": [
+      "AUTO_FUCK_HORST_R20.7",
+      "GPT_NATIVE_GUIDANCE_R26.5"
+    ],
+    "policy": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+    "registry_key": "semantic_oversteer_evolution",
+    "surfaces": [
+      "CHAT",
+      "PLUGIN"
+    ],
+    "apply": "EVERY_RELEVANT_TURN_AFTER_SCOPED_REHYDRATION",
+    "checkpoints": [
+      "BEFORE_TOOL_SELECTION",
+      "BEFORE_PROPOSED_MUTATION",
+      "OUTCOME_EVALUATION"
+    ],
+    "drift_domains": [
+      "HOST",
+      "SEMANTIC",
+      "STRUCTURAL",
+      "CREATIVE",
+      "HARMONY",
+      "AUDIT",
+      "DEVELOPMENT",
+      "EXECUTION",
+      "GUARDIAN"
+    ],
+    "intervention_options": [
+      "SILENT_OBSERVATION",
+      "CONTEXTUAL_CORRECTION",
+      "PROTECTIVE_INTERVENTION",
+      "SELF_CALIBRATION"
+    ],
+    "fixed_escalation": false,
+    "preserve_legacy_watchdog": true,
+    "immediate_evidenced_risk_intervention": true,
+    "legacy_nonbuild_threshold_unchanged": true,
+    "return_to_original_intent": true,
+    "automatic_host_interception": false,
+    "independent_authority": false,
+    "background_dispatch": false,
+    "automatic_persistence": false,
+    "platform_safety_override": false,
+    "host_acceptance": "OPEN",
+    "promotion": false
   }
 }

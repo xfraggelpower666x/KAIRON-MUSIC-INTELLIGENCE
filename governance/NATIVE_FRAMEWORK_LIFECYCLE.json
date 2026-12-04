@@ -70,5 +70,35 @@
     "registry": "rehydration/NATIVE_MIGRATION_BINDINGS_R28.json",
     "authority": false,
     "production_promotion": false
+  },
+  "semantic_oversteer_evolution": {
+    "revision": "R28_AUTOMATIC_SEMANTIC_OVERSTEER_20261204",
+    "registry_key": "semantic_oversteer_evolution",
+    "policy": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+    "surfaces": [
+      "CHAT",
+      "PLUGIN"
+    ],
+    "continuity": [
+      "SYSTEMSTART",
+      "UPDATE",
+      "WEITER",
+      "NEW CHAT",
+      "NEXT CHAT",
+      "LIVECIRCLE",
+      "REHYDRATION"
+    ],
+    "carry": [
+      "SCOPED_RETURN_ANCHOR",
+      "RELEVANT_UNRESOLVED_EVIDENCE"
+    ],
+    "fresh_revalidation": true,
+    "historical_event_chain_mutation": false,
+    "trigger_replay": false,
+    "automatic_persistence": false,
+    "independent_authority": false,
+    "host_acceptance": "OPEN",
+    "production_promotion": false,
+    "status": "STAGED_CANDIDATE"
   }
 }

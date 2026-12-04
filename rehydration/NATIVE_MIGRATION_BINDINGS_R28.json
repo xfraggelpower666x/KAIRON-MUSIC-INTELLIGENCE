@@ -482,6 +482,12 @@
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "status": "CANDIDATE_BOUND_PRIVATE",
       "role": "SECOND_GENESIS_RELATIONAL_COSMOLOGY_VISUAL"
+    },
+    "source/runtime/character_evolution/RESONANCE_COLLECTOR_SEMANTIC_DELTA_20261204.json": {
+      "sha": "2194f07572d2a36186e5cb178f059c0b8e945b20",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "CANDIDATE_BOUND_PRIVATE",
+      "role": "ADDITIVE_CONTEXTUAL_COLLECTOR_SEMANTIC_DELTA"
     }
   },
   "pending": [],
@@ -1678,7 +1684,35 @@
       "host_acceptance": "OPEN",
       "plugin_mutation": false,
       "production_promotion": false,
-      "automatic_dispatch": false
+      "automatic_dispatch": false,
+      "semantic_delta": {
+        "status": "STAGED_ADDITIVE_EVIDENCE_BOUND",
+        "carrier": {
+          "path": "source/runtime/character_evolution/RESONANCE_COLLECTOR_SEMANTIC_DELTA_20261204.json",
+          "sha": "2194f07572d2a36186e5cb178f059c0b8e945b20",
+          "storage": "AUTHORIZED_PRIVATE_VAULT",
+          "verified_commit": "d8d4abc40a57851ef8c900507d7303b846357587"
+        },
+        "parent_collector_preserved": true,
+        "original_entries_preserved": 10,
+        "additional_evidence_items": 7,
+        "verified_evidence_items_total": 17,
+        "original_archive_status": "OPEN",
+        "maturity": "OPEN",
+        "continuity": "INHERIT_EXISTING_COLLECTOR_CONTEXTUALLY",
+        "backups": [
+          {
+            "branch": "backup/kairon-semantic-delta-pre-f30147b",
+            "sha": "f30147b30429b2dd3414cc64c88d7279b89ae382"
+          },
+          {
+            "branch": "backup/kairon-semantic-delta-pre-622b33a",
+            "sha": "622b33ada078d7d8106449b7f57833aeaaf05703"
+          }
+        ],
+        "host_acceptance": "OPEN",
+        "production_promotion": false
+      }
     }
   }
 }

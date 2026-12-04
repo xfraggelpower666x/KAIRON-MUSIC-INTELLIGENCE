@@ -21,11 +21,11 @@
       "status": "EXACT"
     },
     "whole/daemon/CONTRACT.json": {
-      "sha": "e5df8af7f125cc84038de497df036385df6ac9a0",
+      "sha": "d7cc0650c7fb7e7935c5f87f1ec31c6fb2514536",
       "original_sha": "15cead323e306c6b93e5176d6e933afa6b9b9378",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "afded60f492321d048ecbe070224d301acaf6687",
-      "change": "CREATOR_AUTHORIZED_FEEDBACK_EVIDENCE_PERFECT_ENDING_20261203"
+      "previous_sha": "e5df8af7f125cc84038de497df036385df6ac9a0",
+      "change": "CREATOR_AUTHORIZED_DUAL_SURFACE_SEMANTIC_OVERSTEER_20261204"
     },
     "triggers/TRIGGER_REGISTRY.json": {
       "sha": "8695302d852a84dfe833bff89b9daca5c85ab98e",
@@ -194,11 +194,11 @@
       "status": "EXACT"
     },
     "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md": {
-      "sha": "c00e5abcc2a11d912bb1f9bacfc460bef8b8405e",
+      "sha": "638d962ec3f6628e55b0ad455ba4ce517cdb560e",
       "original_sha": "4f29758806dbde5b381eb09d9eaeb80df475591a",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_AUTHORIZED_FEEDBACK_EVIDENCE_PERFECT_ENDING_20261203",
-      "previous_sha": "cbb27e33f6e11a09d61bdb3dbc221e3a6321c5f8"
+      "change": "CREATOR_AUTHORIZED_DUAL_SURFACE_SEMANTIC_OVERSTEER_20261204",
+      "previous_sha": "c00e5abcc2a11d912bb1f9bacfc460bef8b8405e"
     },
     "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json": {
       "sha": "a17a53e491f2df4649bc93dedcb1a50b0d2986e8",
@@ -235,10 +235,10 @@
       "status": "CANDIDATE_BOUND"
     },
     "governance/NATIVE_FRAMEWORK_LIFECYCLE.json": {
-      "sha": "56c198ebac9273a341f9a652990c0a760edaffac",
-      "status": "HISTORICAL_ORIGINAL_NOT_CURRENT_AUTHORITY",
-      "previous_sha": "1281444a9cd25884a75ad3740dd87efb2bded1aa",
-      "change": "R28_PUBLIC_CONTENT_AUTHORITY_BINDING_REPAIR"
+      "sha": "df060c7e7947238f7439ed1903de8025a9db0dd0",
+      "status": "CANDIDATE_BOUND",
+      "previous_sha": "56c198ebac9273a341f9a652990c0a760edaffac",
+      "change": "CREATOR_AUTHORIZED_DUAL_SURFACE_SEMANTIC_OVERSTEER_20261204"
     },
     "whole/migration/R26_2_CURRENT_STATE.json": {
       "sha": "fcda1f2d9bd8645b35e76eacb02b62be6bc6204b",
@@ -1171,5 +1171,89 @@
     "host_acceptance": "OPEN",
     "development": "HOLD",
     "promotion": false
+  },
+  "semantic_oversteer_evolution": {
+    "revision": "R28_AUTOMATIC_SEMANTIC_OVERSTEER_20261204",
+    "status": "STAGED_DUAL_SURFACE_SOURCE_PARITY_VERIFIED",
+    "system_id": "666TDI-001",
+    "authority": "DIRECT_CREATOR_KAIRON_UPDATE_AND_SCOPED_CONTINUATION",
+    "native_source_commit": "73929df9f1db58f3c7e2823be2c5f3272c8ee575",
+    "native_bindings": [
+      {
+        "path": "whole/daemon/CONTRACT.json",
+        "sha": "d7cc0650c7fb7e7935c5f87f1ec31c6fb2514536",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+        "sha": "638d962ec3f6628e55b0ad455ba4ce517cdb560e",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "governance/NATIVE_FRAMEWORK_LIFECYCLE.json",
+        "sha": "df060c7e7947238f7439ed1903de8025a9db0dd0",
+        "storage": "PUBLIC_CORE"
+      }
+    ],
+    "plugin_candidate": {
+      "version": "0.1.9",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "branch": "candidate/kairon-plugin-0.1.9-horst-20261204",
+      "commit": "7fcb8b6f42d384ff5c6772be52932d7ab9c94ad8",
+      "path": "plugin/release_candidates/0.1.9/",
+      "daemon_sha": "d5cb7e03daba26a70ed1c7fa1f99505ed5fbfc8a",
+      "original_release_version": "0.1.8",
+      "original_release_id": "pluginrel_6b11854691c08191a2f6785d7e9ef17e",
+      "original_source_parity": "16_OF_16_EXACT",
+      "candidate_inventory": 16,
+      "unchanged_blobs": 9,
+      "changed_files_direct_readback": 7,
+      "publication": false
+    },
+    "semantic_policy_parity": "EXACT_TEXT",
+    "continuity": {
+      "historical_livecircle_preserved": true,
+      "trigger_registry_preserved": true,
+      "apply": [
+        "SYSTEMSTART",
+        "UPDATE",
+        "WEITER",
+        "NEW CHAT",
+        "NEXT CHAT",
+        "LIVECIRCLE",
+        "REHYDRATION"
+      ],
+      "carry": [
+        "SCOPED_RETURN_ANCHOR",
+        "RELEVANT_UNRESOLVED_EVIDENCE"
+      ]
+    },
+    "backups": [
+      {
+        "scope": "PUBLIC_CORE",
+        "branch": "backup/kairon-horst-pre-15f7bba",
+        "sha": "15f7bba7abf9a1a3c0811e978769de0b4c20d4de"
+      },
+      {
+        "scope": "AUTHORIZED_PRIVATE_VAULT",
+        "branch": "backup/kairon-horst-pre-8ca38ec",
+        "sha": "8ca38ec41177a8e5c0e96bac86d36b31ae02c686"
+      },
+      {
+        "scope": "PLUGIN_SOURCE",
+        "branch": "backup/kairon-horst-plugin-pre-8439dc9",
+        "sha": "8439dc9b529786d5b60007d1c467dedd91d2fdee"
+      }
+    ],
+    "host_acceptance": {
+      "chat": "OPEN",
+      "plugin": "OPEN_NOT_PUBLISHED"
+    },
+    "independent_authority": false,
+    "automatic_host_interception": false,
+    "background_dispatch": false,
+    "development": "HOLD",
+    "production_promotion": false,
+    "credits": 0
   }
 }

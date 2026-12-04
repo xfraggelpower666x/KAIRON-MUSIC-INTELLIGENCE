@@ -282,5 +282,37 @@
     "platform_safety_override": false,
     "host_acceptance": "OPEN",
     "promotion": false
+  },
+  "resonance_collector": {
+    "revision": "R28_RESONANCE_COLLECTOR_20261204",
+    "status": "STAGED_NATIVE_GUIDANCE_CONTINUITY",
+    "registry_key": "whole_identity_multiverse_evolution.second_genesis",
+    "scope": "CONTEXTUAL_CREATIVE_AND_DEVELOPMENT_CONTINUITY",
+    "apply": "EVERY_RELEVANT_TURN_WITHOUT_FORCED_FOREGROUND",
+    "protocol": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+    "storage": "AUTHORIZED_PRIVATE_VAULT",
+    "state_dimensions": [
+      "COLLECTION",
+      "RELATION",
+      "MATURITY",
+      "PERSISTENCE",
+      "SELECTION"
+    ],
+    "continuity": [
+      "SYSTEMSTART",
+      "UPDATE",
+      "WEITER",
+      "NEW CHAT",
+      "NEXT CHAT",
+      "LIVECIRCLE",
+      "REHYDRATION"
+    ],
+    "separate_engine": false,
+    "separate_memory_authority": false,
+    "automatic_persistence": false,
+    "background_dispatch": false,
+    "forced_completion": false,
+    "host_acceptance": "OPEN",
+    "promotion": false
   }
 }

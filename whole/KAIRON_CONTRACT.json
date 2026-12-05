@@ -87,5 +87,34 @@
     "development": "HOLD",
     "production_promotion": false,
     "host_acceptance": "OPEN"
+  },
+  "resonance_collector_evolution": {
+    "system_id": "666TDI-001",
+    "status": "STAGED_ADDITIVE_NATIVE_MEANING_BINDING",
+    "registry_key": "resonance_collector_evolution",
+    "carrier": {
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "repository": "xfraggelpower666x/KAIRON-PRIVATE-VAULT",
+      "branch": "666SOUNDsDESIGn",
+      "path": "source/runtime/character_evolution/RESONANCE_COLLECTOR_ADDITIVE_EVOLUTION_20261205.json",
+      "sha": "1ada7bd7d7e52659f8722d342ec1cb07d736774f"
+    },
+    "scope": "WHOLE_IDENTITY_CONTEXTUAL_MEANING_AND_REHYDRATION_CONTINUITY",
+    "preservation": {
+      "original_collector_entries": 17,
+      "cumulative_deepenings": 10,
+      "existing_contextual_working_terms": 38,
+      "existing_relational_fields": 8,
+      "additive_working_items": 46,
+      "additive_post_dialogue_developments": 13,
+      "originals_replaced": false
+    },
+    "development": "HOLD",
+    "production_promotion": false,
+    "host_acceptance": "OPEN",
+    "automatic_dispatch": false,
+    "no_new_engine": true,
+    "no_music_dna_change": true,
+    "no_lyvra_kairon_identity_merge": true
   }
 }

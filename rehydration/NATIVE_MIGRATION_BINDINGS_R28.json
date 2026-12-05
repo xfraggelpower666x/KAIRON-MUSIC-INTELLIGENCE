@@ -196,11 +196,11 @@
       "status": "EXACT"
     },
     "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md": {
-      "sha": "d0488d7d379ea453c43b087b9d18f5971defbfb6",
+      "sha": "fc80f8f987223cd81432d69687ad4adfdb744845",
       "original_sha": "4f29758806dbde5b381eb09d9eaeb80df475591a",
       "status": "CANDIDATE_BOUND",
-      "change": "ADDITIVE_RESONANCE_COLLECTOR_CONTINUITY_20261204",
-      "previous_sha": "638d962ec3f6628e55b0ad455ba4ce517cdb560e"
+      "change": "CREATOR_AUTHORIZED_ADDITIVE_SPECIALIST_COOPERATION_20261205",
+      "previous_sha": "d0488d7d379ea453c43b087b9d18f5971defbfb6"
     },
     "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json": {
       "sha": "a17a53e491f2df4649bc93dedcb1a50b0d2986e8",
@@ -1867,5 +1867,60 @@
         "automatic_dispatch": false
       }
     }
+  },
+  "specialist_cooperation": {
+    "status": "STAGED_ADDITIVE_NATIVE_COOPERATION_BOUND",
+    "authority": "DIRECT_CREATOR_SCOPED_UPDATE_AND_CONTINUATION",
+    "carrier": {
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "path": "source/runtime/character_evolution/KAIRON_SPECIALIST_COOPERATION_20261205.json",
+      "sha": "854a504c635d56f897003be140394a922b21992b",
+      "verified_commit": "ec16f68e99669710188dadb6f53bef5bab86c99f"
+    },
+    "guidance": {
+      "path": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+      "sha": "fc80f8f987223cd81432d69687ad4adfdb744845",
+      "verified_commit": "84070346e2e0d307b6461303efdede14072763cf",
+      "storage": "PUBLIC_CORE"
+    },
+    "prior_guidance_binding": {
+      "sha": "d0488d7d379ea453c43b087b9d18f5971defbfb6",
+      "original_sha": "4f29758806dbde5b381eb09d9eaeb80df475591a",
+      "status": "CANDIDATE_BOUND",
+      "change": "ADDITIVE_RESONANCE_COLLECTOR_CONTINUITY_20261204",
+      "previous_sha": "638d962ec3f6628e55b0ad455ba4ce517cdb560e"
+    },
+    "roles": {
+      "coding_profi": "MANDATORY_FOR_AUTHORIZED_PLUGIN_UPDATES; CONTEXTUAL_TECHNICAL_SUPPORT",
+      "clic": "INDEPENDENT_READ_ONLY_EXTERNAL_ANALYSIS_AND_CAUSAL_COUNTERCHECK"
+    },
+    "handoff": "REUSE_EXISTING_SEND_RECEIVE_VERIFY_AND_NATIVE_CONTINUITY",
+    "continuity": [
+      "SYSTEMSTART",
+      "UPDATE",
+      "WEITER",
+      "NEW CHAT",
+      "NEXT CHAT",
+      "LIVECIRCLE",
+      "REHYDRATION"
+    ],
+    "peer_revalidation": "CURRENT_RELEASE_AND_NATIVE_SOURCE_AT_USE_TIME",
+    "backups": [
+      {
+        "branch": "backup/kairon-specialist-cooperation-pre-07bd2ff",
+        "sha": "07bd2ff73c3ca989da9ed0293b98492586d86711"
+      },
+      {
+        "branch": "backup/kairon-specialist-cooperation-pre-24db7fd",
+        "sha": "24db7fd0c7a1efd645b15d2d9a3cda02f0aaba67"
+      }
+    ],
+    "development": "HOLD",
+    "host_acceptance": "OPEN",
+    "end_to_end_handoff": "NOT_EXECUTED",
+    "plugin_mutation": false,
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "foreign_writes": false
   }
 }

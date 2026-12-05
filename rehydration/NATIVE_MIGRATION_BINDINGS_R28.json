@@ -1831,6 +1831,40 @@
         "host_acceptance": "OPEN",
         "production_promotion": false,
         "automatic_dispatch": false
+      },
+      "whole_relational_synthesis": {
+        "status": "STAGED_ADDITIVE_EVIDENCE_BOUND",
+        "carrier": {
+          "path": "source/runtime/character_evolution/RESONANCE_COLLECTOR_WHOLE_RELATIONAL_SYNTHESIS_20261205.json",
+          "sha": "12806e31ff228857da227dbc301afaf45176c112",
+          "storage": "AUTHORIZED_PRIVATE_VAULT",
+          "verified_commit": "24db7fd0c7a1efd645b15d2d9a3cda02f0aaba67"
+        },
+        "collector": {
+          "preserved_items": 17,
+          "preserved_cumulative_extensions": 10,
+          "contextual_working_terms": 38,
+          "relational_fields": 8,
+          "selected_meaning_deepenings": 4,
+          "additional_standalone_items": 0,
+          "maturity": "OPEN"
+        },
+        "backups": [
+          {
+            "branch": "backup/kairon-whole-relational-synthesis-pre-d5c0112",
+            "sha": "d5c01129961cca34562e0b9b1d654f2c4e01e98b"
+          },
+          {
+            "branch": "backup/kairon-whole-relational-synthesis-pre-ed45ab3",
+            "sha": "ed45ab35cef42c6e97d29ffdd8bd897549f4944d"
+          }
+        ],
+        "continuity": "INHERIT_EXISTING_COLLECTOR_CONTEXTUALLY",
+        "archive_semantic_coverage": "PARTIAL",
+        "development": "HOLD",
+        "host_acceptance": "OPEN",
+        "production_promotion": false,
+        "automatic_dispatch": false
       }
     }
   }

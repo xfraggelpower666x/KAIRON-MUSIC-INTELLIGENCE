@@ -507,6 +507,12 @@
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "status": "CANDIDATE_BOUND_PRIVATE",
       "role": "ORIGINAL_DEVELOPMENT_ARCHIVE"
+    },
+    "source/runtime/character_evolution/RESONANCE_COLLECTOR_CUMULATIVE_DELTA_20261205.json": {
+      "sha": "228ad88b796c5733c8f71da5b4d998108996db5e",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "CANDIDATE_BOUND_PRIVATE",
+      "role": "ADDITIVE_CONTEXTUAL_COLLECTOR_CUMULATIVE_DELTA"
     }
   },
   "pending": [],
@@ -1792,6 +1798,39 @@
         "continuity": "INHERIT_EXISTING_COLLECTOR_CONTEXTUALLY",
         "host_acceptance": "OPEN",
         "production_promotion": false
+      },
+      "cumulative_delta": {
+        "status": "STAGED_ADDITIVE_EVIDENCE_BOUND",
+        "carrier": {
+          "path": "source/runtime/character_evolution/RESONANCE_COLLECTOR_CUMULATIVE_DELTA_20261205.json",
+          "sha": "228ad88b796c5733c8f71da5b4d998108996db5e",
+          "storage": "AUTHORIZED_PRIVATE_VAULT",
+          "verified_commit": "ed45ab35cef42c6e97d29ffdd8bd897549f4944d",
+          "size": 8317
+        },
+        "collector": {
+          "preserved_items": 17,
+          "selected_topics": 10,
+          "interpretive_extensions": 10,
+          "additional_standalone_items": 0,
+          "maturity": "OPEN"
+        },
+        "backups": [
+          {
+            "branch": "backup/kairon-cumulative-delta-pre-0217883",
+            "sha": "021788378e860e40388d5b0fb4d2dd6ea61f15f5"
+          },
+          {
+            "branch": "backup/kairon-cumulative-delta-pre-60fe8d6",
+            "sha": "60fe8d63c178ddd4f2f1074cd5970f7a26c0872e"
+          }
+        ],
+        "continuity": "INHERIT_EXISTING_COLLECTOR_CONTEXTUALLY",
+        "archive_semantic_coverage": "PARTIAL",
+        "development": "HOLD",
+        "host_acceptance": "OPEN",
+        "production_promotion": false,
+        "automatic_dispatch": false
       }
     }
   }

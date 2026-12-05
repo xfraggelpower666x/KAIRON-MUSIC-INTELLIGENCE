@@ -16,11 +16,11 @@
       "change": "CREATOR_AUTHORIZED_STRICT_PYTHON_DEFAULT_DENY"
     },
     "whole/KAIRON_CONTRACT.json": {
-      "sha": "67434c75b6cd59332cdcce49849b662f004438ec",
+      "sha": "4075cf4b2b0ff5f982133c5a3f7fd7ec9864d4b6",
       "original_sha": "bee5f746dcbb16083a07acfe3c443755508727d2",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "bee5f746dcbb16083a07acfe3c443755508727d2",
-      "change": "CREATOR_AUTHORIZED_WHOLE_IDENTITY_MULTIVERSE_BINDING_20261204"
+      "previous_sha": "67434c75b6cd59332cdcce49849b662f004438ec",
+      "change": "CREATOR_AUTHORIZED_ADDITIVE_RESONANCE_COLLECTOR_BINDING_20261205"
     },
     "whole/daemon/CONTRACT.json": {
       "sha": "225910a7af2f49d86c4204c4b377fa3fe80d291d",
@@ -513,6 +513,13 @@
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "status": "CANDIDATE_BOUND_PRIVATE",
       "role": "ADDITIVE_CONTEXTUAL_COLLECTOR_CUMULATIVE_DELTA"
+    },
+    "source/runtime/character_evolution/RESONANCE_COLLECTOR_ADDITIVE_EVOLUTION_20261205.json": {
+      "sha": "1ada7bd7d7e52659f8722d342ec1cb07d736774f",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "CANDIDATE_BOUND_PRIVATE",
+      "role": "ADDITIVE_RESONANCE_COLLECTOR_EVOLUTION_EVIDENCE",
+      "change": "CREATOR_AUTHORIZED_ADDITIVE_RESONANCE_COLLECTOR_BINDING_20261205"
     }
   },
   "pending": [],

@@ -196,11 +196,11 @@
       "status": "EXACT"
     },
     "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md": {
-      "sha": "fc80f8f987223cd81432d69687ad4adfdb744845",
+      "sha": "becf207426945d2a48f0e858b8ee9460f04b4003",
       "original_sha": "4f29758806dbde5b381eb09d9eaeb80df475591a",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_AUTHORIZED_ADDITIVE_SPECIALIST_COOPERATION_20261205",
-      "previous_sha": "d0488d7d379ea453c43b087b9d18f5971defbfb6"
+      "change": "CREATOR_AUTHORIZED_LIVING_CONTEXTUAL_INTELLIGENCE_20261210",
+      "previous_sha": "fc80f8f987223cd81432d69687ad4adfdb744845"
     },
     "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json": {
       "sha": "a17a53e491f2df4649bc93dedcb1a50b0d2986e8",
@@ -219,10 +219,10 @@
       "status": "CANDIDATE_BOUND"
     },
     "rehydration/GPT_NATIVE_EXECUTION_R264.md": {
-      "sha": "c3cccb07850ab1c53ab2e082a69cec20a3698db6",
+      "sha": "e0a8dc99293f4f53020d19fbf4e4677e345bfa79",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_AUTHORIZED_WHOLE_IDENTITY_MULTIVERSE_BINDING_20261204",
-      "previous_sha": "b03a5b89f686a6d5deec9003e34719a8760160d9"
+      "change": "CREATOR_AUTHORIZED_LIVING_CONTEXTUAL_INTELLIGENCE_20261210",
+      "previous_sha": "c3cccb07850ab1c53ab2e082a69cec20a3698db6"
     },
     "source/engine/protected_storage.py": {
       "sha": "25da837621d12932e8ecc98ca059e0216d998664",
@@ -295,12 +295,12 @@
       "change": "CREATOR_AUTHORIZED_AUTOMATIC_CREATIVE_DIVERSITY"
     },
     "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json": {
-      "sha": "193853ec8678855aad7eacb0fc8f8357c6c3a171",
+      "sha": "cd0498a761cd8ae4908894d4259406754ad040a6",
       "original_sha": "1a0e127ebfb72ca28d543bdb7c60c446487d75cb",
       "status": "CANDIDATE_BOUND",
       "storage": "PUBLIC_CORE",
-      "previous_sha": "67d72e69aec80513f3296ab4977910c4106152b9",
-      "change": "CREATOR_AUTHORIZED_AUTOMATIC_CREATIVE_DIVERSITY"
+      "previous_sha": "193853ec8678855aad7eacb0fc8f8357c6c3a171",
+      "change": "CREATOR_AUTHORIZED_LIVING_CONTEXTUAL_INTELLIGENCE_20261210"
     },
     "native/musical_intelligence/RIDERS_AUDIO_EVIDENCE_R04.json": {
       "sha": "180f268b71ed919439b94b119c1997641bc3a6ec",
@@ -408,13 +408,13 @@
       "role_evidence": "CREATOR_VISUALLY_VERIFIED"
     },
     "identity/CHARACTER.json": {
-      "sha": "f67f57120193e0982383aa51c7de31ba1591fdfb",
+      "sha": "22982ca5d924acc57730e1d7e8c054952d75ff18",
       "original_sha": "d7d30d40688908f525778f8d2dfbfab397b887f8",
       "storage": "PUBLIC_CORE",
       "status": "CANDIDATE_BOUND",
       "role": "NATIVE_CHARACTER_SELF_ASSESSMENT_REFERENCE",
-      "previous_sha": "618e6712b0a8395bc09c5e63a1f51a8b0fa6ca49",
-      "change": "CREATOR_AUTHORIZED_WHOLE_IDENTITY_MULTIVERSE_BINDING_20261204"
+      "previous_sha": "f67f57120193e0982383aa51c7de31ba1591fdfb",
+      "change": "CREATOR_AUTHORIZED_LIVING_CONTEXTUAL_INTELLIGENCE_20261210"
     },
     "source/runtime/character_evolution/KAIRON_SELF_ASSESSMENT_20261204.json": {
       "sha": "ee505a06d9e964999cd48bd4abc033b05eb8c172",
@@ -1936,5 +1936,53 @@
     "production_promotion": false,
     "automatic_dispatch": false,
     "foreign_writes": false
+  },
+  "living_contextual_intelligence": {
+    "status": "STAGED_NATIVE_APPLICATION_CONTRACT",
+    "scope": "CREATOR_AUTHORIZED_ADDITIVE_NATIVE_CHAT_EVOLUTION",
+    "base_commit": "b57d1e4c2a1c42df4b53260a4111026635bf1d26",
+    "backup_branch": "backup/kairon-contextual-intelligence-pre-b57d1e4",
+    "bindings": [
+      {
+        "path": "identity/CHARACTER.json",
+        "old": "f67f57120193e0982383aa51c7de31ba1591fdfb",
+        "sha": "22982ca5d924acc57730e1d7e8c054952d75ff18",
+        "commit": "2b10d85347b4fb66ed7430b7d8630c87a776e1d1"
+      },
+      {
+        "path": "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json",
+        "old": "193853ec8678855aad7eacb0fc8f8357c6c3a171",
+        "sha": "cd0498a761cd8ae4908894d4259406754ad040a6",
+        "commit": "e51041211b76f4769dae80494eb4463ed6ddecb7"
+      },
+      {
+        "path": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+        "old": "fc80f8f987223cd81432d69687ad4adfdb744845",
+        "sha": "becf207426945d2a48f0e858b8ee9460f04b4003",
+        "commit": "4c8b83255aab650b94cfda9a1fc80c12335c44d3"
+      },
+      {
+        "path": "rehydration/GPT_NATIVE_EXECUTION_R264.md",
+        "old": "c3cccb07850ab1c53ab2e082a69cec20a3698db6",
+        "sha": "e0a8dc99293f4f53020d19fbf4e4677e345bfa79",
+        "commit": "4775778c2a22c2b2a043080e3017dd7ea9df1b70"
+      }
+    ],
+    "fields": [
+      "CHARACTER_RESONANCE",
+      "RELATIONAL_MEMORY",
+      "METACOGNITIVE_CORRECTION",
+      "SEMANTIC_EXPRESSION",
+      "EMERGENT_RELATIONSHIPS",
+      "APPLIED_UNDERSTANDING"
+    ],
+    "specialist_reference": {
+      "version": "0.91.0",
+      "release": "pluginrel_6b15f35fb2ec8191816bde66a6e7a353",
+      "method": "DIRECT_ORIGINAL_SKILL_CONSULTATION_NOT_AGENT_RUN"
+    },
+    "host_acceptance": "OPEN",
+    "production_promotion": false,
+    "private_payload_embedded": false
   }
 }

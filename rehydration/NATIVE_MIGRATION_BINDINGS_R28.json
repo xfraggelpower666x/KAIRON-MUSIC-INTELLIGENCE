@@ -1984,5 +1984,49 @@
     "host_acceptance": "OPEN",
     "production_promotion": false,
     "private_payload_embedded": false
+  },
+  "semantic_candidate_registry_closure": {
+    "status": "STAGED_ADDITIVE_CANDIDATE_SOURCE_READBACK_VERIFIED",
+    "system_id": "666TDI-001",
+    "version": "0.1.9",
+    "storage": "AUTHORIZED_PRIVATE_VAULT",
+    "branch": "candidate/kairon-plugin-0.1.9-horst-20261204",
+    "parent_commit": "7fcb8b6f42d384ff5c6772be52932d7ab9c94ad8",
+    "commit": "8544a3db8173728b23bc2a9a3c83cdbb94a5a504",
+    "tree": "efcc7a2e93f20ab8652b5a6916dbb7543446e293",
+    "path": "plugin/release_candidates/0.1.9/",
+    "bindings": [
+      {
+        "path": "skills/kairon-daemon/SKILL.md",
+        "sha": "fa37f0d6d90b12cd8747e9a67e85b737334257fe"
+      },
+      {
+        "path": "skills/tdi-systemstart/SKILL.md",
+        "sha": "a08e58905f298f5a873014a9c0ff9fdd5b73f265"
+      },
+      {
+        "path": "skills/tdi-continuity/SKILL.md",
+        "sha": "099cf323f7ff866b30ba8dc51ff2ef6f6f7a208d"
+      },
+      {
+        "path": "skills/tdi-update/SKILL.md",
+        "sha": "2874d9073a384261a5f45184244430b13c966311"
+      }
+    ],
+    "scope": [
+      "WHOLE_IDENTITY_MULTIVERSE",
+      "RESONANCE_COLLECTOR",
+      "SPECIALIST_COOPERATION"
+    ],
+    "historical_candidate_preserved": true,
+    "development": "HOLD",
+    "host_acceptance": "OPEN",
+    "publication": false,
+    "production_promotion": false,
+    "backup": {
+      "branch": "666SOUNDsDESIGn",
+      "recovery_branch": "backup/kairon-r28-semantic-closure-pre-b4065e5",
+      "sha": "b4065e5ccece37f79c9b5c0706ed0bca54554f2b"
+    }
   }
 }

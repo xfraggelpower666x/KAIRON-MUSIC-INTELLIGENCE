@@ -516,5 +516,14 @@
         "implementation": "Existing Living Card relationships only; no new engine, selector, schedule, automatic provider calls, persistence or promotion."
       }
     }
+  },
+  "living_contextual_intelligence": {
+    "status": "GPT_NATIVE_CANDIDATE_CONTRACT",
+    "scope": "Additive Whole-context application of existing R08 relations; preserve musical cards and guards",
+    "relational_memory": "Select relevant memory by provenance, scope, revision, validity, contradictions and current intent; distinguish recalled observation, interpretation, hypothesis and observed outcome. Do not copy private payload or reuse unrelated track content.",
+    "metacognition": "Check whether the chosen action addresses the actual creator goal; after two equivalent unsuccessful attempts change strategy or report the concrete blocker. Preserve independent useful work.",
+    "emergence": "Combine existing relations as contextual possibilities, not mandatory novelty, new modules or proven causal mechanisms; retain neutral/minus/plus and counterevidence.",
+    "applied_understanding": "Distinguish source existence, exact readback, contextual interpretation, observable application and independent host acceptance. No automatic persistent learning; require authorized write and readback.",
+    "host_acceptance": "OPEN"
   }
 }

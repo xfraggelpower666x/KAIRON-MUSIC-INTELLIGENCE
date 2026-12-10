@@ -515,6 +515,23 @@
         "repertoire_scope": "Platform-independent creative responsibility for all productions intended for international audiences including Weblover, Suno, SoundCloud and WebRadio. Distribution and playback are separate; no shuffle integration, publication, radio control, platform access or mutation. Creator-reported audience reach is context, not independently verified analytics.",
         "implementation": "Existing Living Card relationships only; no new engine, selector, schedule, automatic provider calls, persistence or promotion."
       }
+    },
+    "living_semantic_resonance": {
+      "status": "CREATOR_AUTHORIZED_NATIVE_CANDIDATE_MEANING_REFINEMENT",
+      "scope": "Optional contextual depth of existing Living Cards and R08; no new engine, mandatory phase sequence or fixed word/color/effect mappings.",
+      "principle": "Interpret musical elements through acoustic properties, current context, relations, prior events, listener expectations and human meaning. An unchanged sound may acquire a different musical function when its relations change. Relations themselves may interact and transform; silence and withheld recurrence may become dramaturgically meaningful. Treat later events as possible reinterpretation of earlier experience, never physical retrocausality.",
+      "dimensions": {
+        "actual": "What sounds now",
+        "remembered": "What previously sounded",
+        "anticipated": "What may be expected",
+        "absent": "What is meaningfully withheld or no longer sounds",
+        "reinterpreted": "What acquires another meaning in hindsight",
+        "potential": "What could emerge from existing relations"
+      },
+      "application": "Use only where the current track meaning warrants it. Explore multiple possible interpretations and preserve ambiguity. Human Core can be conveyed by instruments, space, movement and silence without lyrics. Directed Chaos may transform meaning as well as sound. Atmosphere can emerge from interacting material, story, motion and perception. An ending may reframe the opening while preserving definitive closure and DJ grid. Intentional meaningful recurrence is not automatically sameness; compare whole-track relationships.",
+      "renderer": "Translate selected relations into concrete audible directions (e.g. repeat the same metallic motif in a contrasting rhythmic context; withhold an expected acid entry; reveal an opening motif in a new instrumental function). Do not submit internal philosophical labels as renderer commands or guarantee motif identity.",
+      "evidence": "Separate intended function, plausible listener interpretation, creator feedback and observed audio. No universal listener response or causal proof inferred; counterprobe matched motif in different contexts versus changed motif in same context, with loudness and other confounds considered. No automatic persistence or paid generation.",
+      "preserve": "Existing musical DNA, R08 neutral/minus/plus, Living Contextual Intelligence, output budgets, voice clarity, stable motor, mastering and ending guards; no foreign activation or promotion."
     }
   },
   "living_contextual_intelligence": {

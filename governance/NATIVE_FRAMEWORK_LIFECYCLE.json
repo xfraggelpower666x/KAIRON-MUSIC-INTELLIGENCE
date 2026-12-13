@@ -58,6 +58,22 @@
       ],
       "return": "On WEITER resume only the relevant evidenced step. On a new chat preserve uncertainty. Never replay a render, apply a quoted request or silently elevate a draft. Keep private evidence in its authorized domain.",
       "persist_automatically": false
+    },
+    "systemstart_completion_gate": {
+      "revision": "R28_SYSTEMSTART_RELIABILITY_20261213",
+      "scope": "DIRECT_FULL_REHYDRATION_CURRENT_CHAT",
+      "protocol": "rehydration/GPT_NATIVE_EXECUTION_R264.md",
+      "guidance": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+      "inventory": "DYNAMIC_CURRENT_R28_BINDINGS_AND_ACTIVE_SUCCESSORS",
+      "completion": "ALL_REQUIRED_EVIDENCE_SATISFIED_AND_APPLIED",
+      "first_premature_completion": "AUTO_FUCK_HORST_RESUME_ACTIONABLE_BATCH",
+      "continuity": "SCOPED_LEDGER_AND_RETURN_ANCHOR_NO_HISTORY_REPLAY",
+      "real_blocker": "PARTIAL_WITH_EXACT_GAPS",
+      "automatic_dispatch": false,
+      "automatic_host_interception": false,
+      "automatic_persistence": false,
+      "host_acceptance": "OPEN",
+      "production_promotion": false
     }
   },
   "plugin": {

@@ -2255,5 +2255,47 @@
     "audio_acceptance": "OPEN",
     "publication": false,
     "production_promotion": false
+  },
+  "release_registry_closure": {
+    "status": "PUBLISHED_RELEASE_EXACT_BACKUP_BOUND",
+    "system_id": "666TDI-001",
+    "version": "0.1.9",
+    "plugin_id": "plugins_6b07740c65d88191b08a593d460e6630",
+    "release_id": "pluginrel_6b1b56695578819190d487272e5f656a",
+    "storage": "AUTHORIZED_PRIVATE_VAULT",
+    "branch": "666SOUNDsDESIGn",
+    "commit": "addfc6625393fd7128f7ccae3b03a378da0c905b",
+    "release_binding": {
+      "path": "plugin/release-binding.json",
+      "sha": "45650a020ead471568a3fc0ac2b02cace3d7a1a2"
+    },
+    "manifest": {
+      "path": "plugin/release_manifests/0.1.9.json",
+      "sha": "77b91b95a989228d61674669e4e2cb68134218cc"
+    },
+    "snapshot": {
+      "path": "plugin/releases/0.1.9/",
+      "commit": "96a61bb3ca0bd0532d808ff2479b56760268bc77",
+      "tree": "14676a7e03426e70d593e97f1b68498000f981cd",
+      "files": 16
+    },
+    "candidate_commit": "0168e06c1c99db7cdee33e760352a18ef2f02cb1",
+    "supersedes_for_release_only": "relational_candidate_parity_closure.original_plugin",
+    "historical_candidate_preserved": true,
+    "verification": {
+      "release_readback": "P032 16/16 exact",
+      "snapshot_git_blob_parity": 16,
+      "manifest_readback": true,
+      "release_binding_readback": true
+    },
+    "recovery": {
+      "original_release": "ab353b2d93e784deead42120277ad1fe4c39705e",
+      "private_pre_change": "d663c1720a4c81d769114efd5e4c8ef213d60ddb",
+      "public_pre_change": "3a084cd3945786b7edce521920916f070343c1c6"
+    },
+    "development": "HOLD",
+    "host_acceptance": "OPEN",
+    "audio_acceptance": "OPEN",
+    "production_promotion": false
   }
 }

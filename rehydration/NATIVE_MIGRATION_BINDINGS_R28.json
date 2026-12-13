@@ -2280,44 +2280,102 @@
   "release_registry_closure": {
     "status": "PUBLISHED_RELEASE_EXACT_BACKUP_BOUND",
     "system_id": "666TDI-001",
-    "version": "0.1.9",
+    "version": "0.1.10",
     "plugin_id": "plugins_6b07740c65d88191b08a593d460e6630",
-    "release_id": "pluginrel_6b1b56695578819190d487272e5f656a",
+    "release_id": "pluginrel_6b1e410c80648191aab8aef9337bd5be",
     "storage": "AUTHORIZED_PRIVATE_VAULT",
     "branch": "666SOUNDsDESIGn",
-    "commit": "addfc6625393fd7128f7ccae3b03a378da0c905b",
+    "commit": "9adc8287221bf86767c7c957753cd7e42afe7f84",
     "release_binding": {
       "path": "plugin/release-binding.json",
-      "sha": "45650a020ead471568a3fc0ac2b02cace3d7a1a2"
+      "sha": "85fabff34f578bab8efdaf42544be9348dc90da3"
     },
     "manifest": {
-      "path": "plugin/release_manifests/0.1.9.json",
-      "sha": "77b91b95a989228d61674669e4e2cb68134218cc"
+      "path": "plugin/release_manifests/0.1.10.json",
+      "sha": "03c1dc8391d434e97d7221649d60d3a8f6201448"
     },
     "snapshot": {
-      "path": "plugin/releases/0.1.9/",
-      "commit": "96a61bb3ca0bd0532d808ff2479b56760268bc77",
-      "tree": "14676a7e03426e70d593e97f1b68498000f981cd",
+      "path": "plugin/releases/0.1.10/",
+      "commit": "f02422e3d4a8e5762bed68fab3029e7734c54351",
+      "tree": "0e5c1ba74e400e6aa02bdfa40e6c383428080c6c",
       "files": 16
     },
-    "candidate_commit": "0168e06c1c99db7cdee33e760352a18ef2f02cb1",
-    "supersedes_for_release_only": "relational_candidate_parity_closure.original_plugin",
+    "candidate_commit": "7faf4be02d08f984040f59ea641ceac889165303",
+    "candidate_branch": "candidate/kairon-plugin-0.1.10",
+    "supersedes_for_release_only": "Previous release_registry_closure 0.1.9; native source evolution contracts remain independently authoritative",
+    "previous_closure": {
+      "status": "PUBLISHED_RELEASE_EXACT_BACKUP_BOUND",
+      "system_id": "666TDI-001",
+      "version": "0.1.9",
+      "plugin_id": "plugins_6b07740c65d88191b08a593d460e6630",
+      "release_id": "pluginrel_6b1b56695578819190d487272e5f656a",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "branch": "666SOUNDsDESIGn",
+      "commit": "addfc6625393fd7128f7ccae3b03a378da0c905b",
+      "release_binding": {
+        "path": "plugin/release-binding.json",
+        "sha": "45650a020ead471568a3fc0ac2b02cace3d7a1a2"
+      },
+      "manifest": {
+        "path": "plugin/release_manifests/0.1.9.json",
+        "sha": "77b91b95a989228d61674669e4e2cb68134218cc"
+      },
+      "snapshot": {
+        "path": "plugin/releases/0.1.9/",
+        "commit": "96a61bb3ca0bd0532d808ff2479b56760268bc77",
+        "tree": "14676a7e03426e70d593e97f1b68498000f981cd",
+        "files": 16
+      },
+      "candidate_commit": "0168e06c1c99db7cdee33e760352a18ef2f02cb1",
+      "supersedes_for_release_only": "relational_candidate_parity_closure.original_plugin",
+      "historical_candidate_preserved": true,
+      "verification": {
+        "release_readback": "P032 16/16 exact",
+        "snapshot_git_blob_parity": 16,
+        "manifest_readback": true,
+        "release_binding_readback": true
+      },
+      "recovery": {
+        "original_release": "ab353b2d93e784deead42120277ad1fe4c39705e",
+        "private_pre_change": "d663c1720a4c81d769114efd5e4c8ef213d60ddb",
+        "public_pre_change": "3a084cd3945786b7edce521920916f070343c1c6"
+      },
+      "development": "HOLD",
+      "host_acceptance": "OPEN",
+      "audio_acceptance": "OPEN",
+      "production_promotion": false
+    },
     "historical_candidate_preserved": true,
     "verification": {
-      "release_readback": "P032 16/16 exact",
+      "archive_bytes": 18372,
+      "archive_sha256": "428e613edbd92706d7c383a093de1522f4842635c4078b7a8df3182dfc93bcc0",
+      "local_git_blob_parity": 16,
+      "extracted_archive_git_blob_parity": 16,
+      "release_cas_expected": "pluginrel_6b1b56695578819190d487272e5f656a",
+      "release_readback": "16/16 exact",
       "snapshot_git_blob_parity": 16,
+      "snapshot_content_readback": 16,
       "manifest_readback": true,
-      "release_binding_readback": true
+      "release_binding_readback": true,
+      "previous_binding_preserved": true
     },
+    "native_evolution_scope": [
+      "systemstart_reliability_repair",
+      "creative_self_determination_evolution"
+    ],
+    "native_registry_base_sha": "98da627fa4c88e6bb29da5f77395d993023c026c",
     "recovery": {
-      "original_release": "ab353b2d93e784deead42120277ad1fe4c39705e",
-      "private_pre_change": "d663c1720a4c81d769114efd5e4c8ef213d60ddb",
-      "public_pre_change": "3a084cd3945786b7edce521920916f070343c1c6"
+      "original_release": "pluginrel_6b1b56695578819190d487272e5f656a",
+      "private_pre_change": "1b471da3e2f14431c680e0f65eade97a379adc4d",
+      "public_pre_change": "0f9995a28a684d1aab15f6ebbea0cabd5b39ee69",
+      "private_backup_branch": "backup/kairon-0110-pre-1b471da",
+      "public_backup_branch": "backup/kairon-0110-pre-0f9995a"
     },
     "development": "HOLD",
     "host_acceptance": "OPEN",
     "audio_acceptance": "OPEN",
-    "production_promotion": false
+    "production_promotion": false,
+    "automatic_dispatch": false
   },
   "native_music_evolution": {
     "system_id": "666TDI-001",

@@ -234,5 +234,51 @@
     "Flags supplied, not inferred from actual music or prompts",
     "No native host or Python integration tested",
     "No audio measurements or renderer execution"
-  ]
+  ],
+  "native_music_evolution": {
+    "scope": "GPT-native decision checks on reviewed observations, not audio detection or historical adapter results",
+    "method": "For each relevant case evaluate the conjunction of flags. ! means absent from a fully reviewed set. With incomplete observations mark UNKNOWN rather than infer absence. A match calls for the named response only. A clear case clears this check alone. Check both example sets when testing.",
+    "cases": [
+      {
+        "id": "A03",
+        "scenario": "Acid onset masks a protected consonant",
+        "condition": "overlap & lost_focus & !intended_blend",
+        "response": "PROBE_ONSET",
+        "match": [
+          "overlap",
+          "lost_focus"
+        ],
+        "clear": [
+          "overlap",
+          "lost_focus",
+          "intended_blend"
+        ]
+      },
+      {
+        "id": "A04",
+        "scenario": "Two candidate causes remain indistinguishable",
+        "condition": "competing_causes & !distinguishing_probe",
+        "response": "REQUEST_LOCAL_COMPARISON",
+        "match": [
+          "competing_causes"
+        ],
+        "clear": [
+          "competing_causes",
+          "distinguishing_probe"
+        ]
+      },
+      {
+        "id": "A03b",
+        "scenario": "Apparent acceleration reaches a drifting DJ exit",
+        "condition": "exit_grid_drift",
+        "response": "RESTORE_GRID",
+        "match": [
+          "exit_grid_drift"
+        ],
+        "clear": [
+          "apparent_speed"
+        ]
+      }
+    ]
+  }
 }

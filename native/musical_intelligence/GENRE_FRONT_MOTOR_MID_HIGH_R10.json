@@ -122,5 +122,33 @@
     "instruments": "Optional context-selected electric guitar, bass guitar, violin, cello or saxophone; vary playing, timbre, musical interaction and placement; no fixed rotation.",
     "pressure": "Apply R09 increased perceived pressure and wildness without sacrificing LOW time authority or R06 clean mastering.",
     "status": "CREATOR_AUTHORIZED_CANDIDATE; AUDIO_UNVERIFIED"
+  },
+  "native_music_evolution": {
+    "scope": "A07 / five distinct creator bands; four inherited functions remain simultaneous relationships",
+    "bands": {
+      "LOW": "Ground physical pulse and mono sub; protect mix boundaries.",
+      "LOWER": "Give body and rhythmic movement to the pulse through weight, envelope or supporting articulation.",
+      "MID": "Carry a recognizable musical reference through change, such as a contour, rest pattern or voice turn. Account for intentional absence and how orientation returns.",
+      "UPPER MID": "Transform the reference through expressive detail, articulation or changing voices while keeping the focal element legible.",
+      "HIGH": "Shape perceived distance, air and motion without forcing another onset or an actual tempo change."
+    },
+    "relations": {
+      "LOW": [
+        "LOW"
+      ],
+      "LOWER_MID": [
+        "LOWER",
+        "MID"
+      ],
+      "UPPER_MID": [
+        "MID",
+        "UPPER MID"
+      ],
+      "HIGH": [
+        "HIGH"
+      ]
+    },
+    "invariant": "Account for MID independently: what remains recognizable when body and expression change? LOWER_MID links body to orientation. UPPER_MID links orientation to transformation. Neither consumes MID. Roles may migrate across bands; this map is relational, not exclusive routing, EQ boundaries, five simultaneous layers or fixed ratios.",
+    "probe": "Mute the imagined ornament and identify the reference. Exchange the bass envelope and recheck bodily movement separately. If only time survives, recover a musical landmark or state the intended disorientation and its return. Never add filler to satisfy a band count."
   }
 }

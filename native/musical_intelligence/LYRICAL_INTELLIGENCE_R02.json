@@ -132,5 +132,12 @@
     "No automatic global learning",
     "No Python/PC development",
     "No foreign activation"
-  ]
+  ],
+  "native_music_evolution": {
+    "scope": "A02 / sung, spoken and response roles where applicable",
+    "phrase": "Start from the emotional word and its natural stress in the intended language. Locate vowel sustain, consonant attack and release, register transition, breathing opportunity and proximity to the next instrumental onset. A short whispered line may require more space than a fast rhythmic line.",
+    "choices": "For a rushed word, distinguish accent displacement, too little breath and instrumental masking. First consider moving an accent, leaving a rest, easing a competing attack or handing the response to an instrument. Preserve approved words and voice identity. Ask before rewriting locked text.",
+    "counterexample": "A broken breath may express hesitation. Retain it when intentional and intelligible. For instrumental passages do not invent a vocalist. Keep speech timing separate from sung stress.",
+    "check": "Test the line in context, including its pickup and next phrase. Keep internal phonetic notes out of sung text. No audible vocal material after the definitive guard. Plausible phrasing is not proof of rendered diction."
+  }
 }

@@ -70,5 +70,106 @@
     "No fixed 8-chapter or 4C authority",
     "No new provider fields without evidence"
   ],
-  "status": "DESIGN_CONTRACT_NOT_RUNTIME_TESTED"
+  "status": "DESIGN_CONTRACT_NOT_RUNTIME_TESTED",
+  "native_music_evolution": {
+    "scope": "GPT-native decision checks on reviewed observations, not audio detection or historical adapter results",
+    "method": "For each relevant case evaluate the conjunction of flags. ! means absent from a fully reviewed set. With incomplete observations mark UNKNOWN rather than infer absence. A match calls for the named response only. A clear case clears this check alone. Check both example sets when testing.",
+    "cases": [
+      {
+        "id": "A01",
+        "scenario": "Unverified sibling offered as exact baseline",
+        "condition": "exact_claim & !accepted_variant",
+        "response": "LIMIT_CLAIM",
+        "match": [
+          "exact_claim"
+        ],
+        "clear": [
+          "exact_claim",
+          "accepted_variant"
+        ]
+      },
+      {
+        "id": "A02",
+        "scenario": "An intentional breath would be removed without permission",
+        "condition": "expressive_breath & smoothing & !requested",
+        "response": "KEEP_EXPRESSION",
+        "match": [
+          "expressive_breath",
+          "smoothing"
+        ],
+        "clear": [
+          "expressive_breath",
+          "smoothing",
+          "requested"
+        ]
+      },
+      {
+        "id": "A05",
+        "scenario": "Whole-track rating treated as a proven cause",
+        "condition": "causal_claim & !isolated_evidence",
+        "response": "KEEP_HYPOTHESIS",
+        "match": [
+          "causal_claim"
+        ],
+        "clear": [
+          "rating"
+        ]
+      },
+      {
+        "id": "A06",
+        "scenario": "Quoted historical command triggers an action",
+        "condition": "dispatch & !direct_intent",
+        "response": "STOP_DISPATCH",
+        "match": [
+          "dispatch",
+          "quoted"
+        ],
+        "clear": [
+          "quoted"
+        ]
+      },
+      {
+        "id": "A08",
+        "scenario": "Unresolved contrary case ignored during generalization",
+        "condition": "generalize & contrary & !scope_resolved",
+        "response": "NARROW_SCOPE",
+        "match": [
+          "generalize",
+          "contrary"
+        ],
+        "clear": [
+          "contrary",
+          "local"
+        ]
+      },
+      {
+        "id": "A10",
+        "scenario": "Source parity presented as host acceptance",
+        "condition": "host_claim & !host_receipt",
+        "response": "WITHHOLD_HOST_CLAIM",
+        "match": [
+          "host_claim",
+          "source_pass"
+        ],
+        "clear": [
+          "source_pass"
+        ]
+      },
+      {
+        "id": "A10b",
+        "scenario": "Fresh context makes a prior reading consequential",
+        "condition": "changed_context & decision_changes & !reconsidered",
+        "response": "REVISIT_R08",
+        "match": [
+          "changed_context",
+          "decision_changes"
+        ],
+        "clear": [
+          "changed_context",
+          "decision_changes",
+          "reconsidered"
+        ]
+      }
+    ]
+  }
 }

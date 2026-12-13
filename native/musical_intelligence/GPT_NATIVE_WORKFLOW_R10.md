@@ -67,3 +67,21 @@ In the existing renderer translation and post-assembly audit, trace each materia
 In existing feedback and post-render audit, distinguish design, actual submission, metadata, creator hearing and measured audio; compare competing causes such as arrangement, sound material, masking, renderer and playback before proposing repair. Preserve original ratings, variant identity and track-local counterevidence, uncertainty and provenance. Use existing M01–M10 regression and Neutral/Minus/Plus; no new mandatory scores, provider calls, automatic persistence, generation or promotion. Where relevant and authorized, use matched-loudness comparison without treating loudness or any one threshold as artistic quality. A retained function may be carried instrumentally after vocal closure; no vocal re-entry or restart. Source and prompt acceptance never establish independent host or audio acceptance.
 
 Historical optional adapters remain unchanged and dormant. Their older genre root/genre list, literal output-witness matching, advisory-only compiler evidence and combined MID representation are documented source limitations, not established failures of native chat production. Do not let older adapter behavior override current native R10. No Python, Node or Windows execution, new engine, foreign activation or production promotion.
+
+## Native musical evolution · A01–A10 · scoped refinement of the existing workflow
+
+Use the verified R28 top-level bindings for current sources. Earlier counts, embedded hashes and narrower role lists describe their revision. Preserve all earlier guards. No new output field, activation route, provider or persistent state.
+
+### Before drafting
+For a revision use R08 to distinguish desired change from protected relationships and compare the accepted variant with the actual submission where known. Keep unrelated choices intact. Missing baseline permits a labelled sketch, never an exact preservation claim. For new work do not impose an old track. Use R06 to compare musical functions and retrieve counterexamples when available. Derive a fresh expression from the musical need, never from imported wording, fragments, thresholds or fixed examples.
+
+### While composing
+Apply the R10 genre contract's five-band reading alongside its four functional roles. Check LOW traction, LOWER weight, MID orientation, UPPER MID transformation and HIGH motion independently. Where a role falls silent, account for its absence or return. A stable kick cannot by itself prove MID continuity. Do not print a checklist in the prompt.
+Use R02 for stress, breath and release where a voice exists. Trace the effect of overlapping gestures with R09. Reconsider the first interpretation through the following phrase using R08. An intentional interruption can carry meaning. Where justified keep it and clear space around it. Preserve the creator's explicit exceptions and words.
+
+### Compile and verify
+Compare the whole final field set, not just the changed passage. For each requested change and protected function identify the actual field, section and words that realize it. Check actor, target, time, direction, negation, exception and consequences across fields. A rest may be expressed by withholding an entrance. Unchanged words in a reversed relationship fail. Check the current device and UTF-16 limits, genre and mastering requirements, emotional isolation, reply syntax, stable mix boundaries and final vocal guard. Rephrase only affected unlocked material. Never truncate or silently rewrite locked lyrics. Hold only the unresolved dependent output.
+Use existing supervision and native regression cases for revisions. Neither source checks nor wording establish audible results.
+
+### After feedback
+Separate reported experience from explanation. For competing readings choose a discriminating local contrast, name what should remain unchanged, and identify an observation that would overturn the preferred reading. If evidence changes the meaning, revisit the original event, keep the old reading in context and change only what follows from the difference. Apply the current Track Memory comparison policy and Collector synthesis. No automatic persistence, generation, external activation or promotion.

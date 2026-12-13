@@ -226,5 +226,65 @@
     "DJ metadata is supplied, not extracted from audio",
     "PASS means reference case only, not production or DJ sync clearance",
     "No Python or independent host execution"
-  ]
+  ],
+  "native_music_evolution": {
+    "scope": "GPT-native decision checks on reviewed observations, not audio detection or historical adapter results",
+    "method": "For each relevant case evaluate the conjunction of flags. ! means absent from a fully reviewed set. With incomplete observations mark UNKNOWN rather than infer absence. A match calls for the named response only. A clear case clears this check alone. Check both example sets when testing.",
+    "cases": [
+      {
+        "id": "A07",
+        "scenario": "Body and expression retained but MID unaccounted for",
+        "condition": "!mid_landmark & !intentional_absence_with_return",
+        "response": "RESTORE_ORIENTATION",
+        "match": [
+          "lower",
+          "upper_mid"
+        ],
+        "clear": [
+          "lower",
+          "upper_mid",
+          "intentional_absence_with_return"
+        ]
+      },
+      {
+        "id": "A09",
+        "scenario": "Wording survives but the actor or timing changes a protected function",
+        "condition": "protected_function & !semantic_match",
+        "response": "REPAIR_TRANSLATION",
+        "match": [
+          "protected_function",
+          "same_words"
+        ],
+        "clear": [
+          "protected_function",
+          "semantic_match",
+          "paraphrase"
+        ]
+      },
+      {
+        "id": "A09b",
+        "scenario": "Audible reply after final guard",
+        "condition": "vocal_after_guard",
+        "response": "HOLD_VOCAL_OUTPUT",
+        "match": [
+          "vocal_after_guard"
+        ],
+        "clear": [
+          "instrumental_answer"
+        ]
+      },
+      {
+        "id": "A09c",
+        "scenario": "Final assembly exceeds verified field capacity",
+        "condition": "over_budget",
+        "response": "REVIEW_FIELD",
+        "match": [
+          "over_budget"
+        ],
+        "clear": [
+          "at_limit"
+        ]
+      }
+    ]
+  }
 }

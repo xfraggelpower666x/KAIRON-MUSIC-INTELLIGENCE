@@ -16,11 +16,11 @@
       "change": "CREATOR_AUTHORIZED_STRICT_PYTHON_DEFAULT_DENY"
     },
     "whole/KAIRON_CONTRACT.json": {
-      "sha": "4075cf4b2b0ff5f982133c5a3f7fd7ec9864d4b6",
+      "sha": "130ddafec0d4524229a090938e50185f6b63e984",
       "original_sha": "bee5f746dcbb16083a07acfe3c443755508727d2",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "67434c75b6cd59332cdcce49849b662f004438ec",
-      "change": "CREATOR_AUTHORIZED_ADDITIVE_RESONANCE_COLLECTOR_BINDING_20261205"
+      "previous_sha": "4075cf4b2b0ff5f982133c5a3f7fd7ec9864d4b6",
+      "change": "CREATOR_AUTHORIZED_NATIVE_INTEGRATION_20261213"
     },
     "whole/daemon/CONTRACT.json": {
       "sha": "c4b0c7cb14f1f8573c3a858118b95e7fe9606f6d",
@@ -40,19 +40,25 @@
       "status": "EXACT_PRIVATE"
     },
     "whole/visual/MENU.json": {
-      "sha": "4e9693337ad06c514206211224503cd7303e6b8f",
+      "sha": "12b8ec3736869f3f216509814b1aac59cee443a7",
       "original_sha": "4e9693337ad06c514206211224503cd7303e6b8f",
-      "status": "EXACT"
+      "status": "CANDIDATE_BOUND",
+      "previous_sha": "4e9693337ad06c514206211224503cd7303e6b8f",
+      "change": "CREATOR_AUTHORIZED_NATIVE_INTEGRATION_20261213"
     },
     "native/musical_intelligence/CAPABILITY_MATRIX.json": {
-      "sha": "bd6842ec0fa5f72710a512125b26a4e9eb735151",
+      "sha": "f479257304011b66a1ab28ab2b6a0bb6ad596d83",
       "original_sha": "bd6842ec0fa5f72710a512125b26a4e9eb735151",
-      "status": "EXACT"
+      "status": "CANDIDATE_BOUND",
+      "previous_sha": "bd6842ec0fa5f72710a512125b26a4e9eb735151",
+      "change": "CREATOR_AUTHORIZED_NATIVE_INTEGRATION_20261213"
     },
     "native/musical_intelligence/CONTRACT.json": {
-      "sha": "669972d67be88ce9b5b6cb6e467d715fcbbda3e0",
+      "sha": "a381a6fab8042e972d80d82637c136c48fbb5ac9",
       "original_sha": "669972d67be88ce9b5b6cb6e467d715fcbbda3e0",
-      "status": "EXACT"
+      "status": "CANDIDATE_BOUND",
+      "previous_sha": "669972d67be88ce9b5b6cb6e467d715fcbbda3e0",
+      "change": "CREATOR_AUTHORIZED_NATIVE_INTEGRATION_20261213"
     },
     "native/musical_intelligence/DIRECTED_CHAOS_CURIOSITY_PSYCHOACOUSTIC_FIELD_R09.json": {
       "sha": "5cfff571e3edeaa716e2fc2884fc5f82b7528da1",
@@ -226,10 +232,10 @@
       "status": "CANDIDATE_BOUND"
     },
     "rehydration/GPT_NATIVE_EXECUTION_R264.md": {
-      "sha": "e0a8dc99293f4f53020d19fbf4e4677e345bfa79",
+      "sha": "78eef8f5a987f403d57a38dfa2e8b4e20639730d",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_AUTHORIZED_LIVING_CONTEXTUAL_INTELLIGENCE_20261210",
-      "previous_sha": "c3cccb07850ab1c53ab2e082a69cec20a3698db6"
+      "change": "CREATOR_AUTHORIZED_NATIVE_INTEGRATION_20261213",
+      "previous_sha": "e0a8dc99293f4f53020d19fbf4e4677e345bfa79"
     },
     "source/engine/protected_storage.py": {
       "sha": "25da837621d12932e8ecc98ca059e0216d998664",
@@ -244,10 +250,10 @@
       "status": "CANDIDATE_BOUND"
     },
     "governance/NATIVE_FRAMEWORK_LIFECYCLE.json": {
-      "sha": "611453e0ae3652bfe56c846cd13c122149b29512",
+      "sha": "41a8e9944e80b93c1263fb033d0e59bdf4e25044",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "df060c7e7947238f7439ed1903de8025a9db0dd0",
-      "change": "CREATOR_AUTHORIZED_WHOLE_IDENTITY_MULTIVERSE_BINDING_20261204"
+      "previous_sha": "611453e0ae3652bfe56c846cd13c122149b29512",
+      "change": "CREATOR_AUTHORIZED_NATIVE_INTEGRATION_20261213"
     },
     "whole/migration/R26_2_CURRENT_STATE.json": {
       "sha": "fcda1f2d9bd8645b35e76eacb02b62be6bc6204b",
@@ -537,6 +543,13 @@
       "role": "WHOLE_RELATIONAL_SYNTHESIS_AND_FOUR_SELECTED_MEANING_DEEPENINGS",
       "change": "CREATOR_AUTHORIZED_NATIVE_MUSIC_A01_A10_20261213",
       "previous_sha": "96d1bd9483146d9a4c38c1242af6cec5569957ad"
+    },
+    "facets/semantic_presentation/CONTRACT.json": {
+      "role": "NATIVE_SEMANTIC_PRESENTATION",
+      "storage": "PUBLIC_CORE",
+      "sha": "2c84b140fda1ff69d227d33101b79924bbebc72d",
+      "status": "CANDIDATE_BOUND",
+      "change": "CREATOR_AUTHORIZED_NATIVE_INTEGRATION_20261213"
     }
   },
   "pending": [],
@@ -2408,6 +2421,40 @@
     },
     "plugin_release_changed": false,
     "development": "HOLD",
+    "production_promotion": false,
+    "automatic_dispatch": false
+  },
+  "native_musical_integration": {
+    "system_id": "666TDI-001",
+    "status": "STAGED_NATIVE_SOURCE_VERIFIED",
+    "source_commit": "d03dbc5447288c966e03a72fc783152019373c2b",
+    "source_tree": "a78519a03b17f247c75159f687a02ddf446df798",
+    "vault_baseline": "3980a3063c7541ec4b4da2391ba6caa73a7e6b5d",
+    "recovery": {
+      "branch": "backup/kairon-native-integration-20261213-31d9a307ab",
+      "commit": "31d9a307abd81529dc25aa040c8e0baa73c55134",
+      "registry_blob": "05680981f760aa4a7b9643f52b249eda33715ae4"
+    },
+    "resolve": "At verified revisions use top-level bindings for the listed paths. Apply native_music_evolution through the existing capability matrix and current R10 workflow. Historical nested snapshots remain provenance. No production pointer transfer.",
+    "paths": [
+      "whole/KAIRON_CONTRACT.json",
+      "whole/visual/MENU.json",
+      "native/musical_intelligence/CAPABILITY_MATRIX.json",
+      "native/musical_intelligence/CONTRACT.json",
+      "rehydration/GPT_NATIVE_EXECUTION_R264.md",
+      "governance/NATIVE_FRAMEWORK_LIFECYCLE.json",
+      "facets/semantic_presentation/CONTRACT.json"
+    ],
+    "visual": "The former legacy address resolves to a KAIRON-owned presentation-only contract. Historical originals remain protected. No automatic navigation or host claim.",
+    "checks": {
+      "source_readbacks": 7,
+      "structure": 29,
+      "declared_condition_examples": 42,
+      "scope": "Static source and decision checks only"
+    },
+    "host_acceptance": "OPEN",
+    "audio_acceptance": "OPEN",
+    "plugin_release_changed": false,
     "production_promotion": false,
     "automatic_dispatch": false
   }

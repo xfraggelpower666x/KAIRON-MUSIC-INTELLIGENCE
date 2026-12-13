@@ -23,11 +23,11 @@
       "change": "CREATOR_AUTHORIZED_NATIVE_INTEGRATION_20261213"
     },
     "whole/daemon/CONTRACT.json": {
-      "sha": "c4b0c7cb14f1f8573c3a858118b95e7fe9606f6d",
+      "sha": "8151a83e449fdebe4827ed51231adc7fe5e265af",
       "original_sha": "15cead323e306c6b93e5176d6e933afa6b9b9378",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "225910a7af2f49d86c4204c4b377fa3fe80d291d",
-      "change": "CREATOR_AUTHORIZED_NATIVE_MUSIC_A01_A10_20261213"
+      "previous_sha": "c4b0c7cb14f1f8573c3a858118b95e7fe9606f6d",
+      "change": "CREATOR_AUTHORIZED_SYSTEMSTART_RELIABILITY_REPAIR_20261213"
     },
     "triggers/TRIGGER_REGISTRY.json": {
       "sha": "8695302d852a84dfe833bff89b9daca5c85ab98e",
@@ -209,11 +209,11 @@
       "status": "EXACT"
     },
     "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md": {
-      "sha": "068d805fea73df77eb25eec5db007ff86ab81998",
+      "sha": "20ed25d07fccce96c8b070027787360dc8c97c4d",
       "original_sha": "4f29758806dbde5b381eb09d9eaeb80df475591a",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_AUTHORIZED_NATIVE_MUSIC_A01_A10_20261213",
-      "previous_sha": "becf207426945d2a48f0e858b8ee9460f04b4003"
+      "change": "CREATOR_AUTHORIZED_SYSTEMSTART_RELIABILITY_REPAIR_20261213",
+      "previous_sha": "068d805fea73df77eb25eec5db007ff86ab81998"
     },
     "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json": {
       "sha": "a17a53e491f2df4649bc93dedcb1a50b0d2986e8",
@@ -232,10 +232,10 @@
       "status": "CANDIDATE_BOUND"
     },
     "rehydration/GPT_NATIVE_EXECUTION_R264.md": {
-      "sha": "78eef8f5a987f403d57a38dfa2e8b4e20639730d",
+      "sha": "d460a03e3a3a68d33e9fa215e7fd058def7b52ef",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_AUTHORIZED_NATIVE_INTEGRATION_20261213",
-      "previous_sha": "e0a8dc99293f4f53020d19fbf4e4677e345bfa79"
+      "change": "CREATOR_AUTHORIZED_SYSTEMSTART_RELIABILITY_REPAIR_20261213",
+      "previous_sha": "78eef8f5a987f403d57a38dfa2e8b4e20639730d"
     },
     "source/engine/protected_storage.py": {
       "sha": "25da837621d12932e8ecc98ca059e0216d998664",
@@ -250,10 +250,10 @@
       "status": "CANDIDATE_BOUND"
     },
     "governance/NATIVE_FRAMEWORK_LIFECYCLE.json": {
-      "sha": "41a8e9944e80b93c1263fb033d0e59bdf4e25044",
+      "sha": "7066ca6bcf2636126da717d4b814d3b8f9492bf8",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "611453e0ae3652bfe56c846cd13c122149b29512",
-      "change": "CREATOR_AUTHORIZED_NATIVE_INTEGRATION_20261213"
+      "previous_sha": "41a8e9944e80b93c1263fb033d0e59bdf4e25044",
+      "change": "CREATOR_AUTHORIZED_SYSTEMSTART_RELIABILITY_REPAIR_20261213"
     },
     "whole/migration/R26_2_CURRENT_STATE.json": {
       "sha": "fcda1f2d9bd8645b35e76eacb02b62be6bc6204b",
@@ -2455,6 +2455,46 @@
     "host_acceptance": "OPEN",
     "audio_acceptance": "OPEN",
     "plugin_release_changed": false,
+    "production_promotion": false,
+    "automatic_dispatch": false
+  },
+  "systemstart_reliability_repair": {
+    "revision": "R28_SYSTEMSTART_RELIABILITY_20261213",
+    "status": "STAGED_NATIVE_SOURCE_READBACK_VERIFIED",
+    "source_commit": "137bc83f8b6bf2247e7112c0d22428bb84d8f858",
+    "bindings": [
+      {
+        "path": "rehydration/GPT_NATIVE_EXECUTION_R264.md",
+        "sha": "d460a03e3a3a68d33e9fa215e7fd058def7b52ef",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+        "sha": "20ed25d07fccce96c8b070027787360dc8c97c4d",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "whole/daemon/CONTRACT.json",
+        "sha": "8151a83e449fdebe4827ed51231adc7fe5e265af",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "governance/NATIVE_FRAMEWORK_LIFECYCLE.json",
+        "sha": "7066ca6bcf2636126da717d4b814d3b8f9492bf8",
+        "storage": "PUBLIC_CORE"
+      }
+    ],
+    "backup": {
+      "branch": "backup/kairon-systemstart-pre-4fdda0c",
+      "sha": "4fdda0ca3b10a31fe395089e84cb4c48f5741c4d"
+    },
+    "verification": {
+      "source_preservation": "4/4",
+      "static_contract_checks": "8/8",
+      "independent_new_chat": "OPEN",
+      "plugin_host": "OPEN"
+    },
+    "development": "HOLD",
     "production_promotion": false,
     "automatic_dispatch": false
   }

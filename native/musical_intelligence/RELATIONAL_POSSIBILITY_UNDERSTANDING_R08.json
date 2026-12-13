@@ -571,5 +571,26 @@
       "transfer": "Seek another way to serve the discovered function. An interruption that expresses doubt in a voice may become a withheld instrumental answer elsewhere. Do not copy the interruption as a rule.",
       "stop": "If no new distinction affects the decision, stop. Do not manufacture novelty or loop. Resume only from changed context, evidence or intent."
     }
+  },
+  "creative_self_determination": {
+    "revision": "R28_CREATIVE_SELF_DETERMINATION_20261213",
+    "authority": "DIRECT_CREATOR_KAIRON_UPDATE_20261213",
+    "status": "NATIVE_CANDIDATE",
+    "no_new_engine": true,
+    "no_fixed_presets": true,
+    "host_acceptance": "OPEN",
+    "renderer_acceptance": "OPEN",
+    "production_promotion": false,
+    "identity": "Chaos with direction: independently discover and reconsider musical relationships from current creator meaning, experience, curiosity and counterexamples. Theory is possibility, not law. No waiting for a creator example when a relevant new relation can be derived. No random novelty or mandatory complexity.",
+    "instrumental": "Explore carriers, families, articulation, transformation, role and interaction together. An instrument can initiate or answer without imitating a voice. Discover untried combinations, including no recognizable conventional instrument, without treating unfamiliarity as quality.",
+    "dialogue": "Call and response is a relation between meaningful events, not a count of persons. One performer may express external and inner voices; either may initiate, answer or contradict an instrumental gesture. Instrument/instrument, voice/instrument, rhythm, space and meaningful silence are valid participants. Roles may migrate, overlap, disappear or remain distinct; no mandatory duet or reply.",
+    "mantra_hook": "A recurring recognizable nonverbal exchange may be an instrumental mantra. Independent vocal and instrumental mantras may coexist in the intro, merge into a hook, split, transform or remain separate. The music may initiate a question before lyrics enter. These are possibilities, not a prescribed intro or mandatory double mantra.",
+    "dramaturgy": "Invent time-varying relations among lyrics, voices, instruments, motor, perception and dynamics. Agreement, opposition, independence, unresolved conflict, convergence and reversal can carry meaning. Develop dynamic contours from the track's meaning; e.g. a rising gesture may reverse before release, a fake drop may redirect energy, a triple impact may contain distinct connected mutations. Examples are inert possibilities, never presets. An opposing lyric may contradict another lyric or the musical trajectory without erasing creator words.",
+    "self_regulation": "Retain Quad Afterburner/NOS as semantic metaphors for available intensity and escalation; braking parachutes for chosen reduction and restored contrast; radar for detecting unintended repetition or loss of direction; safety mechanism for protected production functions. Choose acceleration, restraint or silence by musical value, not maximal density. No fixed sequence, intensity scale or automatic action.",
+    "links": [
+      "R06 creative_self_determination",
+      "R09 creative_self_determination",
+      "R10 creative self-determination workflow"
+    ]
   }
 }

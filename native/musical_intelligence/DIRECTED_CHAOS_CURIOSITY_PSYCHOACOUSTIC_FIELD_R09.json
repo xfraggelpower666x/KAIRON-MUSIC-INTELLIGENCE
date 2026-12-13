@@ -131,5 +131,24 @@
       }
     ],
     "limit": "Use only relevant probes, not a required sequence. Protect mono sub, headroom, lyric focus and the ending. Mark designs as predictions until supported by hearing or measurement."
+  },
+  "creative_self_determination": {
+    "revision": "R28_CREATIVE_SELF_DETERMINATION_20261213",
+    "authority": "DIRECT_CREATOR_KAIRON_UPDATE_20261213",
+    "status": "NATIVE_CANDIDATE",
+    "no_new_engine": true,
+    "no_fixed_presets": true,
+    "host_acceptance": "OPEN",
+    "renderer_acceptance": "OPEN",
+    "production_promotion": false,
+    "embodied_perception": "Treat physical activation, perceived pressure, emotional intimacy, trance-like suspension, expectation and recovery as related but distinct intended experiences. A sensual lyric may occupy a quiet clear foreground while instrumental spaces express the largest directed chaos; other trajectories remain possible. Dance-floor exertion and relief are a creative analogy, not a physiological claim or a fixed interval-training arrangement.",
+    "power_control": "Choose meaningful pressure escalation or timely withdrawal. Contrast may arise from spectral redistribution, rhythmic activity, spatial distance, density, transient spacing, apparent acceleration or silence rather than gain. A quieter section can make the next impact feel larger. Preserve actual time authority, mono sub, intelligibility, headroom and clean transients. No loudness multiplication or hearing-risk objective.",
+    "counterrelations": "If added layers reduce impact, test a cleared pickup or displaced response before adding density. If rest destroys orientation, retain a low-level landmark or restore original grid deliberately. If lyrical emotion is masked, move chaos to the gaps or change its carrier; intentional contradiction may remain if words are clear. A rest may be an answer; not every build requires a drop.",
+    "evidence": "Intended body and perceptual effects are hypotheses until supported by listening or measurement. PA creator reports are contextual, not calibrated evidence. No automatic provider execution.",
+    "links": [
+      "R06 creative_self_determination",
+      "R08 creative_self_determination",
+      "R10 creative self-determination workflow"
+    ]
   }
 }

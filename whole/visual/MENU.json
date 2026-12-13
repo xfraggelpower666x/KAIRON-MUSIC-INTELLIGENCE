@@ -53,5 +53,11 @@
   "status": "CANDIDATE_SOURCE",
   "optional_surfaces": [
     "WINDOWS"
-  ]
+  ],
+  "semantic_presentation": {
+    "contract": "facets/semantic_presentation/CONTRACT.json",
+    "scope": "Use verified existing decisions only. Keep the menu accessible, surface relevant choices and a return anchor, and never inject navigation into musical copy fields.",
+    "trigger_registry": "triggers/TRIGGER_REGISTRY.json",
+    "auto_execute": false
+  }
 }

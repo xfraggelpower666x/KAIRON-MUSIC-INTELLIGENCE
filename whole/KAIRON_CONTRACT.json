@@ -116,5 +116,13 @@
     "no_new_engine": true,
     "no_music_dna_change": true,
     "no_lyvra_kairon_identity_merge": true
+  },
+  "r28_musical_integration": {
+    "registry": "rehydration/NATIVE_MIGRATION_BINDINGS_R28.json",
+    "execution": "rehydration/GPT_NATIVE_EXECUTION_R264.md",
+    "music": "native/musical_intelligence/CONTRACT.json",
+    "menu": "whole/visual/MENU.json",
+    "lifecycle": "governance/NATIVE_FRAMEWORK_LIFECYCLE.json",
+    "scope": "Use current verified R28 bindings for the requested native facet. Keep creative work, technical recovery and historical events distinct. No independent authority or promotion."
   }
 }

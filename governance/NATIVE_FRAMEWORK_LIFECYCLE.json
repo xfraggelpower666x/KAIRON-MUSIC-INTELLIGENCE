@@ -44,7 +44,21 @@
     "active_past": "LiveCircle, Git history, creator evidence, checkpoints",
     "deep_past": "historical backups and chats as evidence only",
     "silent_development_loss": false,
-    "backup_promotes_to_current": false
+    "backup_promotes_to_current": false,
+    "native_musical_integration": {
+      "scope": "Apply to existing native continuity only. No new trigger, daemon or automatic event.",
+      "resolve": "Pin both revisions and resolve current R28 bindings before reuse. Revalidate changed dependencies, preserve earlier evidence for unchanged blobs. A candidate is not an installed release.",
+      "handoff": [
+        "current creator aim and authorized scope",
+        "accepted variant or explicitly unknown",
+        "protected relationships and intended change",
+        "last verified outcome and supporting revision",
+        "prior reading, contrary context and revised interpretation if material",
+        "unresolved question and next meaningful action"
+      ],
+      "return": "On WEITER resume only the relevant evidenced step. On a new chat preserve uncertainty. Never replay a render, apply a quoted request or silently elevate a draft. Keep private evidence in its authorized domain.",
+      "persist_automatically": false
+    }
   },
   "plugin": {
     "role": "SAME_NATIVE_IDENTITY_ONE_PLUGIN",

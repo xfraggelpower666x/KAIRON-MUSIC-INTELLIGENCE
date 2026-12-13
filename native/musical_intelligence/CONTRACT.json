@@ -20,7 +20,7 @@
   ],
   "matrix": "CAPABILITY_MATRIX.json",
   "research": "RESEARCH_MATRIX.json",
-  "workflow": "GPT_NATIVE_WORKFLOW.md",
+  "workflow": "GPT_NATIVE_WORKFLOW_R10.md",
   "regression": "REGRESSION_GUARD.json",
   "rehydration": {
     "entry": "CURRENT_POINTER.json",
@@ -29,11 +29,13 @@
       "CAPABILITY_MATRIX.json",
       "RESEARCH_MATRIX.json",
       "REGRESSION_GUARD.json",
-      "GPT_NATIVE_WORKFLOW.md"
+      "GPT_NATIVE_WORKFLOW.md",
+      "GPT_NATIVE_WORKFLOW_R10.md"
     ],
     "apply_in_chat": true,
     "host_acceptance": "OPEN",
-    "no_new_trigger": true
+    "no_new_trigger": true,
+    "candidate_entry": "rehydration/NATIVE_MIGRATION_BINDINGS_R28.json"
   },
   "preserve": [
     "R0.5–R1.4",
@@ -42,5 +44,17 @@
     "livecircle",
     "trigger registry",
     "R1.5 separate candidate"
-  ]
+  ],
+  "r28_candidate": {
+    "registry": "rehydration/NATIVE_MIGRATION_BINDINGS_R28.json",
+    "binding": "native_music_evolution",
+    "scope": "GPT-native candidate only. Resolve the R28 registry before reading this contract. The legacy entry remains a production reference only. Do not construct, dereference as candidate, or promote a missing Current pointer.",
+    "previous_workflow": "GPT_NATIVE_WORKFLOW.md",
+    "workflow": "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md",
+    "matrix": "native/musical_intelligence/CAPABILITY_MATRIX.json",
+    "checkpoints": "whole/daemon/CONTRACT.json",
+    "presentation": "facets/semantic_presentation/CONTRACT.json",
+    "load": "Keep foundational context. For a relevant request use the matrix to resolve verified top-level bindings by repository, role and blob at the pinned revisions. A missing protected source limits dependent claims only. Never transfer its raw content to presentation.",
+    "acceptance": "Use R10 for current composition and revision semantics. Earlier workflows remain evidence. No automatic rendering or side effects."
+  }
 }

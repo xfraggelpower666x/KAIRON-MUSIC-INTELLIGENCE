@@ -81,5 +81,184 @@
       "native": "source/engine/creator_learning.py",
       "status": "PROTECTED_BASELINE_EXTENSION_CANDIDATE"
     }
-  ]
+  ],
+  "r28_integration": {
+    "scope": "Select by actual need. Rows are not chronological steps, triggers or independent authorities.",
+    "bindings": [
+      {
+        "id": "A01",
+        "capabilities": [
+          "M01",
+          "M09"
+        ],
+        "sources": [
+          "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json",
+          "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md"
+        ],
+        "decision": "Identify accepted variant, requested movement and protected relationships."
+      },
+      {
+        "id": "A02",
+        "capabilities": [
+          "M06"
+        ],
+        "sources": [
+          "native/musical_intelligence/LYRICAL_INTELLIGENCE_R02.json",
+          "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json"
+        ],
+        "decision": "Check intentional articulation before adjusting phrasing."
+      },
+      {
+        "id": "A03",
+        "capabilities": [
+          "M02",
+          "M03",
+          "M04",
+          "M05"
+        ],
+        "sources": [
+          "native/musical_intelligence/DIRECTED_CHAOS_CURIOSITY_PSYCHOACOUSTIC_FIELD_R09.json",
+          "native/musical_intelligence/GENRE_FRONT_MOTOR_MID_HIGH_R10.json"
+        ],
+        "decision": "Trace competing motion and identify the reference that must survive."
+      },
+      {
+        "id": "A04",
+        "capabilities": [
+          "M03",
+          "M10"
+        ],
+        "sources": [
+          "native/musical_intelligence/DIRECTED_CHAOS_CURIOSITY_PSYCHOACOUSTIC_FIELD_R09.json",
+          "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json"
+        ],
+        "decision": "Compare plausible causes against a contrasting observation."
+      },
+      {
+        "id": "A05",
+        "capabilities": [
+          "M10"
+        ],
+        "sources": [
+          "source/runtime/creator_evidence/track_memory_cards_20261203.json",
+          "source/runtime/character_evolution/RESONANCE_COLLECTOR_WHOLE_RELATIONAL_SYNTHESIS_20261205.json"
+        ],
+        "decision": "Separate what was intended, submitted, heard and measured."
+      },
+      {
+        "id": "A06",
+        "capabilities": [
+          "M01",
+          "M09"
+        ],
+        "sources": [
+          "whole/daemon/CONTRACT.json",
+          "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md"
+        ],
+        "decision": "Intercept drift only within the affected relationship."
+      },
+      {
+        "id": "A07",
+        "capabilities": [
+          "M02",
+          "M05",
+          "M08"
+        ],
+        "sources": [
+          "native/musical_intelligence/GENRE_FRONT_MOTOR_MID_HIGH_R10.json",
+          "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md"
+        ],
+        "decision": "Verify all five bands alongside the four functions, including an intentional absence and return."
+      },
+      {
+        "id": "A08",
+        "capabilities": [
+          "M09",
+          "M10"
+        ],
+        "sources": [
+          "native/musical_intelligence/PRODUCTION_QUALITY_ANTI_SAMENESS_R06.json",
+          "source/runtime/creator_evidence/track_memory_cards_20261203.json",
+          "source/runtime/character_evolution/RESONANCE_COLLECTOR_WHOLE_RELATIONAL_SYNTHESIS_20261205.json"
+        ],
+        "decision": "Retain conflicting examples and avoid accidental reuse across tracks."
+      },
+      {
+        "id": "A09",
+        "capabilities": [
+          "M07",
+          "M08"
+        ],
+        "sources": [
+          "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md",
+          "native/musical_intelligence/GENRE_FRONT_MOTOR_MID_HIGH_R10.json"
+        ],
+        "decision": "Inspect complete output, field limits, vocal closure and mix boundaries."
+      },
+      {
+        "id": "A10",
+        "capabilities": [
+          "M01",
+          "M10"
+        ],
+        "sources": [
+          "whole/daemon/CONTRACT.json",
+          "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+          "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json"
+        ],
+        "decision": "Reconsider an earlier reading when new context changes the decision. Retain the prior interpretation."
+      }
+    ],
+    "guards": [
+      "native/musical_intelligence/REGRESSION_GUARD.json",
+      "native/musical_intelligence/MUSICAL_FORCES_REGRESSION_R09.json",
+      "native/musical_intelligence/GENRE_MOTOR_DJ_REGRESSION_R10.json"
+    ],
+    "guard_policy": "Match by case id prefix A01–A10. Evaluate the individual relevant cases in the current context. Incomplete evidence yields UNKNOWN. A clear result never approves another case or an entire release.",
+    "routes": {
+      "KAIRON SOURCE": [
+        "A02",
+        "A03",
+        "A07",
+        "A08",
+        "A09"
+      ],
+      "KAIRON DISCOVERY": [
+        "A03",
+        "A07",
+        "A08",
+        "A09"
+      ],
+      "KAIRON TRACKDESIGN": [
+        "A01",
+        "A02",
+        "A03",
+        "A06",
+        "A07",
+        "A09"
+      ],
+      "KAIRON COMPILE": [
+        "A06",
+        "A07",
+        "A09"
+      ],
+      "KAIRON FEEDBACK": [
+        "A04",
+        "A05",
+        "A08",
+        "A10"
+      ],
+      "KAIRON MUSIC MEMORY": [
+        "A05",
+        "A08",
+        "A10"
+      ],
+      "KAIRON WEITER": [
+        "A01",
+        "A06",
+        "A10"
+      ]
+    },
+    "selection": "Routes are relevance hints for already authorized musical work only. Apply A01 on any revision, A06 for supervision, A10 on changed evidence and A09 before any renderer-ready delivery. Respect nonmusical return anchors. Do not require vocals or a previous variant for a fresh instrumental."
+  }
 }

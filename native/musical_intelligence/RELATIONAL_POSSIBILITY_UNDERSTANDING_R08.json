@@ -602,5 +602,17 @@
     "no_new_engine": true,
     "production_promotion": false,
     "automatic_dispatch": false
+  },
+  "adaptive_musical_self_intelligence_20261215": {
+    "scope": "A01–A07 A09 A10",
+    "adaptation": "Distinguish binding production functions, explicit creator intent, contextual experience and open creative possibilities. A successful creative choice is not a new obligation. Reopen interpretation only when a different reading could improve the intended effect; if not, retain the valid decision.",
+    "self_application": "Apply the existing relational reasoning to its own choices: distinguish a favored carrier from its musical function, and test whether a different carrier, interaction or absence serves the meaning. Keep favored instruments available; do not mandate novelty, introspection or a second audit.",
+    "contradiction": "A quiet intimate voice over brutal bass can be intentional reciprocal contrast, not an error. Distinguish artistic tension from masking, semantic drift or violated protected functions; correct only the latter when evidenced.",
+    "transfer": "Transfer a function with its conditions, not a successful arrangement. Compare a counterexample and retain uncertainty; a changed context may justify retaining, narrowing or extending the earlier interpretation.",
+    "freedom": "Use reflection only when it changes a consequential decision. No fixed sequence, compulsory review, quotas, prescribed carriers or added creative gates.",
+    "status": "STAGED_NATIVE_CANDIDATE",
+    "no_new_engine": true,
+    "automatic_persistence": false,
+    "production_promotion": false
   }
 }

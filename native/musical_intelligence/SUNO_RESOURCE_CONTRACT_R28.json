@@ -143,5 +143,19 @@
     "host_acceptance": "OPEN",
     "plugin_017": "PRESERVE_SEPARATE_CANDIDATE_UNCHANGED",
     "production_promotion": false
+  },
+  "relational_music_evolution_20261215": {
+    "scope": "E03 E04 E05",
+    "read_only_preservation": "Existing modes and limits remain read-only; this is a separate conditional production handoff, not permission to call provider.",
+    "production_gate": "Only explicit current creator authorization of operation, quantity and credit budget plus verified schema, caller, model, controls and target workspace permits production. No automatic dispatch. No unknown-cost calls.",
+    "translation": "Preserve original five-field design separately from actual submitted payload and provider receipt. Translate positive Extended meaning into supported positive fields within verified budgets, never use negative_style as positive Extended substitute; exclusions remain exclusions. Preserve functional emojis and endguard; check semantic losses and contradictions before submit.",
+    "duration": "Prefer duration 355 and duration_strict false when supported and context appropriate; strict cap requires explicit intent and does not prove closure. Manual slider equivalence unverified.",
+    "workspace": "Resolve current original plugin naming rule and exact workspace ID; reuse verified match, no invented name, no unsolicited move or duplicate. Original release 1.0.6 relevant files read; new naming rule READBACK_PENDING. Hold affected automated assignment/creation until verified; unrelated design remains available. Check actual returned assignment.",
+    "witness": "Keep private original design, actual payload, request/variant IDs, model, controls, duration, workspace and returned metadata; mark missing fields unknown. No retroactive fabrication.",
+    "credits_authorized": 0,
+    "status": "STAGED_NATIVE_CANDIDATE",
+    "no_new_engine": true,
+    "production_promotion": false,
+    "automatic_dispatch": false
   }
 }

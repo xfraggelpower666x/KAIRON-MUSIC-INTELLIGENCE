@@ -132,11 +132,11 @@
       "status": "EXACT"
     },
     "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md": {
-      "sha": "193339cd82924ae7519f1f48ca619d9011b54cfb",
+      "sha": "206a8abfd6d1b3e923c209dc9aed0dda1049e663",
       "original_sha": "16643529462e8ad5b40660781ba75d1c60feb97a",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "1c406d79e1826db34f3deda109bd6b3b47a10660",
-      "change": "CREATOR_AUTHORIZED_RELATIONAL_MUSIC_EVOLUTION_20261215",
+      "previous_sha": "193339cd82924ae7519f1f48ca619d9011b54cfb",
+      "change": "CREATOR_AUTHORIZED_ADAPTIVE_MUSICAL_SELF_INTELLIGENCE_20261215",
       "storage": "PUBLIC_CORE"
     },
     "native/musical_intelligence/MUSICAL_FORCES_REGRESSION_R09.json": {
@@ -311,12 +311,12 @@
       "change": "CREATOR_AUTHORIZED_RELATIONAL_MUSIC_EVOLUTION_20261215"
     },
     "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json": {
-      "sha": "d91b511cbe3930b04ef47dd756b6cb14c3a540dd",
+      "sha": "56dc15cb2fb01418803a71ab464fe5e296d4508b",
       "original_sha": "1a0e127ebfb72ca28d543bdb7c60c446487d75cb",
       "status": "CANDIDATE_BOUND",
       "storage": "PUBLIC_CORE",
-      "previous_sha": "20f8c81a6989f7ba101087e057cb9b33952f14fc",
-      "change": "CREATOR_AUTHORIZED_RELATIONAL_MUSIC_EVOLUTION_20261215"
+      "previous_sha": "d91b511cbe3930b04ef47dd756b6cb14c3a540dd",
+      "change": "CREATOR_AUTHORIZED_ADAPTIVE_MUSICAL_SELF_INTELLIGENCE_20261215"
     },
     "native/musical_intelligence/RIDERS_AUDIO_EVIDENCE_R04.json": {
       "sha": "180f268b71ed919439b94b119c1997641bc3a6ec",
@@ -538,12 +538,12 @@
       "change": "CREATOR_AUTHORIZED_ADDITIVE_RESONANCE_COLLECTOR_BINDING_20261205"
     },
     "source/runtime/character_evolution/RESONANCE_COLLECTOR_WHOLE_RELATIONAL_SYNTHESIS_20261205.json": {
-      "sha": "dad9a46cff675e8df84de0ae20bc65540e4390b2",
+      "sha": "964f4057af20787df6ad014e0f35a88fc93a67c8",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "status": "CANDIDATE_BOUND_PRIVATE",
       "role": "WHOLE_RELATIONAL_SYNTHESIS_AND_FOUR_SELECTED_MEANING_DEEPENINGS",
-      "change": "CREATOR_AUTHORIZED_NATIVE_MUSIC_A01_A10_20261213",
-      "previous_sha": "96d1bd9483146d9a4c38c1242af6cec5569957ad"
+      "change": "CREATOR_AUTHORIZED_ADAPTIVE_MUSICAL_SELF_INTELLIGENCE_20261215",
+      "previous_sha": "dad9a46cff675e8df84de0ae20bc65540e4390b2"
     },
     "facets/semantic_presentation/CONTRACT.json": {
       "role": "NATIVE_SEMANTIC_PRESENTATION",
@@ -560,6 +560,12 @@
     },
     "source/runtime/creator_evidence/RELATIONAL_MUSIC_EVOLUTION_20261215.json": {
       "sha": "1cbfac8e06e079f7e3f30bb46122b15c0a5bf635",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "role": "CREATOR_LEARNING_EVIDENCE",
+      "status": "CANDIDATE_BOUND_PRIVATE"
+    },
+    "source/runtime/creator_evidence/ADAPTIVE_MUSICAL_SELF_INTELLIGENCE_20261215.json": {
+      "sha": "bdd345cda9b6196f0f088d775c0dfb966debbf9d",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "role": "CREATOR_LEARNING_EVIDENCE",
       "status": "CANDIDATE_BOUND_PRIVATE"
@@ -2795,5 +2801,66 @@
     "plugin_release_changed": false,
     "credits_authorized": 0,
     "resolve": "Current top-level bindings supersede older nested hashes for these paths only; historical records and existing release binding preserved."
+  },
+  "adaptive_musical_self_intelligence_20261215": {
+    "status": "STAGED_NATIVE_SOURCE_READBACK_VERIFIED",
+    "system_id": "666TDI-001",
+    "scope": "A01–A10 contextual refinements of existing R08, R10 and Collector",
+    "bindings": [
+      {
+        "path": "native/musical_intelligence/RELATIONAL_POSSIBILITY_UNDERSTANDING_R08.json",
+        "sha": "56dc15cb2fb01418803a71ab464fe5e296d4508b",
+        "storage": "PUBLIC_CORE",
+        "previous_sha": "d91b511cbe3930b04ef47dd756b6cb14c3a540dd"
+      },
+      {
+        "path": "source/runtime/character_evolution/RESONANCE_COLLECTOR_WHOLE_RELATIONAL_SYNTHESIS_20261205.json",
+        "sha": "964f4057af20787df6ad014e0f35a88fc93a67c8",
+        "storage": "AUTHORIZED_PRIVATE_VAULT",
+        "previous_sha": "dad9a46cff675e8df84de0ae20bc65540e4390b2"
+      },
+      {
+        "path": "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md",
+        "sha": "206a8abfd6d1b3e923c209dc9aed0dda1049e663",
+        "storage": "PUBLIC_CORE",
+        "previous_sha": "193339cd82924ae7519f1f48ca619d9011b54cfb"
+      }
+    ],
+    "evidence": {
+      "path": "source/runtime/creator_evidence/ADAPTIVE_MUSICAL_SELF_INTELLIGENCE_20261215.json",
+      "sha": "bdd345cda9b6196f0f088d775c0dfb966debbf9d",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "role": "CREATOR_LEARNING_EVIDENCE"
+    },
+    "source_commits": {
+      "public": "f6e8c87587757bdab483587cf4ec9337b4d8cd4c",
+      "private": "4b3c101a7790caa38d7f290690e16208975e417b"
+    },
+    "recovery": {
+      "public": {
+        "branch": "backup/kairon-adaptive-20261215-pre-c1778d8",
+        "sha": "c1778d8127cf9f1899689edba225d7fd82f43d0d"
+      },
+      "private": {
+        "branch": "backup/kairon-adaptive-20261215-pre-cfcc913",
+        "sha": "cfcc9139a9e7c2f91d0b4989a1ff0a941e89d35c"
+      },
+      "registry": "8ad70b1bb7422819ed85b4d768729f42d95e3d98"
+    },
+    "verification": {
+      "contract_readback": "3/3",
+      "original_content_preserved": "3/3 (JSON semantic equality; markdown exact prefix)",
+      "private_evidence_readback": "1/1",
+      "static_predicates": "18/18",
+      "original_upload": "unchanged, SHA256 recorded; no repository byte archive",
+      "host": "OPEN",
+      "audio": "OPEN"
+    },
+    "development": "HOLD",
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "plugin_release_changed": false,
+    "credits_authorized": 0,
+    "resolve": "Current top-level bindings supersede older nested hashes for these paths only; previous E01–E08 evolution history retained."
   }
 }

@@ -2870,7 +2870,7 @@
     "resolve": "Current top-level bindings supersede older nested hashes for these paths only; previous E01–E08 evolution history retained."
   },
   "delivery_closure_20261215": {
-    "status": "STAGED_SOURCE_CANDIDATE_VERIFIED_ARCHIVE_PENDING",
+    "status": "STAGED_ARCHIVE_VERIFIED_PUBLICATION_HOLD",
     "system_id": "666TDI-001",
     "original": {
       "path": "source/runtime/creator_evidence/originals/AGENTS_1.1.0_20261215.md",
@@ -2893,8 +2893,25 @@
       "unchanged_skills": "8/8",
       "additive_skill_checks": "24/24",
       "manifest_checks": "6/6",
-      "archive": "NOT_ASSEMBLED",
-      "host": "OPEN"
+      "archive": {
+        "status": "BINARY_READBACK_AND_EXTRACTION_VERIFIED",
+        "format": "ZIP_STORE",
+        "storage": "AUTHORIZED_PRIVATE_VAULT",
+        "path": "plugin/release_archives/KAIRON-0.1.11-candidate.zip",
+        "commit": "813603d095160969d840c1404d2b2a11799992f5",
+        "git_blob": "d6d9207497bf04238519cd89b185f30cebae0c9f",
+        "sha256": "c25bab99abd675074b066159fe1d3196e7191030d5b18126c98789ab6e9b710a",
+        "bytes": 108053,
+        "source_bytes": 105743,
+        "files": 16,
+        "extracted_blob_parity": "16/16",
+        "crc32": "16/16",
+        "zip_directory": "PASS",
+        "method": "Binary connector readback and programmatic ZIP member extraction/CRC32/Git SHA1 comparison against pinned candidate manifest; no independent OS unzip or host install",
+        "previous": "NOT_ASSEMBLED"
+      },
+      "host": "OPEN",
+      "archive_branch_head": "813603d095160969d840c1404d2b2a11799992f5"
     },
     "base_release": {
       "version": "0.1.10",
@@ -2920,6 +2937,8 @@
     "production_promotion": false,
     "publication": false,
     "automatic_dispatch": false,
-    "credits_authorized": 0
+    "credits_authorized": 0,
+    "previous_status": "STAGED_SOURCE_CANDIDATE_VERIFIED_ARCHIVE_PENDING",
+    "archive_registry_previous_sha": "62916d2a90d885cc239c11d1c30551e9da5bf84f"
   }
 }

@@ -139,5 +139,15 @@
     "choices": "For a rushed word, distinguish accent displacement, too little breath and instrumental masking. First consider moving an accent, leaving a rest, easing a competing attack or handing the response to an instrument. Preserve approved words and voice identity. Ask before rewriting locked text.",
     "counterexample": "A broken breath may express hesitation. Retain it when intentional and intelligible. For instrumental passages do not invent a vocalist. Keep speech timing separate from sung stress.",
     "check": "Test the line in context, including its pickup and next phrase. Keep internal phonetic notes out of sung text. No audible vocal material after the definitive guard. Plausible phrasing is not proof of rendered diction."
+  },
+  "relational_music_evolution_20261215": {
+    "scope": "E01 E02 E08",
+    "story": "When creator requests a story, preserve its full intended emotional arc, perspective, dialogue and lyrical substance; density follows meaning, not a novelty quota. Free design may be instrumental, sparse, mantra-based or full narrative.",
+    "reciprocity": "A lyric event may change the function of an instrumental relation; its audible response may retrospectively reinterpret the earlier lyric without rewriting locked words. Consider response, opposition, withheld response or silence; no mandatory duet.",
+    "expression": "Intimate delivery and expressive strings may coexist with brutal psychedelic propulsion. Translate emotion into concrete voice, articulation, spatial contrast and pressure, not generic conventional harmony.",
+    "status": "STAGED_NATIVE_CANDIDATE",
+    "no_new_engine": true,
+    "production_promotion": false,
+    "automatic_dispatch": false
   }
 }

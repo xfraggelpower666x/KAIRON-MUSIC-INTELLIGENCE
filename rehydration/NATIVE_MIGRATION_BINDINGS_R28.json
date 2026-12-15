@@ -569,6 +569,12 @@
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "role": "CREATOR_LEARNING_EVIDENCE",
       "status": "CANDIDATE_BOUND_PRIVATE"
+    },
+    "source/runtime/creator_evidence/originals/AGENTS_1.1.0_20261215.md": {
+      "sha": "7905fafa3c66bb829e04e2d8e051c4ae8280e9c1",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "role": "CREATOR_ORIGINAL_INSPIRATION_NOT_RUNTIME",
+      "status": "CANDIDATE_BOUND_PRIVATE"
     }
   },
   "pending": [],
@@ -2862,5 +2868,58 @@
     "plugin_release_changed": false,
     "credits_authorized": 0,
     "resolve": "Current top-level bindings supersede older nested hashes for these paths only; previous E01–E08 evolution history retained."
+  },
+  "delivery_closure_20261215": {
+    "status": "STAGED_SOURCE_CANDIDATE_VERIFIED_ARCHIVE_PENDING",
+    "system_id": "666TDI-001",
+    "original": {
+      "path": "source/runtime/creator_evidence/originals/AGENTS_1.1.0_20261215.md",
+      "sha": "7905fafa3c66bb829e04e2d8e051c4ae8280e9c1",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "role": "CREATOR_ORIGINAL_INSPIRATION_NOT_RUNTIME"
+    },
+    "original_commit": "6e90cef1a3a4ce16fe2a555126e633b5a93cb5a5",
+    "original_readback": "EXACT",
+    "candidate": {
+      "version": "0.1.11",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "branch": "candidate/kairon-plugin-0.1.11",
+      "source_commit": "b85afdbc075335bddc28fb4ae68d023b043d492f",
+      "manifest_commit": "d84cf5ba1d2a5e7066db4fdf2cec07948c94837c",
+      "path": "plugin/release_candidates/0.1.11/",
+      "manifest_path": "plugin/release_manifests/0.1.11-candidate.json",
+      "manifest_sha": "9fba9e61484b3ad249f738abf57938b4473f9b19",
+      "tree_blob_parity": "16/16",
+      "unchanged_skills": "8/8",
+      "additive_skill_checks": "24/24",
+      "manifest_checks": "6/6",
+      "archive": "NOT_ASSEMBLED",
+      "host": "OPEN"
+    },
+    "base_release": {
+      "version": "0.1.10",
+      "id": "pluginrel_6b1e410c80648191aab8aef9337bd5be"
+    },
+    "specialist": {
+      "version": "0.92.0",
+      "release_id": "pluginrel_6b1b223655148191b46d4c74bc328467",
+      "scope": "Prior direct release metadata and capability evolution skill consultation; no independent execution"
+    },
+    "recovery": {
+      "public": {
+        "branch": "backup/kairon-delivery-20261215-pre-fda01d7",
+        "sha": "fda01d713613f2b26c8f8e30f5048d2ad1c6838f"
+      },
+      "private": {
+        "branch": "backup/kairon-delivery-20261215-pre-4b3c101",
+        "sha": "4b3c101a7790caa38d7f290690e16208975e417b"
+      },
+      "registry": "a4173816090885dcf96da734458ef7fae45dbbed"
+    },
+    "development": "HOLD",
+    "production_promotion": false,
+    "publication": false,
+    "automatic_dispatch": false,
+    "credits_authorized": 0
   }
 }

@@ -592,5 +592,15 @@
       "R09 creative_self_determination",
       "R10 creative self-determination workflow"
     ]
+  },
+  "relational_music_evolution_20261215": {
+    "scope": "E01 E06 E07 E08",
+    "narrative": "Meaning may transform musical relationships and later musical events may reinterpret the earlier meaning. Explore which event acts, which relation changes and how the changed relation feeds back; protect creator words and intent.",
+    "album": "Where creator requests an album story, consider track-local closure and album-wide meaning separately. A later chapter may change the meaning of an earlier event through transformed recurrence, contrast, absence, perspective or silence. Each track remains an independent musical organism; no mandatory motif, track count, chronology or imported story.",
+    "individuality": "Shared DNA protects functions, not identical expressive decisions. Romantic voice and strings are available possibilities, never a fixed identity preset. Keep alternative interpretations and contrary evidence.",
+    "status": "STAGED_NATIVE_CANDIDATE",
+    "no_new_engine": true,
+    "production_promotion": false,
+    "automatic_dispatch": false
   }
 }

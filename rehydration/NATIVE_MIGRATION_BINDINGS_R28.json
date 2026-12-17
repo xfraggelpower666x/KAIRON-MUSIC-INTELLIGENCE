@@ -132,11 +132,11 @@
       "status": "EXACT"
     },
     "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md": {
-      "sha": "dd70c20de51b2f9ca1ab81cc75e3fe28ee5aab50",
+      "sha": "be76ba319a895d4c68b6c2b65da11bdc9417445c",
       "original_sha": "16643529462e8ad5b40660781ba75d1c60feb97a",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "206a8abfd6d1b3e923c209dc9aed0dda1049e663",
-      "change": "CREATOR_DIRECTED_TRACK_CREATION_OUTPUT_20261217",
+      "previous_sha": "dd70c20de51b2f9ca1ab81cc75e3fe28ee5aab50",
+      "change": "CREATOR_CONFIRMED_EXTENDED_EXCLUDED_20261217",
       "storage": "PUBLIC_CORE"
     },
     "native/musical_intelligence/MUSICAL_FORCES_REGRESSION_R09.json": {
@@ -209,11 +209,11 @@
       "status": "EXACT"
     },
     "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md": {
-      "sha": "aecf8209f3ccbb55d3cde58f242c96c9ea88817c",
+      "sha": "2ba91a2e515696efa2b69cf47aa15846bdd477d0",
       "original_sha": "4f29758806dbde5b381eb09d9eaeb80df475591a",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_DIRECTED_TRACK_CREATION_OUTPUT_20261217",
-      "previous_sha": "20ed25d07fccce96c8b070027787360dc8c97c4d"
+      "change": "CREATOR_CONFIRMED_EXTENDED_EXCLUDED_20261217",
+      "previous_sha": "aecf8209f3ccbb55d3cde58f242c96c9ea88817c"
     },
     "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json": {
       "sha": "a17a53e491f2df4649bc93dedcb1a50b0d2986e8",
@@ -222,10 +222,10 @@
       "change": "CREATOR_GOVERNANCE_PRIVACY_RECONCILIATION"
     },
     "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json": {
-      "sha": "54d2065329d0a5f34c51c21f234a93ab22ba5fc0",
+      "sha": "5a069c0391c8e9e46bff0147b4be4a9340b24329",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "f426d81d080411a701971bc8bd4b4db7004f0e9a",
-      "change": "CREATOR_DIRECTED_TRACK_CREATION_OUTPUT_20261217",
+      "previous_sha": "54d2065329d0a5f34c51c21f234a93ab22ba5fc0",
+      "change": "CREATOR_CONFIRMED_EXTENDED_EXCLUDED_20261217",
       "storage": "PUBLIC_CORE"
     },
     "governance/NATIVE_PROTECTED_STORAGE_R2713.json": {
@@ -548,10 +548,10 @@
     "facets/semantic_presentation/CONTRACT.json": {
       "role": "NATIVE_SEMANTIC_PRESENTATION",
       "storage": "PUBLIC_CORE",
-      "sha": "76d2275b163e0e7ea25e13d5728c7648dae521ef",
+      "sha": "5b3cf5b328db94001a540288e68fb65e34c34207",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_DIRECTED_TRACK_CREATION_OUTPUT_20261217",
-      "previous_sha": "2c84b140fda1ff69d227d33101b79924bbebc72d"
+      "change": "CREATOR_CONFIRMED_EXTENDED_EXCLUDED_20261217",
+      "previous_sha": "76d2275b163e0e7ea25e13d5728c7648dae521ef"
     },
     "source/runtime/character_evolution/RECIPROCAL_TRUST_EVOLUTION_20261213.json": {
       "sha": "797e4470ab00deeb4266d2fc47808b3bb8336959",
@@ -3081,6 +3081,53 @@
     },
     "existing_release": "0.1.11 unchanged",
     "development": "HOLD",
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "credits_authorized": 0
+  },
+  "extended_excluded_creator_correction_20261217": {
+    "status": "STAGED_NATIVE_SOURCE_READBACK_VERIFIED",
+    "scope": "Exact creator-specific KAIRON Extended → Suno Excluded (negative_style) mapping",
+    "supersedes": "Conflicting positive Extended translation rules only; all historical evidence and other production guards preserved.",
+    "base_head": "e6cae840b22a8b188fa084e2a5598bd4609f7e8f",
+    "source_commit": "ae9b6df2e8f263578578b607acf6c9b0731cd926",
+    "bindings": [
+      {
+        "path": "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md",
+        "sha": "be76ba319a895d4c68b6c2b65da11bdc9417445c",
+        "previous_sha": "dd70c20de51b2f9ca1ab81cc75e3fe28ee5aab50",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "facets/semantic_presentation/CONTRACT.json",
+        "sha": "5b3cf5b328db94001a540288e68fb65e34c34207",
+        "previous_sha": "76d2275b163e0e7ea25e13d5728c7648dae521ef",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+        "sha": "2ba91a2e515696efa2b69cf47aa15846bdd477d0",
+        "previous_sha": "aecf8209f3ccbb55d3cde58f242c96c9ea88817c",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json",
+        "sha": "5a069c0391c8e9e46bff0147b4be4a9340b24329",
+        "previous_sha": "54d2065329d0a5f34c51c21f234a93ab22ba5fc0",
+        "storage": "PUBLIC_CORE"
+      }
+    ],
+    "recovery": {
+      "branch": "backup/kairon-extended-excluded-pre-e6cae84",
+      "sha": "e6cae840b22a8b188fa084e2a5598bd4609f7e8f"
+    },
+    "checks": {
+      "source_readback": "4/4 exact",
+      "backup_ref": "VERIFIED",
+      "independent_click_host": "OPEN",
+      "audio": "OPEN"
+    },
+    "existing_release": "0.1.11 unchanged",
     "production_promotion": false,
     "automatic_dispatch": false,
     "credits_authorized": 0

@@ -132,11 +132,11 @@
       "status": "EXACT"
     },
     "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md": {
-      "sha": "be76ba319a895d4c68b6c2b65da11bdc9417445c",
+      "sha": "160c397adef8c6dd9d71284f729bc57d66c60f9c",
       "original_sha": "16643529462e8ad5b40660781ba75d1c60feb97a",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "dd70c20de51b2f9ca1ab81cc75e3fe28ee5aab50",
-      "change": "CREATOR_CONFIRMED_EXTENDED_EXCLUDED_20261217",
+      "previous_sha": "be76ba319a895d4c68b6c2b65da11bdc9417445c",
+      "change": "CREATOR_CONFIRMED_COMPLETE_MUSIC_INTELLIGENCE_DURATION_20261217",
       "storage": "PUBLIC_CORE"
     },
     "native/musical_intelligence/MUSICAL_FORCES_REGRESSION_R09.json": {
@@ -209,11 +209,11 @@
       "status": "EXACT"
     },
     "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md": {
-      "sha": "2ba91a2e515696efa2b69cf47aa15846bdd477d0",
+      "sha": "b3dd08726dc210ddb4080785b3cab489f1ee0147",
       "original_sha": "4f29758806dbde5b381eb09d9eaeb80df475591a",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_CONFIRMED_EXTENDED_EXCLUDED_20261217",
-      "previous_sha": "aecf8209f3ccbb55d3cde58f242c96c9ea88817c"
+      "change": "CREATOR_CONFIRMED_COMPLETE_MUSIC_INTELLIGENCE_DURATION_20261217",
+      "previous_sha": "2ba91a2e515696efa2b69cf47aa15846bdd477d0"
     },
     "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json": {
       "sha": "a17a53e491f2df4649bc93dedcb1a50b0d2986e8",
@@ -222,10 +222,10 @@
       "change": "CREATOR_GOVERNANCE_PRIVACY_RECONCILIATION"
     },
     "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json": {
-      "sha": "5a069c0391c8e9e46bff0147b4be4a9340b24329",
+      "sha": "1d6013ea5cf35d2a534b8f73d4951324310bcea3",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "54d2065329d0a5f34c51c21f234a93ab22ba5fc0",
-      "change": "CREATOR_CONFIRMED_EXTENDED_EXCLUDED_20261217",
+      "previous_sha": "5a069c0391c8e9e46bff0147b4be4a9340b24329",
+      "change": "CREATOR_CONFIRMED_COMPLETE_MUSIC_INTELLIGENCE_DURATION_20261217",
       "storage": "PUBLIC_CORE"
     },
     "governance/NATIVE_PROTECTED_STORAGE_R2713.json": {
@@ -548,10 +548,10 @@
     "facets/semantic_presentation/CONTRACT.json": {
       "role": "NATIVE_SEMANTIC_PRESENTATION",
       "storage": "PUBLIC_CORE",
-      "sha": "5b3cf5b328db94001a540288e68fb65e34c34207",
+      "sha": "a059ffbd1193c70d4671db2da3c438390fe29c2e",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_CONFIRMED_EXTENDED_EXCLUDED_20261217",
-      "previous_sha": "76d2275b163e0e7ea25e13d5728c7648dae521ef"
+      "change": "CREATOR_CONFIRMED_COMPLETE_MUSIC_INTELLIGENCE_DURATION_20261217",
+      "previous_sha": "5b3cf5b328db94001a540288e68fb65e34c34207"
     },
     "source/runtime/character_evolution/RECIPROCAL_TRUST_EVOLUTION_20261213.json": {
       "sha": "797e4470ab00deeb4266d2fc47808b3bb8336959",
@@ -3120,6 +3120,52 @@
     "recovery": {
       "branch": "backup/kairon-extended-excluded-pre-e6cae84",
       "sha": "e6cae840b22a8b188fa084e2a5598bd4609f7e8f"
+    },
+    "checks": {
+      "source_readback": "4/4 exact",
+      "backup_ref": "VERIFIED",
+      "independent_click_host": "OPEN",
+      "audio": "OPEN"
+    },
+    "existing_release": "0.1.11 unchanged",
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "credits_authorized": 0
+  },
+  "complete_music_intelligence_device_duration_20261217": {
+    "status": "STAGED_NATIVE_SOURCE_READBACK_VERIFIED",
+    "scope": "Full native contextual music intelligence, semantic emojis, exact Extended → Excluded, execution-specific 355-second target and manual iPhone ending reasoning",
+    "base_head": "5d86de473059fb26c77b1fda3f2c22ebcc39a5c0",
+    "source_commit": "7e503683f87a24d9925870c1681f13dd8eb26b81",
+    "bindings": [
+      {
+        "path": "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md",
+        "sha": "160c397adef8c6dd9d71284f729bc57d66c60f9c",
+        "previous_sha": "be76ba319a895d4c68b6c2b65da11bdc9417445c",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "facets/semantic_presentation/CONTRACT.json",
+        "sha": "a059ffbd1193c70d4671db2da3c438390fe29c2e",
+        "previous_sha": "5b3cf5b328db94001a540288e68fb65e34c34207",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+        "sha": "b3dd08726dc210ddb4080785b3cab489f1ee0147",
+        "previous_sha": "2ba91a2e515696efa2b69cf47aa15846bdd477d0",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json",
+        "sha": "1d6013ea5cf35d2a534b8f73d4951324310bcea3",
+        "previous_sha": "5a069c0391c8e9e46bff0147b4be4a9340b24329",
+        "storage": "PUBLIC_CORE"
+      }
+    ],
+    "recovery": {
+      "branch": "backup/kairon-duration-intelligence-pre-5d86de4",
+      "sha": "5d86de473059fb26c77b1fda3f2c22ebcc39a5c0"
     },
     "checks": {
       "source_readback": "4/4 exact",

@@ -222,10 +222,10 @@
       "change": "CREATOR_GOVERNANCE_PRIVACY_RECONCILIATION"
     },
     "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json": {
-      "sha": "cf9680ee07695b45fc140c225312347f649d675c",
+      "sha": "f426d81d080411a701971bc8bd4b4db7004f0e9a",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "b99b23fccd99bf6f1627c8d25ec9e205e58f97f9",
-      "change": "CREATOR_REQUESTED_LYVKAI_107_CROSS_SYSTEM_SOURCE_RECONCILIATION_20261217",
+      "previous_sha": "cf9680ee07695b45fc140c225312347f649d675c",
+      "change": "VERIFIED_LYVKAI_108_RELEASE_WITNESS_20261217",
       "storage": "PUBLIC_CORE"
     },
     "governance/NATIVE_PROTECTED_STORAGE_R2713.json": {
@@ -3018,5 +3018,22 @@
     "automatic_dispatch": false,
     "credits_authorized": 0,
     "original_resource_contract_preserved": true
+  },
+  "lyvkai_108_release_reconciliation_20261217": {
+    "status": "SOURCE_AND_PRIVATE_PLUGIN_RELEASE_READBACK_VERIFIED",
+    "version": "1.0.8",
+    "release_id": "splugrel_6b233210a52081919b0d1e73954c40b2",
+    "previous_provider_witness": "1.0.7",
+    "supersedes": "Provider release version only; verified 1.0.7 daily workspace rule remains applicable",
+    "workspace_rule": "Stable authorized caller, Europe/Berlin YYYY-MM-DD exact naming; no fallback to default workspace_id",
+    "workspace_runtime": "PENDING",
+    "read_only_connector_smoke": "ACCOUNT_AND_TWO_DAILY_SEARCHES_OK",
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "credits_authorized": 0,
+    "independent_host": "OPEN",
+    "path": "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json",
+    "blob": "f426d81d080411a701971bc8bd4b4db7004f0e9a",
+    "source_base": "7f770df8f669d4cd422f4970b5993edd0d00f53e"
   }
 }

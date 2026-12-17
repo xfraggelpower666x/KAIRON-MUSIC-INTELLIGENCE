@@ -177,5 +177,19 @@
     "workspace_runtime": "PENDING",
     "native_authority": "KAIRON",
     "no_foreign_writes": true
+  },
+  "lyvkai_108_release_reconciliation_20261217": {
+    "status": "SOURCE_AND_PRIVATE_PLUGIN_RELEASE_READBACK_VERIFIED",
+    "version": "1.0.8",
+    "release_id": "splugrel_6b233210a52081919b0d1e73954c40b2",
+    "previous_provider_witness": "1.0.7",
+    "supersedes": "Provider release version only; verified 1.0.7 daily workspace rule remains applicable",
+    "workspace_rule": "Stable authorized caller, Europe/Berlin YYYY-MM-DD exact naming; no fallback to default workspace_id",
+    "workspace_runtime": "PENDING",
+    "read_only_connector_smoke": "ACCOUNT_AND_TWO_DAILY_SEARCHES_OK",
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "credits_authorized": 0,
+    "independent_host": "OPEN"
   }
 }

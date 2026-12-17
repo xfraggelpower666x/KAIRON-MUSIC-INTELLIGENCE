@@ -132,11 +132,11 @@
       "status": "EXACT"
     },
     "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md": {
-      "sha": "206a8abfd6d1b3e923c209dc9aed0dda1049e663",
+      "sha": "dd70c20de51b2f9ca1ab81cc75e3fe28ee5aab50",
       "original_sha": "16643529462e8ad5b40660781ba75d1c60feb97a",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "193339cd82924ae7519f1f48ca619d9011b54cfb",
-      "change": "CREATOR_AUTHORIZED_ADAPTIVE_MUSICAL_SELF_INTELLIGENCE_20261215",
+      "previous_sha": "206a8abfd6d1b3e923c209dc9aed0dda1049e663",
+      "change": "CREATOR_DIRECTED_TRACK_CREATION_OUTPUT_20261217",
       "storage": "PUBLIC_CORE"
     },
     "native/musical_intelligence/MUSICAL_FORCES_REGRESSION_R09.json": {
@@ -209,11 +209,11 @@
       "status": "EXACT"
     },
     "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md": {
-      "sha": "20ed25d07fccce96c8b070027787360dc8c97c4d",
+      "sha": "aecf8209f3ccbb55d3cde58f242c96c9ea88817c",
       "original_sha": "4f29758806dbde5b381eb09d9eaeb80df475591a",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_AUTHORIZED_SYSTEMSTART_RELIABILITY_REPAIR_20261213",
-      "previous_sha": "068d805fea73df77eb25eec5db007ff86ab81998"
+      "change": "CREATOR_DIRECTED_TRACK_CREATION_OUTPUT_20261217",
+      "previous_sha": "20ed25d07fccce96c8b070027787360dc8c97c4d"
     },
     "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json": {
       "sha": "a17a53e491f2df4649bc93dedcb1a50b0d2986e8",
@@ -222,10 +222,10 @@
       "change": "CREATOR_GOVERNANCE_PRIVACY_RECONCILIATION"
     },
     "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json": {
-      "sha": "f426d81d080411a701971bc8bd4b4db7004f0e9a",
+      "sha": "54d2065329d0a5f34c51c21f234a93ab22ba5fc0",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "cf9680ee07695b45fc140c225312347f649d675c",
-      "change": "VERIFIED_LYVKAI_108_RELEASE_WITNESS_20261217",
+      "previous_sha": "f426d81d080411a701971bc8bd4b4db7004f0e9a",
+      "change": "CREATOR_DIRECTED_TRACK_CREATION_OUTPUT_20261217",
       "storage": "PUBLIC_CORE"
     },
     "governance/NATIVE_PROTECTED_STORAGE_R2713.json": {
@@ -548,9 +548,10 @@
     "facets/semantic_presentation/CONTRACT.json": {
       "role": "NATIVE_SEMANTIC_PRESENTATION",
       "storage": "PUBLIC_CORE",
-      "sha": "2c84b140fda1ff69d227d33101b79924bbebc72d",
+      "sha": "76d2275b163e0e7ea25e13d5728c7648dae521ef",
       "status": "CANDIDATE_BOUND",
-      "change": "CREATOR_AUTHORIZED_NATIVE_INTEGRATION_20261213"
+      "change": "CREATOR_DIRECTED_TRACK_CREATION_OUTPUT_20261217",
+      "previous_sha": "2c84b140fda1ff69d227d33101b79924bbebc72d"
     },
     "source/runtime/character_evolution/RECIPROCAL_TRUST_EVOLUTION_20261213.json": {
       "sha": "797e4470ab00deeb4266d2fc47808b3bb8336959",
@@ -3035,5 +3036,53 @@
     "path": "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json",
     "blob": "f426d81d080411a701971bc8bd4b4db7004f0e9a",
     "source_base": "7f770df8f669d4cd422f4970b5993edd0d00f53e"
+  },
+  "track_creation_output_20261217": {
+    "status": "STAGED_NATIVE_SOURCE_READBACK_VERIFIED",
+    "scope": "Four existing native contracts: creation choices, readable output, manual fallback, conditional explicit MCP",
+    "base_head": "ff6a6afbee1a801f8136f747c59f1d38d167dbb4",
+    "source_commit": "6c22703b212c7a14a3ea0366872298761ac187da",
+    "bindings": [
+      {
+        "path": "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md",
+        "sha": "dd70c20de51b2f9ca1ab81cc75e3fe28ee5aab50",
+        "previous_sha": "206a8abfd6d1b3e923c209dc9aed0dda1049e663",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "facets/semantic_presentation/CONTRACT.json",
+        "sha": "76d2275b163e0e7ea25e13d5728c7648dae521ef",
+        "previous_sha": "2c84b140fda1ff69d227d33101b79924bbebc72d",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+        "sha": "aecf8209f3ccbb55d3cde58f242c96c9ea88817c",
+        "previous_sha": "20ed25d07fccce96c8b070027787360dc8c97c4d",
+        "storage": "PUBLIC_CORE"
+      },
+      {
+        "path": "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json",
+        "sha": "54d2065329d0a5f34c51c21f234a93ab22ba5fc0",
+        "previous_sha": "f426d81d080411a701971bc8bd4b4db7004f0e9a",
+        "storage": "PUBLIC_CORE"
+      }
+    ],
+    "recovery": {
+      "branch": "backup/kairon-track-output-pre-ff6a6af",
+      "sha": "ff6a6afbee1a801f8136f747c59f1d38d167dbb4"
+    },
+    "resolve": "Current top-level bindings supersede older embedded hashes only for these paths; historical records and installed release preserved.",
+    "checks": {
+      "source_readback": "4/4 exact",
+      "backup_ref": "VERIFIED",
+      "independent_click_host": "OPEN",
+      "audio": "OPEN"
+    },
+    "existing_release": "0.1.11 unchanged",
+    "development": "HOLD",
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "credits_authorized": 0
   }
 }

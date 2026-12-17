@@ -1,0 +1,103 @@
+{
+  "system_id": "666TDI-001",
+  "revision": "R28_AUDIO_E01_E06",
+  "status": "STAGED_CANDIDATE",
+  "base": "03a1563c1c14e9d6a9e61c40b6c6f5b9d9ccb5f9",
+  "scope": "GPT-native reasoning, authorized read-only provider evidence; no new engine",
+  "relations": {
+    "E01": {
+      "capabilities": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08"
+      ],
+      "rule": "Bind each observation to clip, request, method, units, availability and source revision. Separate local signal measurement, provider timing estimate, model listening, creator report and intent. Never substitute one for another.",
+      "tools": [
+        "audio_retrieve",
+        "audio_wait",
+        "audio_analysis",
+        "audio_listen",
+        "audio_listen_wait",
+        "audio_lyrics_alignment"
+      ]
+    },
+    "E02": {
+      "capabilities": [
+        "M06",
+        "M08"
+      ],
+      "rule": "Compare intended closure with last aligned vocal, beat-bearing interval, pauses and re-entry, final tail and model observations. Intentional breakdown is not automatically failure. Missing timing or signal evidence stays unknown; no DJ sync guarantee."
+    },
+    "E03": {
+      "capabilities": [
+        "M09",
+        "M10"
+      ],
+      "rule": "Compare sibling clips and relevant recent tracks by motor, arrangement, vocal/instrument relations, spatial motion, drops and closure. Preserve intentional recurrence; no fabricated similarity score or winner."
+    },
+    "E04": {
+      "capabilities": [
+        "M02",
+        "M03",
+        "M04",
+        "M05"
+      ],
+      "rule": "Relate intended pressure, movement, contrast and space to available observations; distinguish perceived effect from measured RMS, phase or spectral claims. Keep alternative causes and counterexamples."
+    },
+    "E05": {
+      "capabilities": [
+        "M10"
+      ],
+      "rule": "Retain original observation, prior interpretation, changed context, revised possibility, counterexample and affected musical decision. Reuse native Resonance Collector; no automatic storage."
+    },
+    "E06": {
+      "capabilities": [
+        "M10"
+      ],
+      "rule": "Use provisional clip-scoped evidence separate from creator feedback ledger. Never synthesize creator_confirmed, ratings or causal proof. Native private storage and promotion require separate verified target and authorization; no global audio_verified flag."
+    }
+  },
+  "routes": {
+    "feedback": [
+      "E01",
+      "E02",
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "music_memory": [
+      "E03",
+      "E05",
+      "E06"
+    ],
+    "trackdesign": [
+      "E02",
+      "E03",
+      "E04"
+    ],
+    "post_render": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06"
+    ]
+  },
+  "guards": {
+    "automatic_dispatch": false,
+    "production_promotion": false,
+    "plugin_release": false,
+    "python": false,
+    "foreign_writes": false,
+    "credits": 0,
+    "downloads": 0,
+    "continuous_realtime_claim": false,
+    "missing_evidence": "PARTIAL",
+    "host_acceptance": "OPEN"
+  }
+}

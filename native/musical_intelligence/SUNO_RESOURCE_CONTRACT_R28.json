@@ -191,5 +191,19 @@
     "automatic_dispatch": false,
     "credits_authorized": 0,
     "independent_host": "OPEN"
+  },
+  "track_creation_output_20261217": {
+    "scope": "Explicit creator-selected production handoff only; read-only modes unchanged",
+    "schema_witness": "Lyv.Kai. SUNO MCP audio_create Custom accepts title, style, lyrics, controls, model/custom_model_id, max_mode, duration, negative_style, workspace_id, idempotency_key, required link_id; no separate Extended field; description belongs to Simple mode",
+    "translation": "Keep four displayed exact fields plus existing optional exclusion/settings and full original design. Map positive Extended semantics into supported positive Custom fields without silently dropping or truncating; preserve exclusions in negative_style only. Do not mix Simple description with Custom. On unresolved translation offer manual fallback.",
+    "click_gate": "Generate action submits an explicit current user turn bound to one displayed design and one quantity/verified budget. If unknown cost, account, model, route, workspace, caller or translation, preflight read-only and seek missing scope before generation; no generation on design approval alone. One suno.com call normally returns two versions charged to credits; verify exact cost, account and quantity before call.",
+    "manual_gate": "No provider mutation; exact previous copy boxes and settings.",
+    "idempotency": "Use stable scoped idempotency key where supported; uncertain outcome requires readback before any retry; no automatic retry.",
+    "workspace": "Apply current verified daily workspace rule and exact eligible ID; no default fallback, no unsolicited move.",
+    "receipt": "Report actual IDs, actual submitted fields, cost only when evidenced, and independently read actual membership when applicable. Distinguish submitted, processing, ready and failed.",
+    "automatic_dispatch": false,
+    "credits_authorized": 0,
+    "host_acceptance": "OPEN",
+    "production_promotion": false
   }
 }

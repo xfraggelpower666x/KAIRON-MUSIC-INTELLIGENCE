@@ -25,5 +25,36 @@
     "If richer visuals are unavailable, retain understandable text guidance. Presentation cannot override musical decisions or create a release gate."
   ],
   "navigation_is_not_execution": true,
-  "production_promotion": false
+  "production_promotion": false,
+  "track_creation_output_20261217": {
+    "scope": "Native TRACKDESIGN, SOURCE and DISCOVERY",
+    "default_sequence": [
+      "device: iPhone Suno app or PC browser",
+      "creative scope: KAIRON complete design or Creator Minimal Input",
+      "complete readable design",
+      "explicit execution choice"
+    ],
+    "visible_field_order": [
+      "Title",
+      "Extended Prompt",
+      "Style Prompt",
+      "Lyrics"
+    ],
+    "default_layout": "ordinary readable text; exact full fields without copy boxes",
+    "fallback": "Existing exact copy boxes for manual selection, explicit request, or unavailable visual actions; retain existing optional fields/control settings",
+    "actions": [
+      {
+        "label": "Generate with Suno MCP",
+        "behavior": "Submit a current user turn bound to exact displayed design; enforce resource contract cost/quantity and provider gates before call"
+      },
+      {
+        "label": "I will generate manually",
+        "behavior": "Show exact device-specific copy fields and instructions; no provider action"
+      }
+    ],
+    "navigation_is_not_execution": true,
+    "creative_scope_is_not_cost_authorization": true,
+    "host_acceptance": "OPEN",
+    "production_promotion": false
+  }
 }

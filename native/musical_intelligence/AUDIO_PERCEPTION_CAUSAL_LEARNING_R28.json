@@ -99,5 +99,11 @@
     "continuous_realtime_claim": false,
     "missing_evidence": "PARTIAL",
     "host_acceptance": "OPEN"
+  },
+  "ending_acceptance": {
+    "dramaturgical_closure": "Assess intentional pause, renewed thrust, vocal closure and narrative resolution separately.",
+    "technical_closure": "Assess audible stop, tail, terminal silence and grid continuity separately. Model listening cannot establish exact silence duration or waveform threshold.",
+    "counterexample": "A convincing fake ending and final thrust may coexist with a missing hard stop; equal duration does not establish equal closure.",
+    "learning": "Retain as provisional clip-scoped evidence; no creator rating or causal proof. Require independent waveform evidence for exact terminal silence."
   }
 }

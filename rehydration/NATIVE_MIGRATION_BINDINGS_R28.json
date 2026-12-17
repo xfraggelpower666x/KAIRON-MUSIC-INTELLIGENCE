@@ -3374,6 +3374,17 @@
       "private_memory_mutated": false,
       "listen": "2/2 complete",
       "ending_distinction": "dramaturgical versus technical"
+    },
+    "protected_learning": {
+      "status": "STAGED_PRIVATE_CANDIDATE",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "revision": "7cc86a3a7633bfa0d1d0503da61f78fb3d7220e3",
+      "bindings": {
+        "source/runtime/creator_evidence/AUDIO_PERCEPTION_LEARNING_20261217.json": "9c46e3d6fbd28415b887062f337e1f3f4d50abd8",
+        "source/runtime/character_evolution/RESONANCE_COLLECTOR_WHOLE_RELATIONAL_SYNTHESIS_20261205.json": "9e0349818d84e9029adfc6516691a8cce86af8d7"
+      },
+      "scope": "Candidate only; existing production private bindings remain unchanged",
+      "promotion": false
     }
   }
 }

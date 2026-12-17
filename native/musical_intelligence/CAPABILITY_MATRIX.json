@@ -260,5 +260,49 @@
       ]
     },
     "selection": "Routes are relevance hints for already authorized musical work only. Apply A01 on any revision, A06 for supervision, A10 on changed evidence and A09 before any renderer-ready delivery. Respect nonmusical return anchors. Do not require vocals or a previous variant for a fresh instrumental."
+  },
+  "audio_perception_evolution": {
+    "status": "STAGED_CANDIDATE",
+    "contract": "native/musical_intelligence/AUDIO_PERCEPTION_CAUSAL_LEARNING_R28.json",
+    "blob": "1359aaf9d1a8ff20c58a690f340148075af1e970",
+    "relations": {
+      "E01": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08"
+      ],
+      "E02": [
+        "M06",
+        "M08",
+        "A09"
+      ],
+      "E03": [
+        "M09",
+        "M10",
+        "A08"
+      ],
+      "E04": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "A04"
+      ],
+      "E05": [
+        "M10",
+        "A05",
+        "A10"
+      ],
+      "E06": [
+        "M10",
+        "A05",
+        "A08"
+      ]
+    },
+    "selection": "Contextual only; authorized clip reads, no automatic dispatch, no foreign memory writes or promotion."
   }
 }

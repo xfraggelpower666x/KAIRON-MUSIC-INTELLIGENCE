@@ -222,10 +222,10 @@
       "change": "CREATOR_GOVERNANCE_PRIVACY_RECONCILIATION"
     },
     "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json": {
-      "sha": "b99b23fccd99bf6f1627c8d25ec9e205e58f97f9",
+      "sha": "cf9680ee07695b45fc140c225312347f649d675c",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "aae376c9404d551200f7056e6c4273687a763589",
-      "change": "CREATOR_AUTHORIZED_RELATIONAL_MUSIC_EVOLUTION_20261215",
+      "previous_sha": "b99b23fccd99bf6f1627c8d25ec9e205e58f97f9",
+      "change": "CREATOR_REQUESTED_LYVKAI_107_CROSS_SYSTEM_SOURCE_RECONCILIATION_20261217",
       "storage": "PUBLIC_CORE"
     },
     "governance/NATIVE_PROTECTED_STORAGE_R2713.json": {
@@ -3001,5 +3001,22 @@
       "snapshot_commit": "1a32219c258e7eca00cf508e48121126f33b7021",
       "manifest_sha": "0480a9047110df9df71587add7351c33310b0751"
     }
+  },
+  "lyvkai_107_cross_system_source_reconciliation_20261217": {
+    "scope": "KAIRON native resource contract only; separate candidate branch, not native production Current",
+    "base_head": "dcefdb438135c02f36d05c149cf8993c45231e29",
+    "provider_release": "splugrel_6b20bd2727b0819182bb94b49dc62bc7",
+    "provider_version": "1.0.7",
+    "path": "native/musical_intelligence/SUNO_RESOURCE_CONTRACT_R28.json",
+    "previous_blob": "b99b23fccd99bf6f1627c8d25ec9e205e58f97f9",
+    "blob": "cf9680ee07695b45fc140c225312347f649d675c",
+    "workspace_rule_source_verified": true,
+    "workspace_runtime": "PENDING",
+    "host_acceptance": "OPEN",
+    "development": "HOLD",
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "credits_authorized": 0,
+    "original_resource_contract_preserved": true
   }
 }

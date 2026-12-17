@@ -157,5 +157,25 @@
     "no_new_engine": true,
     "production_promotion": false,
     "automatic_dispatch": false
+  },
+  "lyvkai_107_cross_system_source_reconciliation_20261217": {
+    "scope": "KAIRON native technical resource contract only",
+    "status": "SOURCE_RULE_READBACK_VERIFIED_RUNTIME_PENDING",
+    "provider_release": {
+      "version": "1.0.7",
+      "release_id": "splugrel_6b20bd2727b0819182bb94b49dc62bc7",
+      "provider_skill": "skills/lyvra-suno-provider-intelligence/SKILL.md"
+    },
+    "supersedes": "relational_music_evolution_20261215.workspace naming-rule READBACK_PENDING only; preserve all historical evidence and operation gates",
+    "workspace_rule": "Stable authorized caller + ' - ' + YYYY-MM-DD in Europe/Berlin; exact lookup all pages, unique eligible ID; ambiguity/missing permission/uncertain creation HOLD; direct workspace_id when supported, otherwise only explicitly approved verified newly created eligible clips with independent membership readback.",
+    "default_workspace": "Observed MCP library_list workspace_id=default INVALID_ARGUMENT; no fallback or inference from full-library results.",
+    "design_payload": "Preserve five-field design; positive Extended meaning in supported positive fields; negative_style exclusions only. Contextual 355 seconds preference, explicit overrides and schema first; strict cap is not audible closure.",
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "credits_authorized": 0,
+    "host_acceptance": "OPEN",
+    "workspace_runtime": "PENDING",
+    "native_authority": "KAIRON",
+    "no_foreign_writes": true
   }
 }

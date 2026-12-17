@@ -47,11 +47,11 @@
       "change": "CREATOR_AUTHORIZED_NATIVE_INTEGRATION_20261213"
     },
     "native/musical_intelligence/CAPABILITY_MATRIX.json": {
-      "sha": "f479257304011b66a1ab28ab2b6a0bb6ad596d83",
+      "sha": "f257aec1752909c252f2b64f5907c282fa4437cb",
       "original_sha": "bd6842ec0fa5f72710a512125b26a4e9eb735151",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "bd6842ec0fa5f72710a512125b26a4e9eb735151",
-      "change": "CREATOR_AUTHORIZED_NATIVE_INTEGRATION_20261213"
+      "previous_sha": "f479257304011b66a1ab28ab2b6a0bb6ad596d83",
+      "change": "CREATOR_AUTHORIZED_AUDIO_E01_E06_20261217"
     },
     "native/musical_intelligence/CONTRACT.json": {
       "sha": "a381a6fab8042e972d80d82637c136c48fbb5ac9",
@@ -132,11 +132,11 @@
       "status": "EXACT"
     },
     "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md": {
-      "sha": "160c397adef8c6dd9d71284f729bc57d66c60f9c",
+      "sha": "72127d979988bad7c5f03d11c17d8b4cfe8115f4",
       "original_sha": "16643529462e8ad5b40660781ba75d1c60feb97a",
       "status": "CANDIDATE_BOUND",
-      "previous_sha": "be76ba319a895d4c68b6c2b65da11bdc9417445c",
-      "change": "CREATOR_CONFIRMED_COMPLETE_MUSIC_INTELLIGENCE_DURATION_20261217",
+      "previous_sha": "160c397adef8c6dd9d71284f729bc57d66c60f9c",
+      "change": "CREATOR_AUTHORIZED_AUDIO_E01_E06_20261217",
       "storage": "PUBLIC_CORE"
     },
     "native/musical_intelligence/MUSICAL_FORCES_REGRESSION_R09.json": {
@@ -576,6 +576,11 @@
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "role": "CREATOR_ORIGINAL_INSPIRATION_NOT_RUNTIME",
       "status": "CANDIDATE_BOUND_PRIVATE"
+    },
+    "native/musical_intelligence/AUDIO_PERCEPTION_CAUSAL_LEARNING_R28.json": {
+      "sha": "1359aaf9d1a8ff20c58a690f340148075af1e970",
+      "status": "CANDIDATE_BOUND",
+      "change": "CREATOR_AUTHORIZED_AUDIO_E01_E06_20261217"
     }
   },
   "pending": [],
@@ -3343,5 +3348,19 @@
     "production_promotion": false,
     "automatic_dispatch": false,
     "credits_authorized": 0
+  },
+  "audio_perception_evolution_20261217": {
+    "status": "STAGED_CANDIDATE",
+    "source_head": "4790d34ef9b8ed4dcad1131c3ab7e894b897a8b2",
+    "bindings": {
+      "native/musical_intelligence/CAPABILITY_MATRIX.json": "f257aec1752909c252f2b64f5907c282fa4437cb",
+      "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md": "72127d979988bad7c5f03d11c17d8b4cfe8115f4",
+      "native/musical_intelligence/AUDIO_PERCEPTION_CAUSAL_LEARNING_R28.json": "1359aaf9d1a8ff20c58a690f340148075af1e970"
+    },
+    "backup_base": "03a1563c1c14e9d6a9e61c40b6c6f5b9d9ccb5f9",
+    "private_memory_mutated": false,
+    "production_promotion": false,
+    "host_acceptance": "OPEN",
+    "regression": "Three source SHA readbacks; original matrix content and workflow prefix preserved; no runtime execution"
   }
 }

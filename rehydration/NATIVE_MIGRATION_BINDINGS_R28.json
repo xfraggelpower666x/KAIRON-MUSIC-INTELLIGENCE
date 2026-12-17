@@ -209,11 +209,11 @@
       "status": "EXACT"
     },
     "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md": {
-      "sha": "b3dd08726dc210ddb4080785b3cab489f1ee0147",
+      "sha": "e8f8c639857b425f213aee6693266ca1d64bd809",
       "original_sha": "4f29758806dbde5b381eb09d9eaeb80df475591a",
       "status": "CANDIDATE_BOUND",
       "change": "CREATOR_CONFIRMED_COMPLETE_MUSIC_INTELLIGENCE_DURATION_20261217",
-      "previous_sha": "2ba91a2e515696efa2b69cf47aa15846bdd477d0"
+      "previous_sha": "b3dd08726dc210ddb4080785b3cab489f1ee0147"
     },
     "native/communication/PRIVATE_CORRESPONDENCE_CONTRACT.json": {
       "sha": "a17a53e491f2df4649bc93dedcb1a50b0d2986e8",
@@ -3355,12 +3355,22 @@
     "bindings": {
       "native/musical_intelligence/CAPABILITY_MATRIX.json": "f257aec1752909c252f2b64f5907c282fa4437cb",
       "native/musical_intelligence/GPT_NATIVE_WORKFLOW_R10.md": "72127d979988bad7c5f03d11c17d8b4cfe8115f4",
-      "native/musical_intelligence/AUDIO_PERCEPTION_CAUSAL_LEARNING_R28.json": "1359aaf9d1a8ff20c58a690f340148075af1e970"
+      "native/musical_intelligence/AUDIO_PERCEPTION_CAUSAL_LEARNING_R28.json": "1359aaf9d1a8ff20c58a690f340148075af1e970",
+      "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md": "e8f8c639857b425f213aee6693266ca1d64bd809"
     },
     "backup_base": "03a1563c1c14e9d6a9e61c40b6c6f5b9d9ccb5f9",
     "private_memory_mutated": false,
     "production_promotion": false,
     "host_acceptance": "OPEN",
-    "regression": "Three source SHA readbacks; original matrix content and workflow prefix preserved; no runtime execution"
+    "regression": "Three source SHA readbacks; original matrix content and workflow prefix preserved; no runtime execution",
+    "acceptance": {
+      "source_head": "e47a281ec2c1fe8abffd1fc9fe1a914934d38cf7",
+      "backup": "0df7f505e72a3b61e6fa5e61b62567a12be80cdc",
+      "provider_analysis": "2/2 complete",
+      "alignment": "2/2 complete",
+      "host": "OPEN",
+      "ending_waveform": "UNVERIFIED",
+      "private_memory_mutated": false
+    }
   }
 }

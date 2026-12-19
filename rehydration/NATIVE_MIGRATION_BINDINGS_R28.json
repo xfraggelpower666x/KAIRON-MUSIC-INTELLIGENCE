@@ -361,7 +361,7 @@
       }
     },
     "source/runtime/creator_evidence/track_memory_cards_20261203.json": {
-      "sha": "f654a9bace0a2766091bed9c575503523f447b02",
+      "sha": "e1b7656868e64a56b6f068e65468be9867e10c5b",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "status": "CANDIDATE_BOUND_PRIVATE",
       "role": "TRACK_MEMORY_CARDS",
@@ -3443,5 +3443,20 @@
     "credits_authorized": 0,
     "plugin_release_changed": false,
     "resolve": "Resolve the current exact protected memory binding on authorized native learning rehydration; do not replace historical records, autoactivate the latent material, or promote candidate evidence."
+  },
+  "perception_recheck_20261219": {
+    "status": "STAGED_NATIVE_SOURCE_READBACK_VERIFIED",
+    "private_commit": "cc72e7c326b0135605440c803236067ea913dee6",
+    "path": "source/runtime/creator_evidence/track_memory_cards_20261203.json",
+    "previous_binding": {
+      "sha": "f654a9bace0a2766091bed9c575503523f447b02",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "CANDIDATE_BOUND_PRIVATE",
+      "role": "TRACK_MEMORY_CARDS",
+      "change": "CREATOR_AUTHORIZED_LATENT_SEED_AND_AUDIO_DEEP_CYCLE_20261219",
+      "previous_sha": "e569c784d2683da0cce0012d49d523a1207d43b3"
+    },
+    "records": 16,
+    "production_promotion": false
   }
 }

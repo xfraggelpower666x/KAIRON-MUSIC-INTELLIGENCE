@@ -361,7 +361,7 @@
       }
     },
     "source/runtime/creator_evidence/track_memory_cards_20261203.json": {
-      "sha": "4e854cbe244428857f534e63c4e65f0986161c96",
+      "sha": "e569c784d2683da0cce0012d49d523a1207d43b3",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "status": "CANDIDATE_BOUND_PRIVATE",
       "role": "TRACK_MEMORY_CARDS",
@@ -3390,6 +3390,21 @@
       "previous_sha": "367836fc8a61cfa774f71ed74c507dfba6e4924f"
     },
     "records": 10,
+    "production_promotion": false
+  },
+  "controlled_chaos_006": {
+    "status": "STAGED_NATIVE_SOURCE_READBACK_VERIFIED",
+    "private_commit": "d722b9606a1cdb0f3bce0fe1fafe199ebb74bed4",
+    "path": "source/runtime/creator_evidence/track_memory_cards_20261203.json",
+    "previous_binding": {
+      "sha": "4e854cbe244428857f534e63c4e65f0986161c96",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "CANDIDATE_BOUND_PRIVATE",
+      "role": "TRACK_MEMORY_CARDS",
+      "change": "CREATOR_AUTHORIZED_NATIVE_MUSIC_A01_A10_20261213",
+      "previous_sha": "367836fc8a61cfa774f71ed74c507dfba6e4924f"
+    },
+    "records": 12,
     "production_promotion": false
   }
 }

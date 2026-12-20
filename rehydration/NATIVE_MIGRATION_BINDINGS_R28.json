@@ -361,7 +361,7 @@
       }
     },
     "source/runtime/creator_evidence/track_memory_cards_20261203.json": {
-      "sha": "1e2a149795584ef18471ee5d93eb2aeffc2fc755",
+      "sha": "787d81222940b88ae275851de49f91b8f3621df3",
       "storage": "AUTHORIZED_PRIVATE_VAULT",
       "status": "CANDIDATE_BOUND_PRIVATE",
       "role": "TRACK_MEMORY_CARDS",
@@ -3535,5 +3535,21 @@
     },
     "records": 24,
     "production_promotion": false
+  },
+  "adaptive_self_directed_learning_20261220": {
+    "status": "STAGED_NATIVE_SOURCE_READBACK_VERIFIED",
+    "private_commit": "4dbe3dae77b98be173f6e1c97f1e276b24a1e7cf",
+    "path": "source/runtime/creator_evidence/track_memory_cards_20261203.json",
+    "previous_binding": {
+      "sha": "1e2a149795584ef18471ee5d93eb2aeffc2fc755",
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "status": "CANDIDATE_BOUND_PRIVATE",
+      "role": "TRACK_MEMORY_CARDS",
+      "change": "CREATOR_AUTHORIZED_LATENT_SEED_AND_AUDIO_DEEP_CYCLE_20261219",
+      "previous_sha": "e569c784d2683da0cce0012d49d523a1207d43b3"
+    },
+    "records": 24,
+    "production_promotion": false,
+    "host_acceptance": "OPEN"
   }
 }

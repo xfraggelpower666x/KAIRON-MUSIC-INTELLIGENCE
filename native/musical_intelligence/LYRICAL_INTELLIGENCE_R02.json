@@ -149,5 +149,18 @@
     "no_new_engine": true,
     "production_promotion": false,
     "automatic_dispatch": false
+  },
+  "R28_DARK_PSY_RELATIONAL_EVOLUTION_20261222": {
+    "revision": "R28_DARK_PSY_RELATIONAL_EVOLUTION_20261222",
+    "authority": "DIRECT_CREATOR_KAIRON_UPDATE_20261222",
+    "status": "STAGED_GPT_NATIVE_CANDIDATE",
+    "no_new_engine": true,
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "audio_acceptance": "OPEN",
+    "scope": "Extend existing Living Voice, prosody, semantic lyrics and mantra relationships.",
+    "vocal": "Select sustained sung, rhythmic chant, intimate whisper, speech, shout, fragmented vocal, opposing voices, instrumental response or no voice based on meaning and anti-sameness. A mantra can transform from question to warning or recognition; its rhythm and semantic function can migrate to instrumental contour or silence. Preserve creator-locked words, language, breath/stress, intelligibility and definitive closure. Parentheses are audible replies when intended, square brackets musical directions; do not add unintended lyric words or post-guard voice/chops/tails.",
+    "phrasing": "Choose syllable density by natural stress, target BPM, delivery and breathing. Short words are not a universal requirement, and long narrative lyrics remain valid. Apply current native duration and field guards; no imported generic verse/chorus model. Test masking and breath separately from vocal personality.",
+    "evidence": "No guarantee of render phrasing; compare vocal closure, actual voice behavior, track-local emotional role and motor separately. MuseLift is a read-only writing reference, no output imported."
   }
 }

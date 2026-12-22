@@ -286,5 +286,73 @@
         ]
       }
     ]
+  },
+  "R28_DARK_PSY_RELATIONAL_EVOLUTION_20261222": {
+    "revision": "R28_DARK_PSY_RELATIONAL_EVOLUTION_20261222",
+    "authority": "DIRECT_CREATOR_KAIRON_UPDATE_20261222",
+    "status": "DESIGN_FIXTURES_NOT_RUNTIME_EXECUTED",
+    "no_new_engine": true,
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "audio_acceptance": "OPEN",
+    "scope": "New native textual decision fixtures, separate from historical 15/15 results; not run as adapter/host/audio tests.",
+    "historical_fixtures_status": "PRESERVED_HISTORICAL_FORMER_DARK_PSYCHEDELIC_ROOT_DO_NOT_APPLY_AS_CURRENT",
+    "fixtures": [
+      {
+        "id": "rot_root_1",
+        "front": "Dark PsyTrance, Dark Forest Psytrance, Twisted Dark Goa",
+        "expected": "PASS"
+      },
+      {
+        "id": "rot_root_2",
+        "front": "Dark Forest Psytrance, Dark PsyTrance, Twisted Dark Goa",
+        "expected": "PASS"
+      },
+      {
+        "id": "rot_root_3",
+        "front": "Dark Full-On Psytrance, Twisted Dark Goa, Dark PsyTrance",
+        "expected": "PASS"
+      },
+      {
+        "id": "missing_root",
+        "front": "Dark Forest Psytrance, Twisted Dark Goa, Dark Full-On Psytrance",
+        "expected": "HOLD"
+      },
+      {
+        "id": "duplicate_alias",
+        "front": "Dark PsyTrance, Dark Forest Psytrance, Forest Psytrance",
+        "expected": "HOLD"
+      },
+      {
+        "id": "descriptive_displacement",
+        "front": "Dark Psychedelic, Dark PsyTrance, Dark Forest Psytrance",
+        "expected": "HOLD"
+      },
+      {
+        "id": "excluded",
+        "front": "Dark PsyTrance, Psycore, Hard Techno",
+        "expected": "HOLD"
+      },
+      {
+        "id": "negated",
+        "front": "Dark Forest Psytrance, no Dark PsyTrance, Twisted Dark Goa",
+        "expected": "HOLD"
+      },
+      {
+        "id": "labels_only_differ",
+        "scenario": "Same motor and dramaturgy with reordered labels only",
+        "expected": "HOLD_ANTI_SAMENESS"
+      },
+      {
+        "id": "unverified_spatial",
+        "scenario": "Prompt requests exact binaural frequency, no signal evidence",
+        "expected": "AUDIO_UNVERIFIED"
+      },
+      {
+        "id": "late_reply",
+        "scenario": "Intended audible voice after definitive endguard",
+        "expected": "HOLD_VOCAL_OUTPUT"
+      }
+    ]
   }
 }

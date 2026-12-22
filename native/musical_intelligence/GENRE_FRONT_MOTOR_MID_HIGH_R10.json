@@ -29,8 +29,8 @@
     ],
     "production_required": true,
     "metadata_prefix": "Optional explicit BPM and relevant key, then immediately three distinct positive dark-psychedelic genre anchors before any other descriptive clauses.",
-    "slot_1": "Dark PsyTrance",
-    "slot_2_3": "Two distinct contextually appropriate complementary dark psychedelic musical genres; vary combination and weight; no fixed rotation",
+    "slot_1": "Contextual leading dark psychedelic genre; Dark PsyTrance must be present in one of slots 1–3.",
+    "slot_2_3": "Complete the three distinct contextual dark psychedelic genre anchors; rotate positions and weight across distinct works as directed by the creator, not via a fixed permutation.",
     "examples": [
       "Dark Full-On Psytrance",
       "Dark Forest Psytrance",
@@ -45,14 +45,15 @@
       "internal capability names",
       "negative or excluded genres"
     ],
-    "gate": "HOLD if either final field lacks three distinct leading positive anchors including Dark PsyTrance as R05 root, or intervening descriptive text displaces them, or excluded genres are positive anchors. Dark Psychedelic describes sound character, not a genre slot. Repair then recheck; no silent truncation.",
+    "gate": "HOLD if either final field lacks three semantically distinct leading positive dark genre anchors including Dark PsyTrance exactly once in any of slots 1–3, if intervening descriptions displace them, or exclusions act as positive anchors. Repair and recheck; no silent truncation.",
     "position_evidence": "Early priority is a native empirical working assumption, not official Suno weighting proof.",
     "sound_character": "Dark Psychedelic",
     "excluded_genres": [
       "Core",
       "Dub",
       "Hard Techno"
-    ]
+    ],
+    "position_policy": "Choose three semantically distinct, positive, context-compatible dark psychedelic musical genre anchors in both Style and Extended. Dark PsyTrance is the protected root and must occur exactly once among positions 1–3, not permanently in position 1. Adapt position and weighting of all three across distinct track designs, guided by meaning, prior actual fields and the next contrasting musical personality; no cyclic permutation, random roulette, quota or mandatory tempo change. Preserve same ordered trio in Style and Extended unless creator explicitly requests an evidenced field-specific arrangement; no exclusions or adjectives count as anchors. Optional BPM/key metadata may precede the trio. Dark Psychedelic remains sound character. Do not select Core, Dub or Hard Techno, or label 148–150 BPM as genuine full-speed Hi-Tech/Psycore; translate compatible fast micro-event techniques into concrete dark-psy language without prohibited genre labels. Explicit creator scope governs any future exceptions."
   },
   "fields": {
     "LOW": {
@@ -150,5 +151,55 @@
     },
     "invariant": "Account for MID independently: what remains recognizable when body and expression change? LOWER_MID links body to orientation. UPPER_MID links orientation to transformation. Neither consumes MID. Roles may migrate across bands; this map is relational, not exclusive routing, EQ boundaries, five simultaneous layers or fixed ratios.",
     "probe": "Mute the imagined ornament and identify the reference. Exchange the bass envelope and recheck bodily movement separately. If only time survives, recover a musical landmark or state the intended disorientation and its return. Never add filler to satisfy a band count."
+  },
+  "R28_DARK_PSY_RELATIONAL_EVOLUTION_20261222": {
+    "revision": "R28_DARK_PSY_RELATIONAL_EVOLUTION_20261222",
+    "authority": "DIRECT_CREATOR_KAIRON_UPDATE_20261222",
+    "status": "STAGED_GPT_NATIVE_CANDIDATE",
+    "no_new_engine": true,
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "audio_acceptance": "OPEN",
+    "scope": "Supersedes only earlier fixed slot-1 and incompatible fixed-root-position wording; all other R05–R10 protective functions remain binding.",
+    "historical_genre_front": {
+      "fields": [
+        "Style",
+        "Extended"
+      ],
+      "production_required": true,
+      "metadata_prefix": "Optional explicit BPM and relevant key, then immediately three distinct positive dark-psychedelic genre anchors before any other descriptive clauses.",
+      "slot_1": "Dark PsyTrance",
+      "slot_2_3": "Two distinct contextually appropriate complementary dark psychedelic musical genres; vary combination and weight; no fixed rotation",
+      "examples": [
+        "Dark Full-On Psytrance",
+        "Dark Forest Psytrance",
+        "Twisted Dark Goa",
+        "Dark Psytechno",
+        "Dark Industrial Psytrance"
+      ],
+      "not_genre_anchors": [
+        "psychoacoustic",
+        "experimental",
+        "industrial alone",
+        "internal capability names",
+        "negative or excluded genres"
+      ],
+      "gate": "HOLD if either final field lacks three distinct leading positive anchors including Dark PsyTrance as R05 root, or intervening descriptive text displaces them, or excluded genres are positive anchors. Dark Psychedelic describes sound character, not a genre slot. Repair then recheck; no silent truncation.",
+      "position_evidence": "Early priority is a native empirical working assumption, not official Suno weighting proof.",
+      "sound_character": "Dark Psychedelic",
+      "excluded_genres": [
+        "Core",
+        "Dub",
+        "Hard Techno"
+      ]
+    },
+    "genre_policy": "Choose three semantically distinct, positive, context-compatible dark psychedelic musical genre anchors in both Style and Extended. Dark PsyTrance is the protected root and must occur exactly once among positions 1–3, not permanently in position 1. Adapt position and weighting of all three across distinct track designs, guided by meaning, prior actual fields and the next contrasting musical personality; no cyclic permutation, random roulette, quota or mandatory tempo change. Preserve same ordered trio in Style and Extended unless creator explicitly requests an evidenced field-specific arrangement; no exclusions or adjectives count as anchors. Optional BPM/key metadata may precede the trio. Dark Psychedelic remains sound character. Do not select Core, Dub or Hard Techno, or label 148–150 BPM as genuine full-speed Hi-Tech/Psycore; translate compatible fast micro-event techniques into concrete dark-psy language without prohibited genre labels. Explicit creator scope governs any future exceptions.",
+    "weighting": "Position is a design/renderer hypothesis, not verified provider weighting. Compare actual audible style identity and directional movement, not only title or reordered words.",
+    "motor": "Protect the existing five functional bands LOW, LOWER, MID, UPPER MID, HIGH and physical kick/sub/DJ grid. Choose bass envelope, note division, contours, resting accents, rolling or triplet articulation by track identity; no automatic acid bass baseline. Distinguish real transport tempo from apparent speed.",
+    "staged_conflict_resolution": "This explicit scoped successor resolves historical fixed-first clauses in R05, R06, R08, R10, renderer workflow and regression examples, without rewriting historical receipts or claiming host acceptance.",
+    "provenance": [
+      "Creator supplied PromoLink, ToneDraft, Psytrance Guide, Psymedia, PSYFYI, Jack Righteous, public LYVRA PSY ENGINE and MuseLift as nonauthoritative inspiration; local PDF duplicates and incomplete OCR are not independent evidence.",
+      "External style definitions and prompt examples are not audio proof or a source of native authority."
+    ]
   }
 }

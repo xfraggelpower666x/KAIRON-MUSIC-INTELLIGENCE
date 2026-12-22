@@ -614,5 +614,18 @@
     "no_new_engine": true,
     "automatic_persistence": false,
     "production_promotion": false
+  },
+  "R28_DARK_PSY_RELATIONAL_EVOLUTION_20261222": {
+    "revision": "R28_DARK_PSY_RELATIONAL_EVOLUTION_20261222",
+    "authority": "DIRECT_CREATOR_KAIRON_UPDATE_20261222",
+    "status": "STAGED_GPT_NATIVE_CANDIDATE",
+    "no_new_engine": true,
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "audio_acceptance": "OPEN",
+    "scope": "Relate position, genre function, motor, FX dialogue, vocal semantic evolution and whole-track identity using existing Living Cards.",
+    "relational": "Genre anchors identify musical possibilities, not fixed role assignments. Map what a candidate contributes to motor articulation, sound vocabulary, tension, attention, event interaction and narrative; context may change every role. Distinguish genre position from acoustic prominence; swap position only when a distinct musical intent supports the new relationship.",
+    "identity": "Check what survives if dominant voice is withdrawn: recognizable instrument contour, rhythm, intentional absence/return, distinctive dialogue or meaningful relation. Distinguish absence of melody from absence of orientation; do not force a hook or instrument. Shared DNA is not sameness.",
+    "learning": "Reference diversity enriches possible hypotheses; preserve valid memory, contradictory provider observations and latent seeds. Adaptive learning frontier remains open until actual authorized evidence is collected; no inference of isolated causality or global promotion."
   }
 }

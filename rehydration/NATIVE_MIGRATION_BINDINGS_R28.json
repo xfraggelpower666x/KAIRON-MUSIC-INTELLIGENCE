@@ -3839,5 +3839,46 @@
     "credits_authorized": 0,
     "downloads": 0,
     "resolve": "Historical source, production-route, audio and provider release records retain their original scope; this successor binds actual plugin releases only, not host/runtime or production authority."
+  },
+  "mcp_production_history_20261227": {
+    "status": "VERIFIED_PRIVATE_PRODUCTION_METADATA_EVIDENCE",
+    "system_id": "666TDI-001",
+    "date": "2026-12-27",
+    "storage": "AUTHORIZED_PRIVATE_VAULT",
+    "evidence_binding": {
+      "path": "source/runtime/creator_evidence/mcp_production_history_20261227.json",
+      "blob_sha": "b21cedf78d51c94dd67986f395390a6c82fbe9c8",
+      "commit": "4d2dc4ad9b117df595cc1afe460d5c036c53c519",
+      "readback": "EXACT_FULL_TEXT_AND_LIVE_HEAD_VERIFIED"
+    },
+    "scope": {
+      "album_workspaces": 11,
+      "track_title_pairs": 296,
+      "unique_complete_audio_versions": 592,
+      "first_documented_mcp_day_local": "2026-12-14",
+      "absolute_first_ever": "NOT_ESTABLISHED",
+      "account_history_complete": false,
+      "standalone_and_other_sessions_excluded": true
+    },
+    "source_authority": "Current creator authorization; direct read-only Suno workspace and clip metadata; historical MCP dispatch records",
+    "backup": {
+      "public_branch": "backup-kairon-mcp-production-history-pre-20261227-521a263",
+      "public_head": "521a263e62bdf16e86bee2e486fc9620caf4d4f5",
+      "private_branch": "backup-kairon-mcp-production-history-pre-20261227-0abfebb",
+      "private_head": "0abfebb92a04ffae9e58c871612cf4f21bdbc1ac",
+      "readback": "EXACT_HEADS_VERIFIED"
+    },
+    "previous_registry_blob": "36ca48f385913ece6a853ba76e13e2bf8911b1e7",
+    "historical_bindings": "UNCHANGED",
+    "music_memory_and_track_cards": "UNCHANGED",
+    "audio_analysis": "NOT_PERFORMED",
+    "host_acceptance": "OPEN",
+    "development": "HOLD",
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "credits_spent": 0,
+    "downloads": 0,
+    "generated_versions": 0,
+    "release_publication": false
   }
 }

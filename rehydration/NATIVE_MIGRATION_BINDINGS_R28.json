@@ -3966,5 +3966,44 @@
     "downloads": 0,
     "generated_versions": 0,
     "release_publication": false
+  },
+  "lyvkai_native_release_reference_1_0_22_20261228": {
+    "status": "VERIFIED_EXTERNAL_NATIVE_RELEASE_REFERENCE_BOUND",
+    "system_id": "666TDI-001",
+    "date": "2026-12-28",
+    "scope": "Additive cross-system source resolution only; separate native authority, no adoption of foreign CURRENT as KAIRON CURRENT.",
+    "evidence_binding": {
+      "storage": "AUTHORIZED_PRIVATE_VAULT",
+      "path": "source/runtime/creator_evidence/lyvkai_native_release_reference_1_0_22_20261228.json",
+      "blob_sha": "decf9b69d1a09f4c2b3dbecc629fa75b32fc79dc",
+      "commit": "d082191de8d07c696319c987b3aafbd45e817492",
+      "readback": "EXACT_FULL_TEXT_AND_LIVE_HEAD_VERIFIED"
+    },
+    "previous_reference": {
+      "registry_key": "lyvkai_native_repository_relocation_20261228",
+      "status": "PRESERVED_HISTORICAL",
+      "blob_sha": "d3d888d693009c96b4cd134ece30c33ed7bb21b5"
+    },
+    "cooperation_status": "HOST_PENDING; independent native attestations required; no execution claimed",
+    "previous_registry_blob": "dee7f35126c7cf4a0e44bc5beb22474bbdef9e9b",
+    "backup": {
+      "public_branch": "backup-kairon-lyvkai-022-pre-20261228-77d2975",
+      "public_head": "77d29756d2354fca3eb6fd2b3c037fc24ba8a567",
+      "private_branch": "backup-kairon-lyvkai-022-pre-20261228-3d87b74",
+      "private_head": "3d87b74b63adb68f454427eaa20b05ac31d046fe",
+      "readback": "EXACT_HEADS_VERIFIED"
+    },
+    "historical_bindings": "UNCHANGED",
+    "production_history": "UNCHANGED",
+    "foreign_writes": false,
+    "identity_merge": false,
+    "plugin_release_changed": false,
+    "host_acceptance": "OPEN",
+    "development": "HOLD",
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "credits_spent": 0,
+    "downloads": 0,
+    "generated_versions": 0
   }
 }

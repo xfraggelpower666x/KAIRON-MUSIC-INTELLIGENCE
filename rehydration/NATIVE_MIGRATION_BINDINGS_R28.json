@@ -3912,5 +3912,59 @@
     "credits_spent": 0,
     "downloads": 0,
     "generated_versions": 0
+  },
+  "mcp_production_history_additive_20261228": {
+    "status": "VERIFIED_PRIVATE_ADDITIVE_PRODUCTION_METADATA_EVIDENCE",
+    "system_id": "666TDI-001",
+    "date": "2026-12-28",
+    "storage": "AUTHORIZED_PRIVATE_VAULT",
+    "evidence_binding": {
+      "path": "source/runtime/creator_evidence/mcp_production_history_20261228_additive.json",
+      "blob_sha": "cb6093e9aeb663631049a9be1897e025938995e6",
+      "commit": "3d87b74b63adb68f454427eaa20b05ac31d046fe",
+      "readback": "EXACT_FULL_TEXT_AND_LIVE_HEAD_VERIFIED"
+    },
+    "previous_evidence": {
+      "registry_key": "mcp_production_history_20261227",
+      "blob_sha": "b21cedf78d51c94dd67986f395390a6c82fbe9c8",
+      "readback": "EXACT_UNCHANGED"
+    },
+    "scope": {
+      "prior_album_workspaces": 11,
+      "prior_complete_versions": 592,
+      "new_album_workspaces": 5,
+      "new_track_title_pairs": 150,
+      "new_complete_audio_versions": 300,
+      "new_public_audio_versions": 300,
+      "cumulative_album_workspaces": 16,
+      "cumulative_track_title_pairs": 446,
+      "cumulative_complete_audio_versions": 892,
+      "studio_originals_separate": 5,
+      "scoped_complete_unique_versions_including_studio": 897,
+      "duplicate_ids": 0,
+      "first_documented_mcp_day_local": "2026-12-14",
+      "absolute_first_ever": "NOT_ESTABLISHED",
+      "account_history_complete": false
+    },
+    "source_authority": "Direct creator authorization and live Suno metadata; dispatch route attribution and audio analysis distinct.",
+    "backup": {
+      "public_branch": "backup-kairon-mcp-history-pre-20261228-230ad5c",
+      "public_head": "230ad5ceeceb608dd86b68f2f7933e54a3b6df4d",
+      "private_branch": "backup-kairon-mcp-history-pre-20261228-4f5f108",
+      "private_head": "4f5f10885c90887edcbf78f1a52eb5ca4444bad7",
+      "readback": "EXACT_HEADS_VERIFIED"
+    },
+    "previous_registry_blob": "523e8ad129285033ab6a227ee59d1512ddb7eceb",
+    "historical_bindings": "UNCHANGED",
+    "music_memory_and_track_cards": "UNCHANGED",
+    "audio_analysis": "NOT_PERFORMED",
+    "host_acceptance": "OPEN",
+    "development": "HOLD",
+    "production_promotion": false,
+    "automatic_dispatch": false,
+    "credits_spent": 0,
+    "downloads": 0,
+    "generated_versions": 0,
+    "release_publication": false
   }
 }
